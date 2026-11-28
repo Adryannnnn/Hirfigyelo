@@ -1,5 +1,50 @@
 [
  {
+  "ido": 1795886523,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "Walmart Is Now a $1 Trillion Stock at 51 Times Earnings. Time to Take Profits? - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa0l0LWlTV19PclJOeFY4UWNnZmpCNnlZZWlZRTREd0ZtUVotZnZEdkw2N0E3SmhLZVc0MVdlSU5jSXJYSGtvek5ZVEtjX1hQS1hQdWhWQU1YMTVHd042YnlDdnQxWUVUQXlNNnAyeUR1RWFaNXNUc1hMUzcwVEQ5SzhlUjMzTHVQMk15Z1hlN0owNVdOUGZ6dA?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795886454,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Newsom’s 2028 Audition, Trump’s Pardon Racket, and A Cruel Thanksgiving in Texas - The Bulwark",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IWDkxV2NYa0JUbWlDR2RiTElrMTF3VEVHdXdGNGk0R2piaFBFSkRVcE5jSkRNU3hiYWdpVVBxNmMtWndEazNYMEk3MV8zTExxbVNDSlF1SmJ6VU56MGd0MnlQQ2pyMnNWdDNLbWVScVFIZw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795886454,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Comments - Newsom’s 2028 Audition, Trump’s Pardon Racket, and A Cruel Thanksgiving - The Bulwark",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA3ejVscm5zZWtzNnJBb1Y0YXg5dFBzaG5sUE9OWk53MGpCazlCTExRclNEalQyX3ZkS0Rmam9Lc2ZrTWcybDgxOUpxNjA2ZHF0a1p3WGQ2WFh2WjJURW1Vc0JNeUtQLWprNE5nRjMxQ1lrNlJ6d19JME1pWkJNdw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795886400,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump Nvidia intervention, impeachment prediction & more | Erin Burnett OutFront This Week - Modern Ghana",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UNFhVWGU3SWNiT0VpWTF5Y1ZhRUtzSkE0T09ydnh5MGRWN3NMcThDbW8weXVnMmZmU3dLTTlxR2JaUWtRV1hxSHJDSkZSSXZuLU5rU3VqZkRoWFBNNkJF0gFcQVVfeXFMUEVCSnhfUHE4Rmk0bXBSb3l4ckxCdHoyUVZaWnhPdXVTZURqeHhnWVJ5V2FoRGNuUFM1bHhCUFJQTVY0eTI1WnFERGM1N0pLM1MzTWoxRDQ0SkVOcmg?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1795886224,
   "forras": "Trump – döntések (Google News)",
   "temak": [
@@ -371,6 +416,17 @@
   ],
   "cim": "Netanyahu’s rival promises peace in charm offensive aimed at Trump - The i Paper",
   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSndna0N1Z0N1QTR2OVJsNEszTFpPcmUwR2pIcTRjTkFqYnVnMGRIVzdpSERRY0FPcHB4aUU3ME1YbjgwQ0VVTjlIMG05WXhOR2J1eFRaS281bzJnckZQYXZTV3M4NUtaWW41clV4dWtiaGlKbmRFQWpuU3dNQjFoamZkR2l4TGctUmc?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795876973,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "HSBC Identifies Three Potential Catalysts for an S&P 500 Recovery in 2027 - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa25JenpTcGVlM3dodDBYSTZKV0JmSzJ1YWI1Y3hWR1dOQjJnUTlNclBlWWdvSjFlQ042cE5pUkJsdlNuNTJ3NkJ5VGJJUXVKa3lVZVR5RTU3VlZVMndGZHowU083NEZHYV8yclVCVzlmZURZUFFTTnpoWlIyN2pvMWFHNEhEem45dWFBaWdkOWhQcy1RSEpKcVcwTUxERnI2RU9iQnR4REYxUQ?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -847,61 +903,6 @@
   ],
   "cim": "Trump and the first lady call service members - NBC News",
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTWx2bkcyaGl5MWdLYWMyR2NTSExRV0FRV1Y3NHU1cHY0Z2M3S3FfbDlwUlRNbzdPcHFwYWJBekYzTlh3TzJzMmY4a3VVdmZpVVhYVGZ1REVpZXhiSW5EVEF5YnY2eDNFM1RBMlBla09MR2V0UklZclhMcDVXWnZPSGFvTFZja2ZfUkJwS3RyaVp6U3NnVzdObGg5cw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795871335,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Walmart's stock rose 1,130% in 20 years, driven by strong e-commerce growth and 53 years of dividend raises. - Pluang",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNejhRak00QUlneE5LXzRWRmNXeFNjTW1ueDZUUnltV3VwRFl4MHFXS0QxZjdzX2R2YlhiT0dqeDJ6eU1fSTNTWUdxSE50eDd3cV9lVTFWTnZTejl2VkV3TU1Gc2FDN1k4UUVvcHdCdi1ZelU0bzVicXd0V1VzYlVWeDdmSFo4aDhwakQyS0pWOWROeTZkU3RUVGRDV0xocHNPTlBUcmIzXzRUWXpI?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795871250,
-  "forras": "Trump – beszéd (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "'Insulting, juvenile & disrespectful': Sen. Kaine's brutal swipe at Trump, says 'I apologise Canada' - The Economic Times",
-  "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPSV94eUV2YWlhWERKWmFwcWRDbUxnelBrVE1RcWdoZ0pBVDJ6dTIyQzFLdDBzbGJ3d3lqYkYxaUtYdkU4Z1o4djlDaTB0OVRUQ3IyYUlIUkRxYXBWRS1Lcmk3alI2XzRKYmJUNG5fQjdfZnJjYi1iVmd0eGhnSXVzVlJHMXFzaFM1NENid1VhV1BPc0RZSHFoSHBkR3JESjJFaGMwc2toODA3SDg3TkpabnZlOHI4WjRXTVk2XzRNemlRVFotZ2tpNFRndV8tSDBNNU9kdHNZS0V5NkxJNUtjc2ZRVzllOU5iMVhyXzlkT2NWUkl1c3ZyODFad0FJTjB20gGGAkFVX3lxTE1fckMwemI2SEdmMmE1XzVfSk5lQmpmQ3RtU0ZKc2FZLWEtb1pacHZFWHZoYUl2QXQzMXJUWDdocUUtcDhEUjU2OUJhWTZ4R3ZlYlE5QzdvcU1xZ0hoSU1pTHJ4NVdhZDRIRktfdEUxRzA4cWVueDhRVXFUd090WUJYZTBwVnpTWFFFU09mR2lwVTZyZ3pLZGRrY2JHSVI0eDdpTFJOY3doMnVZYllBMFN4SDU5SWRjY3dIRnE3RmExZkduVzhhLWlTb09KRUlseGhCano5ZmctYVR2MG02dU5BcmN3RVRhTXRsM2JPX1dyejZiNFU5MFZaXzZ4LUpsUzljQVJWOEE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795871098,
-  "forras": "Bloomberg",
-  "temak": [
-   "Jegybank/kamat"
-  ],
-  "cim": "Higher Prices Test Holiday Shoppers",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-28/higher-prices-test-holiday-shoppers-video",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795871027,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Micron's 3.7x Multiple Looks Like a Bargain Until You Read the Fine Print - ad-hoc-news.de",
-  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUUVtVXRvcEF0NUtoUlN4LV9oVXlLMEg1eFkyQWNmdU83ZzJoUnNicEVJeGJ1UHgwOXgxVUZvNUhaLWxrS2wtenAxQTdKWU9wWXl5aHpHcWZXTEI5XzQtQ3BtamdlR05ROF8zMEUzc0xvdkN1YTlodDExTUZTQmFRTjNCX1FhaThBc3QyWmVYa0NiVTZYS2VnQi1ybVNMWjlkVDFTNnd6SjU1eE4teTBPZ1VmMnhIRXJpOUhQSWRDSmpMTmRYSkhzZjI3TmpMSUhRWGZUU1dvNWw4SkRITWc?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795870980,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Voters delivered a rebuke. But Trump is sticking to his agenda - inkl",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZTBpSkR3aHZOVmhVMzYtNi03SDFPaVBoeng2S2JFbG1WN00wN3Q0dmVsMEFBWWU5SVZULUFtZjJfUEFEb3dLaXgtOC1uT3J2cElra1JqM3NKTzU4TURUcHA1Q1JFTzFxV083eWV0OF9XREltcmJYTWFrRHlONXpFWUJNNWdYTC02YVQ1VkdrdUg?oc=5",
   "surgos": false,
   "eredeti": ""
  }
