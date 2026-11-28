@@ -1,5 +1,39 @@
 [
  {
+  "ido": 1795891080,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Forex"
+  ],
+  "cim": "Újabb videórészletek jelentek meg a Seszták-ügyben kiásott milliárdokról – Így találták meg a pénzt a nyomozók",
+  "link": "https://www.portfolio.hu/gazdasag/20261128/ujabb-videoreszletek-jelentek-meg-a-sesztak-ugyben-kiasott-milliardokrol-igy-talaltak-meg-a-penzt-a-nyomozok-879898",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795890620,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Kripto",
+   "Tőzsde"
+  ],
+  "cim": "Bitcoin lost $60,000 during a Nasdaq rally. Can it hold above that level Monday? - CryptoSlate",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT1RwRmx5YXZOX2ZXYm05djk4clRuNGNfNkZqVjhBYzNQanY5T3dfNS0wVVNBWllYa0RlQXU4cmNSdm5vR0lnSkgtZS1WVXg1bnFMLTBTdUFnaG1KblU2MXNzeXJlOXNPMWRxTG1yNV93Q2ZyVDBsWW1YZnNhWVVCaHhOSHNtcW1pM19qLTBWMzhBdGNfTFBtWTBYQ2pQSHoyQVpF?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795890603,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Billionaire-Led Hedge Funds Kept Gobbling Up Micron Stock in Q3 - Barchart.com",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUjg2V0FyeDFGdEFjWE9rZTYzZGQ1anplajliU3pIeUN1WGNyWW43LXpaZ3dud0VnMlJMZXVpVzhEdUdqd3FKcDZVN2w1NjBYSlJ3U2Y2cE5LRlFBbU1UME4tZkUyVUVDMTVDQmpQcERPRERpVnFqNTZzSVhPZzZXMTRXaWNYb0xHbjl6NlkzYmk4Z3VQU1lUVXBYTHdlc25lZWtjYXFoYXpxeU0?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1795890087,
   "forras": "Trump – háború (Google News)",
   "temak": [
@@ -477,6 +511,18 @@
   "eredeti": ""
  },
  {
+  "ido": 1795882458,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Trump seeks to host China's Xi in April at Florida resort : report - Yeni Safak English",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYlRLSWhjV0s4MEpZV2FLaW1MUEU1a1dIZk45YnJTU3dOU0h5OXF5RWp5V0xlQmJRcWJMbFBRdWJ1TENndnkxTmUtblRSMmVBbVk2cV8zWGJPNkZyeklFM0RHVjNKUUg1MVg3SExJVnZMNDdhZ1ZrR01takI1SjVyc0hDVXdMM3ZpbGpXVGZtaEZBR3FocmJ6WnVVQ0dlQURCeTN1bGdLSQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1795882418,
   "forras": "S&P 500 / Nasdaq (Google News)",
   "temak": [
@@ -655,6 +701,17 @@
   ],
   "cim": "Donald Trump Took a Sledgehammer to Iran's Economy and Now the Bill Has Just Come Due - National Security Journal",
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMVV4YzhKaDcxbTgxV0ZHdVlUNjRpUkdRUEh6LWxTZTBvZzFjUFVNQm0wM1BXVTBOc2FrX2VpNWhkRTlFVm92OHJSNjNhb2E5eEFyWXQyMXRvcjdiTzlKVC00NGJpLTFTbXJ1MGtjeHNRLTdZVTJLT3haMmtiWHJPeEUwVWFNQjJJWFNvMUxmcTFUejVUSHRxTDhNNmtndktmUFVSQVhKVW1JdzU2dWZETmNPOFhsaFR0SGJlSlBB?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795877117,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Dell stock jumps 6.7% despite Nvidia's AI chip shipment pause to parts of Asia. - Pluang",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZzlqVXhTNlE1MHJDRlI5TkI3R0dxRmFuLV9LZTRFdW5TcmtoSWV0am45Q2FzbTdsbTB5eHNrMDJyMnhJZE9fc0N0WGdxOGdtWkpJVW02b3doenFDV1pIQmlWbk1rbWxFcWludFJzUGtIYXV1WDVDTXRhNHplQVpHZFdiQTc1OEQzTUt5UnBtZFA0UExwcnJERmphM2c3eWJIcUxZag?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -847,64 +904,6 @@
   ],
   "cim": "Trump Advances Tariff Agenda as Democratic Congressional Takeover Sets Stage for Economic Policy Battle - Grants Pass Tribune",
   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQkJKc3NvQnp0SjVYbHZGRUF4dmFZZWZwUFRBRTFoMmhPclJRZWFUS054QTE4b01vckRqT045SDdiTjczTll1QzIyRk5xQ28wOHNsNUxLMFRQNUQwQ2FIVHV6ZjYycHRGWXhkTm9TVjlfV2tDcnd5MXk1Tm1KNzMwdGJpYldqS2pfcVJrZ0hKVTZCN3dxYmZ3NzlZQ0xBYlROYjRkS0VvQk9YRDBiZFRJZ3ZSUFo5dGR0YUhQaFRNc1JXeWhMWGZvWHgyTlNMMno0NDZGTA?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795875120,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Loyalty to Trump could wreck Vance and Rubio’s presidential ambitions - The New Voice of Ukraine",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWVlLNWYwX2VxUWFYSnBLZVctd2RRU0NkZm1ESlFnSENqZ0NUb0lXWmtFMXR2RDNicktxQml2N2szb251ZXdiSDVpRG1uWDhuMlFsSkdLS1djVUcwUm9aVC1uMlZxQndrTkUyeWpBSWlpSUdrUXVVQ0YwNXdHV2RjWXRKSU5remZmLTFySF9qNk1iUUFBNm1qS0JwR2hsQlpRNEtOSVJNLXhEMno4U2MwN0RsZTlHcmZHZHlpcHVTd1VxXzdk0gHAAUFVX3lxTFBseGxrTUozY0NyVTk3Z3FNbmppMUZaQkdFa056ZjBocTRzSVJSaTRFR09jLUhuSjJzMzg0LVg5T3ZCYVZMMDc1cWt3QkdNZG1YWm9tOVYtVHNFVTBRMDN1TFA0UkVEQW5aUGl3aFI5ZVFIRVlHQUtBOERuZzBlcWVQa3hpdF9DYVBNQVdoMFFLbzJkelJlVTRmeEE0c0NXd2RpM2kxWXd1VVhyb1VLME15VGdHWGQxXzZLajFLZDBfWA?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795874940,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Donald Trump floats pardoning Nvidia CEO Jensen Huang - www.wonderwall.com",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOWhxaWJoMGp2amZMUFpjaGxwalRXcW0wWXkyckk0aE1BLW5QcFFLODBrSHRmUUhOdmVKQm9icXJYTzhBYmc1bXg1VkRCY2xNbkF2dm5VTXNmdVFnbThzWlROVXdaQ0xaNnJJT09ZTXF4a19xYzhsbUlZR3VTNVNad2VFR2RqOGx0TXlQWXhhOG9KOXhZQUQ1VEswSDIwaElmOWJ0bUlQS3ZUZERHcmJwOFBadGJ6WWhXTFRRVzFrdHhjZw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795874733,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Iran’s supreme leader adviser warns Iraq not to become ‘tool of Trump’ - Arab News",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUEJwQ0N1NmxDU0xweVZRWTlMTTBaTXVmeUlDWjQ0c1YtdmRiOXc2ODBKMjQtV3BoRkNSLWJFTDRKWHRBYW54T3lIbmt5TUtwUi1RdnJCT0VjNVFYR3FPRXZ2dGh1RHlKSDZQTFM4bWJjdmN5UDRpWlpLVVRNWl9LMDg5SW1qSmFTLWpEdi1DTEhFdVZuVExYejRhVWJBZG9CQWxZRlZGemtlcVhzQ1RBZmx3?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795874733,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Iran’s supreme leader advisor warns Iraq not to become ‘tool of Trump’ - Arab News",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMXFRWWozXzRsZFlhY3g4bUg3NWdnVmtqTncwaDdYQ1J4SldvaHRiMW1PTlk0enY2MWxNUGJkZHJzWjhMSlhyMHVyS3lDMm1EeXdXeTFVZndqRVhTRVlMdkRzcTV3akVzcXVPZUY1bktuV2d0T0thTUlScHgtbGFXM3U1ZU9lMktTQU4zTmwyTk5IVmE2X3UzdWgzZENlZmlzRXFTQzgyVU5xRERRU2stSXp3?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795874538,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "S&P 500 correction lacks the triggers behind past bear markets, Deutsche Bank says - PrimeXBT",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb2FYVU5uU0M0MC0wdXdPbVYzREpIOU9INXlRbTRUeTBCMnlMenE0eFFOMVFMbHdBNXZnVnRvTGxrTkc2dWt3RmNYd1c1TmlzNHYxR0dpSlQ3cU5Kd21xeUplYnlLUjZCZnFfSkRDOG1IRVNMZHFYYldiMjZWRHVNaHJuUXNoSlgtZEN0dDRIazVsOFBfQ3lNN21lam9FcnZkdjlad0RKVjNCM0U?oc=5",
   "surgos": false,
   "eredeti": ""
  }
