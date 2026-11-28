@@ -1,5 +1,39 @@
 [
  {
+  "ido": 1795882020,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "The Cost of Insuring SpaceX and Oracle Against Default Just Hit Record Highs. Wall Street Is Pricing Their Debt Like Junk. - 24/7 Wall St.",
+  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcWdjWDVyc1dybjVJbWYwTVp3T3JKaXgyU0JaclZFUVVwTmJKcXYyYWZaQ1k4V192djlZdEQ0YXFnNmFqeFppd21MQ2pnSGQ3b3VvUUR2OVdLM1pkN2NWM3FkeHRGVHZVdW9TUHV3QjA0UVNDYm44X21kOGxfaXNkdWxwU2JjZE50TWFFdG9nY1FLT3VIeFhEVUxNWTA1X3JXLV95MkF1SjJ2NVVBQXY3YVVjdTdnd0duaWFYRFdjMFd4RERBajg3WmZELVVha3B5Y2hOang0MTFRa203emYtM0w1VFlOdllPQmotUEs1NkY2Xzl0a19z?oc=5",
+  "surgos": true,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795881714,
+  "forras": "CoinDesk",
+  "temak": [
+   "Kripto"
+  ],
+  "cim": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+  "link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795881600,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Mike: Trump’s China dalliances are eroding his base. Julie: Republicans can stop lecturing about morality. - NJ.com",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNTVmbTVEdE9JM194cmtaYjVPWHhsUTMwazh3Xy0xMUgxUk5Na2pud2lITDhMOEl3VG85TXFjamIxWVItMFE5Sm5vQWE0YXhhRUFWU2xzRHdsU0xKOXNLRHBXSXBwZG9vNXRfekNKM2Zmb0JrbUQwclhnYzdwRHJvU1pWd2NxRE1YeklEQVhfeXRpS1VrOU9IUkF2alluZXNZX0ZFLW9Ecl8wVFUtZnFqSHBOM0tra0p3VlNTdGVUV0FsTURzOGFSanJqX25BSzJFMnRodDFncUE?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1795880579,
   "forras": "S&P 500 / Nasdaq (Google News)",
   "temak": [
@@ -394,6 +428,17 @@
   ],
   "cim": "Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: 'He's an aggressor and a killer' - Fox News",
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkV2aGVmalN5LVJObW5YM1ZWMk5YeVY0LW5VN1lMYlZSM3ZNZDRoYzl4WXY0NGk0VzRMNHdpRU43UzlUcGs0RGdHVktvWVJ3UjNsem5waE9mRlhfa1RVRG9xcDVmN21vVzhwNm82anpuNWg3S2NMem9CQ2twUnh5QXNHUkxSVTBpY2dXS1pENjY0OVRqTXBOYld3MHhCOUFDUWo0R0FtbU9QVTjSAbABQVVfeXFMT1dZT1FaU2hHUnloT19XQTUyWHo2ZWtPbGFveHREU0hfd0tpTFBLUUJvcnZUVU1YNThBR2VuVk1FeFBwTEhyamZRUWhnNHpuODJtZHptSmtfdUVaT2hDeEMza0V6MmFNS1NlZldIazlSTGw5LXRUUW5jNTBOZHJXS25sRE5xUXR4WThHT1VWTFoxaUY0dTkzeF9PVE9XOHkzWDJIVXJJQnI3OGdERHdReHU?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795871925,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Not Good: Nvidia Chips Turn Up at China Site Tied to Alice Huang. Its AA Rating Is at Risk - TIKR.com",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQUxsY3QxVFBWZldPcS1iVkhoSmptQTdBT09qQS1XVjJpS1pBT2phYmFhMDhfNFVPRHlRaHQ4RS1HdWRCZEVmZmVGMlBJSHBHZGVUbFpXQXU4LWdjSGl4Yl9FQmFHSjVlWFNuWDBHYlhJSWZpMnFsWGw4YmxGUlF0RHNUVTlQQTJfcjZSTXUtLTRhM3lYQlhMU2FzeGk5cVFZRGNHaFloQkVJLVgxMGE4cFZpQ0l0MFU5OUE5SVo4VDQyc2hrcWc?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -857,53 +902,6 @@
   ],
   "cim": "Unisphere Establishment Sells 13,600 Shares of Broadcom Inc. $AVGO - MarketBeat",
   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMDFTd0dTcnZrNjVob3hzWDJZWnhLOG42TEIwaHVXNUpFUWd2RXl0Slo1eU1RWnN0MmZJTjJHajJTVlJObmVrLWg4MUVVTW1lbTQtOURVd09XelctNkZwUTg1NkhIdXVtX1N5RGlVWWp4b0R6elZoOXB0XzhRbmljaUFVYTFYVlp0R3Exbk4tS1N6Y0JOMnBqZWl6VnpldUpLQjdnZVhmdDI4aE9yMXhnd1c1T0pUcDVLdnF4c3FNZG1hUQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795868264,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Broadcom Inc. $AVGO Stock Holdings Reduced by Inspire Advisors LLC - MarketBeat",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbDl1c2lWTnJ1ZkwwN0RENjNvNkw1WENGeExESTd0WUtOa0xfZWFyWHJNSlhnY2c3NlRzM3N3bFdlREwzRnQ1Zng4Q19oR1NIUlBQSDBNNFhTQXEzMGpzNTVoc25mNS1MZmRjMjJrcmNTM0VCdmh2RzVwQi1KZFVWN3c3M0p1Vnhha3VSTzJGZTJQMzFhS0l1RU9fZ2dQQlZhd3pTc0FXWjBfeXBrTHZsZjdtd1JMNjhCQk1OSTloOXY2d0k?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795868258,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump",
-   "Világgazdaság"
-  ],
-  "cim": "India, China & Trump’s Tariff Math: Abhijit Iyer-Mitra Breaks It Down; 'Forget India-US Trade Deal' - The Times of India",
-  "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWnFtSVU2X2VHNTdFNk1JcmlnMDFpR0N2ZGwwOVotMzhwaWtKM2poZFRKZmFZQ3lmdWh0b0VvLWdNdTdhdG5RN211S0F6YjJFVzdrdGVPeGxVa0d4SXFPZmRhVk1EV0dVSERxenQzQUI2UUhiOWJPajNyWkZHeTdrcmxnV25SZnJ0azNsOE5CZGZSREJQVGYyMGpZQlFzUmpVakY4MXVqOEFqVUtkNG13OGlJV04yazhtbi1OcWp5V0h0NnVSNVg1MTdYUDBaSl82a3FmcDBSNnpCV3BKQWVrelhYQlUtd1NpaFNkdlQyeVNWSEdYcXI3UnVoOTloUdIBgwJBVV95cUxQMmJxMmx6amR5bjVwRjRUaW9IY3M3TGM0bDNmY3AzalJ0c0x2RkQtVjBUMVE2Mk9RX1ROX2NyMEd0aVF0N2FxblM3eWlsWThHRTdiQ3BNekdTeTl6VDNkTU44RTRHekkyTVNmeEV0VFlHRmJfd1ZvT0dRYTFFeGFuVm5MaktUZWZUQjVXc1lWbUF5TDNkRm1BOEJUanoyQ1hyeE1IWFZDaFM2cFJrNVIwUVhKYkFGdWxrUVFYNXNvVVdkNXRvX2hickhseFpRckgzRG9FcXlHX0NXODVzdnAzbUtjYmx4THZ0VVRSRHduS2ZzNDNyYlJOcXRibW1vWk00aHhr?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795868234,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Trump, Iran And The Changing World Order: What The Stars Foretell For 2027 - Deccan Chronicle",
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWjhUQ1g3OS1RXzItT1FQSWN4UnFPODVmSGNSV1d3c1VlRFcxLUFiaFdiZ1VpY2M4a2Z1TThyemlndUNpLVJveTJrSTI3U3VCc1BxRXlUQkU5LTBLVTJwaEdyWWpsR1RlejdvQ2FmQjdrcGludExvbTZjT1VtXzJ3NFZJdl93LWhwVTJib2g1YnNKbDdtb3ZHMGlzemE3NmVUa0x6ZWpLZEtIeEhCUVpGTDNLTzIyUUNROENSTXEzT1hya0FXMzZ6dHhRUVk4SUl2RHfSAdcBQVVfeXFMTndFeEVuMjY0dG0yNy1sOHlrRmhxNndLeFZfclYtUW5tb0hjdWFfTFFUYU1kRGJyNzFmVlcyWlZTTDJSa0UwOHRVU1J3YVlQMEo5elAzTk96VTNITl9NYmFyRTVfX3JfOWtVUy1vS0NWUWxpb1NkeU5zeUhhUGw1OWpjUEF0YmpwQ3BNSlVfbWtkU3NyYXoyNnVGQUxlc25acUVCUDFreVlzOGZRZG1nd2tpN3Q1MkxRYnhyQVZBN0NpRzQ2aWZOYlExUzJrQzVELTFzRmdhS2M?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795867995,
-  "forras": "Investing.com",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Where does last week’s selloff stand in history, and what’s driven bigger ones?",
-  "link": "https://www.investing.com/news/stock-market-news/where-does-last-weeks-selloff-stand-in-history-and-whats-driven-bigger-ones-5054320",
   "surgos": false,
   "eredeti": ""
  }
