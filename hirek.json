@@ -23,6 +23,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1795925417,
+  "forras": "Bloomberg",
+  "temak": [
+   "Kripto"
+  ],
+  "cim": "Binance Widens Stock Trading in Push Into Traditional Finance",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-29/binance-widens-stock-trading-in-push-into-traditional-finance",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1795925085,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -100,6 +111,18 @@
   ],
   "cim": "Marjorie Taylor Greene Takes Jab at Trump Over AI Terminology, Invokes First Amendment: 'Need to Remind t - Benzinga",
   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb1d6NG1PMjRGN0lMX2lIUTM4Y0QxR09tdE5CX3BrY1JJaXBWRU1BczBxekdPUDFUcDQzM0gyd1I4RmVheC1SbXVfT2hHalJ2aWd3UUpJMG5hb0V3M0FaMENXZTh3R3MxU09hWHBKdTdfNUtyY3NZSW5kYVphVHNXdEx0N2Q5dTZnN3VxWHRfZHQ5SGx5eXE0WkQ3SG9jM2lpTFdvaW5tUHgzcEVZRTM0cVRUUk1ZT1Jielo4VFd6LVZtdEw4WTYxa1ZXczFYTVpnMkE?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795922006,
+  "forras": "Trump – beszéd (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Iran warns Iraq against serving 'Trump's agenda' - The Express Tribune",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSzBNNFVmZ3BtSllKOFl1OTN3MWlvYXJ4X05uelh0RVE0SU9xVjdLZzk0bUs5TEt4ZUV3RmdwTU1jM1FVZW5iaWxQZ3JiclhSSVAtUUtneEVLWmg5eUJMZ0JLWHJEZHlNOFZGcVBCbTZhVloyOTJQZXdYZGhhSGZBaGpKN0N3TmRCblHSAZIBQVVfeXFMT2xXaUlIT0E3eEVXNEhhVkx4enJ5TmswTmN4OVFVTS10RzFOZkRSUG02TEdtWmRHMG1vTVRKTXhpc2NzMXBVQWdpak9nMnc5TndCY1FDZ1REXzVBNk1QbnVMbFdIY3BMRHRaYXNfcFp3S0o1ZTBFZHQ3UTA4STh5a2cteUd6RWt2dXJLcFc5UW92ZGc?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -893,29 +916,6 @@
   ],
   "cim": "Zelenskyy urges U.S. to pressure Putin, questions Trump calling Russian the president a 'friend' - CNBC",
   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PTWpWa0hZVDBXRnRxMC0tLURrMEo1M2p2dkNHcjQwN3VZZVdFX2tMa2UtdmUwellpZnVrd3JKX254d05YcmJLWG5sVWRIcmlaNEQ1clpMMGR0aVZReUN6ak02NUNlMEkzQ09uY1l5RdIBdEFVX3lxTFBSWUhnVXZpbDhuZFdmbndJY2JucGszdUJNOEFRRV9kdlZDVExPM1Qxd0VVYTJZQ1MySWR4NnFkQ0xSMGxoalVITEloNUw3SEkwRDNYa3dJU2JpZm9LNEdUTkRJenRzRHo0dXVpWjBYQmN1cDFS?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795905068,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Elon Musk Faces a Setback as $2.2 Trillion Fund Opposes His Pay Package Ahead of Tesla's AGM - Benzinga",
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWkZhSUZrTXVjTlVPbFlCY3ljeWlFSURLdGVqcTBITWVJaGpWc1M0YVJNV1RObWhRQWRyamxnTmpSUjhGR2I1REZSZ09XYUY5V0VTNDdxRi1NdmxLWFh6RzEtbFFaek9iR1V6SU53bm9WM3dacVNIOV9ua3Y3MlJLOU50TXVCS21zUi11eXRmQUVSak9SalU3MGRLeTdoQWZ1dFNIcV8zXzNzR3I4Z2N3b1ZzM3NMdUJnRmxjR3VQV2I5RDVITXpsQ25peGo3NERs?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795905000,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Donald Trump’s ‘Friend’ Remark About Putin Slammed by Ukraine’s President - Crave Online",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTmNNZkZNc0tmN2l6QS00ODYtUjFnLUlVblBxYzg2NXE0S0hBcWlyclNhaHluV21XRkR3bXRxWTh1dTdRMlNYMkp3VUJVRFUxNU42WmlJTmpXLTRINGktbjRwQWZlcmVTYzZBTVFUaEVPTGFDcTdfam56U3ZKNFlmSjBydjY4eVVGNmdRQk5xRDNRaFlq?oc=5",
   "surgos": false,
   "eredeti": ""
  }
