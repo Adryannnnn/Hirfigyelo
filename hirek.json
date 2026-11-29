@@ -1,5 +1,16 @@
 [
  {
+  "ido": 1795917600,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "AI Stocks Fuel Wall Street Rally, S&P 500 Ends Week 5.6% Higher - BusinessToday Malaysia",
+  "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPQ21sa0FZYkY3a2hhVHdEZGY4RU8tdU5EWGV3SG1CZjVONVdIUXQxTnpjZDdRQXpPaVpCcGZXcjYzMUF1RUQyOWdtWHFnSTFuRTd3ZnpkN3RscVFQV3FSODUtN1hFeDZ5Mk1GTThPdHpPQnRFcW1HR2E1TnBrYUctSVVhT2FWVTUySXdhNDVIai0zZ1paQVRoalhGRFpOZTFGbmxNdnhUcmJ6VFFLOTdpbE95R3ZUZFBBWmxaYllsdXhBWXlWaVNoNGZsclhsSkoxTVRRTVM1N2hHS09PVXFyZDluU3BGSFdVdWRhbTBfVGxlSUd2UHFtVEowTmFzNy1uLUJBOTNGUTkxcm1rQU1sbldDREZXbE96aGJENTRka212OTEwVy1acWJoMHd4T3NLVEEw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1795916854,
   "forras": "Wall Street Journal",
   "temak": [
@@ -7,6 +18,18 @@
   ],
   "cim": "The Wall Street Journal's News Archive for November 29, 2026 - WSJ.com - WSJ",
   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IVlQ1cTN2MVV2b3g4TVdzemxsLXBneWZ6LTNjeGlqblpXdXpTbEdTeVBaZFlDR3IxNURiZUNVRU5jZUJTalhFYzhKUDV0OU9zelJpbHpn?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795916340,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Putin's war with Ukraine shows no signs of slowing down despite Trump's efforts - CBS News",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU3IyRGRxeTVqQ1RHX0hLeERJUThjbDFwU045WVZCdWpxa0lSWEJCRzB0UWNlNGVNRnlWbVNfQzBPeHBKLWlhY1ZKVHhrUUx5Z3ZaN083U253X0lmUXhXTjBtVHlRVzJvc3NUcVJrcURRNnU3YnI3bGgwd2JWSFhmTnN5ODhrdkJwN1EzSzZxQ2ZiOERIVFhONHhGdGZGUUI3RHFaN2N2OTl0UWVn?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -52,6 +75,17 @@
   "cim": "Micron guides $61.5B revenue with slower growth and slightly lower margins for fiscal Q1 2027. - Pluang",
   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORnRZVDhRVmxXTW9GU2RRc2s5UF96WnYzWFM2YkNqWVNzeC1CTmVPd0NKbmNzZzFQZ2t4R2RQMTFpT0V6SVZUWEdXXzBpUi0wUVY4eXRrWHkydmUyUlV3Sk83a1F6NnNVRzZKZnhFRG1DNG1lRlNKcWZjblFvVU5xOEhSbnpYalI5ZENaUXNtb2phSjhKZmFGcEFJV3JGZlp5YTNB?oc=5",
   "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795914000,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Michael Burry Stock Tracker Says Oracle Default Risk Hit 23% - www.tokenpost.com",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00NzdRSXk2bjYxb3FYYUg0NnFINWhISG4waEVWUzNaWjNJTkl3NHduaHFBUFpsRTJIZzVHWWZyb2txVlV1VWpuTDJ6ZUJTYVhxLXFaaG5pRHVxZTg?oc=5",
+  "surgos": true,
   "eredeti": ""
  },
  {
@@ -873,40 +907,6 @@
   ],
   "cim": "Nvidia Rally Raises Stakes for Retirement Fund Investors - bsinews.id",
   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSc2dUQUU4OV90WWRmLUVWSmZnQk1iVW1YU0xwOG1Hc2RtdC03S0tYSXNrdjBRdzNyd0VSdWYwWFZtbWk5cTc2LVFIRVJCOFdvd2g5Ykh4VDBVQ0I3bXJXY21yLVFKNEEyNVhj?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795892771,
-  "forras": "CoinDesk",
-  "temak": [
-   "Kripto"
-  ],
-  "cim": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-  "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795892600,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "Hedge Funds Boost Micron Stakes Amid Chip Selloff - Wisevoter",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQTUxQk9VN0pDVmpNb1NIenI1NlFBdVBJSU1HS1FpR181UWFVdjVZMVAxS1RIMDl0WkdJYTVsb0txVjRpUTgtWG1zVHRwMmNJbTdxYU80R2hnOVBUZ3VXTEQyX1IxVHE5RzRLZmsyaE9mQVl4TWhnWTNYYm04cnUtRDdNa3hDN0FuUWl3Wm9VOGlGclk?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795892552,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Anthropic Set to Join Nasdaq-100 on December 21, Adding a Small QQQ Position - PrimeXBT",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR2FxTXdQUTFIbm42R2htbDk1RWo0cm5JY3l0QXprMmdjUjUyTjlrNy1Mc0NyN1RDb1lvWEl3dXhLWmduVFE5ektKelFIVWZ2STdhcnRCT2x0V2VfeV9ZT2Q5U2dSYUMzRUZwUW5QX3psX1YxS3hkM2ZYcmpLTTI3M3hpS2pUU2hwdXg2YWlpdkFRLXllb1BZZlhMcWpOOFVxbF9CQg?oc=5",
   "surgos": false,
   "eredeti": ""
  }
