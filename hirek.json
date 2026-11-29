@@ -1,5 +1,29 @@
 [
  {
+  "ido": 1795989780,
+  "forras": "Bloomberg",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Asian Stocks Set to Gain With AI Rebound in Focus: Markets Wrap",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795989515,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Kripto",
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "SpaceX and Tesla near historic all-stock merger, could top $3.4T - Crypto Briefing",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdVRtTUJucl9TS2M0SlRqVURMQmtsZXpTN0ZESXYzbUlKNXVkVjV5ZlFQeTVwMmFjMlJlYjdyNVZBNVd4dDB4ZzFHQ2p4M1J0VGExalNVUGxMTmNQbmdSMkZSNktUcDJCOXR2MWVMd2llWGlmemhzWFJ5VkJ5anNnbF9yVjFKSHBFYWR1MmppRnFLWWM?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1795989268,
   "forras": "Trump – háború (Google News)",
   "temak": [
@@ -20,6 +44,17 @@
   ],
   "cim": "Zelensky draws a red line on Ukraine's territory, warns Trump against forcing a surrender deal - Business Upturn",
   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOV9wSzFHcUFVR180T3E5ZE5qcGdsLUVhS3pkbUNRWGlLX0h4VkxUYUQwU3lZRktjb2lMTXdKbkVkQ2h6THdkdWwtek5mN05vck84a083SGZUUEVjd2JoMWRKdFlvSmpTWDZXc1dzQXBmWEdpWWtmcTZOX00tSmxmQkVOSWQ0a25DV00tejAwUVRFNnpXWDF6RHd0SEExdmxiczZlT2RQU0dQcUVFWmlsS2NsaXNfb3hndUpLSkZIYkpFekN3VUNPc1hn?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795989000,
+  "forras": "Trump – beszéd (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump: Spain's PM Sanchez deserves to lose - Breakingthenews.net",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNamNQZmpPZXNLV3A4MjZXZDE1Y3k1aUFVVnViMGZHdEM3MExfWmlSTG00NjhtelBTMG1mMkFpSEUwTXJjVk01ZVZ4bm9lbFUzZHU2VWJWR041WWJlUjlyb2xSbWNianB2ZFRlR0RBYjRUMFNrMEExelBXc0dNUzl3ZzZJdEVIZEZmTE9DbzByaG8?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -136,6 +171,18 @@
   ],
   "cim": "Salesforce Earnings Preview: Can Agentforce Quiet the SaaSpocalypse Fears? - Benzinga",
   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaWw2RVkyc19XdDkxaGpTLXp2ZDJfSmFua3RhNUY2VzUta2JHRzFnNWdBZGVacE9QYmttb0d5STRWQWE1MW95RW1fZ25IUnpHMGJ5UW1LaktvM252S05UQlM2N2dJSjdyOWFlT29XMXFYV0JUT21ZbzFyM0hFMGh3WjZNaVl4T3REd1BFMXIyQjF2Z0lKU1hSNnVNdWl6V3Y5al9SODZrNDc0SVVDc2RkQnNXR2FqQnpmZ3RfcUlCdG5ra29XOF9TVg?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795986694,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Polish official says Trump confirmed commitments under NATO Article 5 — RMF24 - UA.NEWS",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNEI2cHhUUFFwc25lNXFMZmxVSDF6ek44cXUwaE1UbTJEUkl3d3JBNVl2NFU4ZG1rU2dtdVJ3RkhaNVZHTTkyZWl5RW5fbVFxdlYzY0VNSXZfTGhrVUs0ejJ1U0I0V3ZVU1VwRDBrMDRzQXVMWWc4ZWY2aFJyWnYzSWwwb3N2c0MwcDd1ZmhiX1JPU0RHM3h6V2p2aU1ybkpyY3NIbGJ2Y24wS19HUV9lZjV2cng?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -862,51 +909,6 @@
   ],
   "cim": "Trump caving to Iran by selling out key US ally in shadowy deal: conservative analyst - Raw Story",
   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PWi1rMDBPclVmRkRpTEtaWFR1bkxPOEhuYzc3QWFxLTlLbGl6Zy1BOUxlTU5EM2VPTXJXQVBwNlFWUEJZQ1JlSmJRN1gxWi14Y3NxeEQ4RXgzWGfSAW5BVV95cUxPaGU4X1l5QkxiVE1ITnN3eGJpb1d1STc2bXhuWFdVODZQME1hUG1WYXhieVU5cXB4cEdGM0dMWDBRUmhidEdER1hWcmVnWHF1RUVqMy1fRHZHZkhSd200NGlqTzcxbkdmQ3Z2OTdwZw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795975200,
-  "forras": "Portfolio.hu",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Óriási lehetőség az AI-pánik árnyékában – Két részvényt mutatunk, amivel akár másfélszerezheted a pénzed",
-  "link": "https://www.portfolio.hu/befektetes/20261129/oriasi-lehetoseg-az-ai-panik-arnyekaban-ket-reszvenyt-mutatunk-amivel-akar-masfelszerezheted-a-penzed-879016",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795974900,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Khanna denies knowing Huang allegations before selling Nvidia stock - The Hill",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOUtxNHF6ZUw5ZnFxdUNOcUhTSWFxNHdlcXltel9vM1VOWGpmTHRYbEZETUFxYTlOQ0lHVENmMUc4ZmN0OVQ5LVlDeHRtSjd0bUN3bi1xeGFsWWRhOTNjVHM1X29fa25ieUNpU3pyN1FKbV91TGttaVBrVzRnd3JicUxEOHByQlHSAYwBQVVfeXFMTWdGUjBLWUVVMk9HOHRpdEZjaklQWkFmZnF4Q09sUC1qUVNYSHBwOWpCcDlMZDZkS3g0VEtpa1JwOXRoZGJpZ3B1SVl2Ym9JR0FudGw3cDBGWkRWam5BOGN6d2VmclBlTnVta0s4LVN1VmJBM1g3S2MwbDZLc3pwZmdfbFhXS0s1aExZNTY?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795974542,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Netflix Is Buying Back More Stock Than It Earns In Cash - The Motley Fool",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdDlSNHJwVGo0MzJZSXRQVU1ld29EWDdNcVVyY2dhVk1vanBNQXRZR1E0cHpMQ1BGekJKVkl6WDhsR0V3eGlvdnNrd0N0UFk4UTJydFlBb1hBUXRpVkpCRGJxT0lYTEU1N1N4Z19HYnM4SzNISm9RTnhlR2ZXcFM1YWpUeTVrcFh4MGRrQ29OU2tQY21sQTVOdWQ5OXFNa1k?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795974540,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Jegybank/kamat"
-  ],
-  "cim": "Fed Rate Hike Fears Pressure S&P 500 and Nasdaq - cwibc.co.id",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ldi1UMC1XeWZ2MVdtWENtSEp6TThUVHR3V282aWVWWkpKb0Jkem9CRUlEM0lhUjNhRVVSTjdfbnREQ0YwR2RpNzdUcV9zNWtTOTlTSnEweEhIWEFhSjJrRUtyTHFFYnJsX09vag?oc=5",
   "surgos": false,
   "eredeti": ""
  }
