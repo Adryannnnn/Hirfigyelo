@@ -1,5 +1,61 @@
 [
  {
+  "ido": 1795986120,
+  "forras": "Negyedéves jelentések (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "CoreWeave (NASDAQ: CRWV) Credit Default Swaps Signal 68% Default Risk Even As High-Profile Investors Double Down - Foreign Policy Journal",
+  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMndxc2lhcGNrVXY5SGhxcGpZUEpIT1Vqamc1M3YtOEZxQkJmX3B0TnBzRXhKQjc2WVlxQlZTdDctR1FpcEJqdUI2bHBEVWpWS0xtZmdXVTg5YnNTWjdZUXN5a2R3bjJVTTF3SXI3eVhCVG9Md3B2RkpiWjQzWTNCMW15bUxFRnhBakkwNUd0MHlEYWdJaXZSdDVRbWEwZlI1T3pQR2dvSUFvc2M5TDFvRi02YVlLbHJGanF2MENJVHc3N2ZYTk8tTFZubHpNSU9lREM2bnYySzJ3c0R6bWp4elJLb3lEcXlDckxRcE1B?oc=5",
+  "surgos": true,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795986083,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "62 of the most stupid things Donald Trump has ever said - Indy100",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdnlTVGZzaUdVLUdSX1dKcm1ycDVjcHZBUGhXa041RGFocmdPODg1LWtCUGtuQkhMNHpzOGpFNWg3ZjBYdzNrZDhpTi10UUlxYnBpUkhHanJUUkg2Vnp5a3VGc3dFSUo0ajFmSjZOeVhRQkozSDZ3N3hmN2ZTaUxNM0k1bTNPSnh0Ukc4bjZRNFA?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795986002,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "3 Reasons to Buy and Hold Alphabet Stock Right Now - The Motley Fool",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcDhfLV80LUhybmU3LXlJcG1PN3Ywck91UHBiZV9ZS0Y0VFdqa0hBcW1Ed29ha0ljMzYzR3NmdkpVU0VQdk5XUUUzaGIyTlRmOTc1V3lSbGVMNnpwcF9za21PYXlRNVF6RjVMWWYxQlRJelFKU3ZEVVpYMi03ZmtvMjlBNmZONmlOMkp1SDg3NDNGbHNfSUhmQg?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795986000,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Asia still stuck in Trump’s Iran quagmire - East Asia Forum",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTDVncVBoNWQ5MUxZMVk3WTgxbllTenc3UmpvaC00WlZKNzE3a2xRb0IyeGNkZ1JyYkpvQ180Z0JoekdwM1p3M3BCN1NDTWh1d2l1Yk1palFUa0VCZkdjUHlIVURyVmpILWNkbGVPOXRNUjJLQ3JxZ253WjBpZHJvVWFWX1g?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795985405,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Marvell Technology Earnings Preview: Lumentum Bid Puts Options Market on Alert for a Big Swing - Benzinga",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdndpQ3M1d3EyMWp2NGFEN2Z1clREcS1jWDJyR19uWjFsZUxvd2NYYjl3R0pRNXBJV0RyZklPSjFZRXdGU2hnRl9WdHh4T01TX3ZHTllpUG5fNkNmZXY0OF92YkdhTEpIcXNsbVpNZXJwdk9oRklRTzVFRHM5cEpvbTN5b3FrZnBwZnZEZVhvb0QwOXVjTUw0ZWtVdk01dXJ3LWQ1UnVrSmhncVNCRjhYNC1ibHB3NExJclVGdHJFTFQ5RlJoQi01MmdlUmt2UDlxdWhUdWxjT3NOYXpmTUFvRnZneVk?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1795985167,
   "forras": "Trump – háború (Google News)",
   "temak": [
@@ -851,62 +907,6 @@
   ],
   "cim": "WATCH: Trump contradicts his warnings on China with Nvidia approach - Modern Ghana",
   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Sc0h5ZlBZMFBfNm1SX3BnNGpLczBCTGs1Zm9RRlZ6MW4yVjFjMkRaZWJjcm1MSTRBLXpObzAwWlZOTC0tX01ELXV5MU1Pa01YVmVZTDNPVWc3cmgtN1Jz0gFcQVVfeXFMUGNfTjAyTUhxNUs5b0xIeWVDT09lc3oyX1pYQUZwR0RPYkN1bW5TR2JQNlE3WnRUYzlyc3dPbXo2S19VcG5LcU1SQk1laGJ3VV9BRmZ0M1dPYVdhUVc?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795971600,
-  "forras": "Trump – beszéd (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "REACTION INCOMING: Trump’s ‘SI’ decree goes against free speech promises - Modern Ghana",
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RQWRmSVppajMxdjNOOVUwaHMxZGRHcnNiNW1pZE1RREJfUklja296WTAwWjk1cnRWTVg2NGZZS3lfUHh5aGxLNU9BOE45QUVMUFh0LUlwXzdIVUt2emdN0gFcQVVfeXFMTm5RTHdfMmU2UjBiUFBLUjhQZmpGRGJMS3VUNWJfeEU0SXRmVjFaMTdKVW1ta0E2ZXZ6emRmMmZRZTk1TGpJdHNVYWlHT1hQc1JUWjZxNHFhX3NXbWQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795971567,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Board of Peace to give Trump 'blunt assessment' of Israeli impediments to Gaza peace plan, i24NEWS learns - i24NEWS",
-  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTHpTWXQwZm04MnotR2RLZ3llV3BtTFk5cmtYdVl4enpCblBuR3NTTW5EcXRJaUdlb2dNRXN1ZFhzVVNFS1I3TGRWUDh4WEJYclpZazVabjdkZTZXaVJFdWppUGhJMHp2cjVjbmFDb0dacmhFWFRUU2l0clpueE9QM1FNVFRLVkgyV0ZXMkV6c2Nvd1U0NUs3bzJaWk9HbkxjVDdPcWtNdUxKeWNjR1dhUEpwQ3YwYUhKVUk4V211Mkhmcm03TTI3S29VV0t3dU9XczFsemZEczdQbkh0NU01aS13NV9yLXM2OEFz?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795971420,
-  "forras": "Wall Street Journal",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump’s Immigration Crackdown Is Choking Off a White-Collar Talent Pipeline - WSJ",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQzVwdFYxX0Q3WXZ1THhxSXBYaUoxcUVTNTltekVWNXEtQkdRUV91MzZkVlNuSUlQUU4yYkw1S0hXeFMxVDBoLTBINmpXQS1UbkJnYkhZLVZDZHBUa0d2UW1hNnpaaHZaT1dBcWFuZndNTkpkVUV1S2wtT0NkWEZVOHA2bE1ncEJGN0pyT0tBNENFcTJRMmJWRnZRRkFwTUg4ZWxVVDdsSWh4VW9NOEhTTmdn?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795971311,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "ASML Dec 2026 1115.000 call (ASML261204C01115000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZcXJJaUx4bDJFaVZ6enF5cVMzb2g4RUZHNTF4ZEVtdlptd0JnVGVuN19pZlM0U0dfWGVQWF9DUUVFMW8wY2NKYUEtNUxVS1U3bjduS0paMjBSZnZydjllMUZ3ekJndw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795971200,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump signs Common Cents Act, ending 233-year run of U.S. Penny - Dosya Haber",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMnJQejVNVUJwRUhvZHJBMG9tNF9iNFExaHNVdkhpU1BvVHl2djdBTVN0aXc2UWlSSmdfWFYxZHZEMGpUX1ZIMHpBU1lMekk0bnotaFp0MUFCNzg0cm1DdjR5Zkx4RDQ1blNiZF9rdk1yS1Q5ckZBNXdSZWJmUkxfeExqUDdvU3QtSmJMeGx2ZVNGQ0JxNHRET3lQcWxkaVVFUTZFOWdGWQ?oc=5",
   "surgos": false,
   "eredeti": ""
  }
