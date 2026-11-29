@@ -1,5 +1,27 @@
 [
  {
+  "ido": 1795955160,
+  "forras": "MarketWatch",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+  "link": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795954500,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Soros György legendás könyve 30 év után tér vissza magyarul - Mit tudott ő, amit más befektetők nem?",
+  "link": "https://www.portfolio.hu/befektetes/20261129/soros-gyorgy-legendas-konyve-30-ev-utan-ter-vissza-magyarul-mit-tudott-o-amit-mas-befektetok-nem-877000",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1795953967,
   "forras": "Blue chip 2 (Google News)",
   "temak": [
@@ -64,6 +86,17 @@
   ],
   "cim": "2,260 Shares in Advanced Micro Devices, Inc. $AMD Acquired by Sandler Capital Management - MarketBeat",
   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdFNtUHhrNWotRTZBVWc0dk9LLWJkZzZTRmdUWHdfZVh6Q1VpSnRkVFNPUHNTRjMwdlV0VzdRUWtQU0lWWU43X29tTEg1M0V1Zm9BZ1d6cjBvOFYxMGM1VlZrTDFLNi13ZnN6bWhwRDdPVXRkUGZ3WmZER0drOWJOaDJKZGQxc3lMYnlBakpiU0Z1WWJiV05SN3RFUkxndEgteXgzaU9EZy1XenhVZVV3dGRlM29XM1RBcUFXNngwbzBFemcxNnpfNk1CQnFOSmd0Mmhjc09lLU1sWnE5bFE?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795952339,
+  "forras": "Bloomberg Politika",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "India Opposition Scrambles to Halt Modi’s Parliament Expansion",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-29/india-opposition-scrambles-to-halt-modi-s-parliament-expansion",
   "surgos": false,
   "eredeti": ""
  },
@@ -180,6 +213,19 @@
   "eredeti": ""
  },
  {
+  "ido": 1795950006,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump",
+   "Világgazdaság"
+  ],
+  "cim": "Trump's GDP Boost, China's Power Surge, Peter Schiff's Crisis Warnings and More: This Week in Economics - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPcGVsOVA5OFBPa2dzSV9IVXk4NGtyNDNnSHVqOEtjMy1yYXcwVm9pdDRNY0RQOFBQcGhOc1BodVRHR0JYbHl0Y042dk02UHhrZFNZQVRYajNvVW80bHNwNE9jZHg4LXkxbTlIZ0NHdFpBaDdYRjl4RmJJQV9XU2J4TWJFMTFib2szLXFIcDhjaUpWUW96NGNvbW9NUmdBR3VyVXh0dTM3NmNWYjNyWS1peTNPVXZHdmpMclVVMlp4ZTVvSUJtRGdfa2hYcjkzQXBESXR5OEwzVXg2YVJBcUZXWVVRTXRiV0VoUFZpRXNEcVU?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1795950000,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -255,6 +301,17 @@
   ],
   "cim": "2,706 Tesla, Inc. $TSLA Shares Sold by Inspire Advisors LLC - MarketBeat",
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU2JFc2RYZUp6Mjk5Z2FEM3hqNmFjZnZEUWdFY0ZLOU50enI3TEdzTnBXT3FKcUotRkFBSm5vSF9TYnhOUXFpYVliYVdpS2d1VDVhR1RuWG53TTdLZ3NVN3F2VXM0eXVIbnB5d0gtem1Pd0lRX05QM1RhZ0tzd2o5NFJHWEpCdWpiU0dDQUZIbXBGYndxSGFINnhueWtxVUk5TzNVU012anlKY3ZTNEh3bXlXUGZQVzQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795949460,
+  "forras": "Trump – beszéd (magyarul)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump embargója a katasztrófa szélére sodort egy országot - Privátbankár.hu",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM2w4WnVlOERadmhaekx2dFhqejVqd3J3N3gtLUYtZmF3SmJfVHhObnRzMG42aGRRS0NUX0lwRWZHdm1NRGxwNDl5REdacDlEeTEzTmRWVHZHeldWZDU4dXBmQ01QdF9IYWNwRm5vZFpfV2s4OXlTMUlzRXdzSVRyWGl5VGlSTnF0YnJKLTZmdnRtSHROWUx0dlhRVktqbU9HOHFya0tJdw?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -842,63 +899,6 @@
   ],
   "cim": "S&P 500 Enters Correction as Historical Data Signals Recovery - Limapagi",
   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40ZkxXRjZiNFBHTVhmZG5YSmlkREpTcUpHakFxcXJ5eTR0S0N4SGZFeHNiOEZOSWdreWUxdHRVMFMxYnFDbFJzcEg4S2JHWU5zdkdWQWdCdzlybXZyeV9FRGlSdmR0N0dmWGt2ME1RVHNXSXRoOElDMDU1SQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795944406,
-  "forras": "Wall Street Journal",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Treasury Yields Gain As U.S. Equities Rally - WSJ",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMy1aZXhiVjBaS2RzMmxBdmx2Nk9zekJRT1dpWDlvOVZ1M05QNllocHRpSDZ4OXZIM1dEMWdyekpjMHgzVk9zOWd0b3dsU3J6b0lyaURkSElnV1p3bTBkZ1hQT2d1TnlYRHNXTk1tQ0FCcGp3eXlMSU9IZGxCamhGZE5mRHVfOXJOZW5wUTVDa2ptOU80OE93ODMyQmFyQ3JMTnJKN2FmWk12QQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795944300,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "S&P 500 Slips Into Correction as Nvidia Turmoil and Anthropic's $1.8 Trillion IPO Rattle AI Trade - BigGo Finance",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LU3NCbFhIa3d2ajBLd0t3aFZZYmYxS0R5bDBRcEdFc0hXbTQ5dDR2alJuWk55ZWlWVnZNTkN3OXNqNGZzNjFwU3RqMUM5ak5tWmotVVF2TlVXVFBBWnhjTVMxS1VhNjV2blY0RnM4RTFOSnBXNHc?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795944130,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Stock Market Correction: History Says Investors Who Make This 1 Decision Will Win. - The Globe and Mail",
-  "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOd0pwdVdrdE80b0kyZTJHWTJob0RNSktiUG1jN2dqVjhnU01ZSXY4NTRmT0QyblNWQ1BhYkNuekFkQzhkeU42dG5MQ0xFclRpcEpQLXM3MkJkMXRDUXZBdk8zcTJHRzZFQnE5S2lhUDJRNG9QY09IVl90am03NXBiS1VmcmZYbHpicGpubGNEbERCSXo1ZFhxaU9TU3ZPSm0xLVl0NEtTM2JNV0gtTGwyeVJQOXFjTzMyZUNackx6dEVQTU5HX0k3M0UycTZsQjBnSWhkVkF1V2JoamMzZC1ac3JVcDJpSGZjY2pZR1k1SDkzeGxOXzJWRXZR?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795943943,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Kripto",
-   "Blue chip"
-  ],
-  "cim": "Stanley Druckenmiller sells Alphabet, buys Western Digital stock - Crypto Briefing",
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcmltai1qdFRhSDdtazhIX3dSeVBoeDBTMk5zZ2N6VTR6VldHWkJJWXFMb0tQeHNKY1FTR0ZzWEVoZm82RGpsdkxOX0k2MmxDYmhXYk1tSlBFLXpZalYtbHAzcnlPZlZuTG9obFlpNTR1VmhKUjM5VHVWUTM5SFpDVk8zQQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795943939,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Micron Technology Stock Down 47%: Analysis and Future Outlook - Intellectia AI",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObkJqemdKa0dJN2FISWxibEhabVExWEdjUHgzeFlVNzJuTGpQX2JSNkIyR2VfdGxKQ0xOZFJjMHZwMUxtWGFfRTFYeFh1MlhjRFBVenlVWEdxdzhwYjlkM1JpMUdQNzljNmtkU04zXzZzb1FkWUd5QnI5THExUzk4U1JjbnRNTXlwd21RVlpDWVNsS2s4SWROSA?oc=5",
   "surgos": false,
   "eredeti": ""
  }
