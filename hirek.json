@@ -1,5 +1,61 @@
 [
  {
+  "ido": 1795981023,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Nvidia stock shows strong 5-year growth potential but faces risks including SEC probe and CEO issues. - Pluang",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV3N6bDZrY0NjT0o4ZmRlMWV5Q0xCZlU1QzFKYS1FNWU4T0RNeUJoXzEwcmRTcmVpUHVpVFJnek54RTZaaks4Qm5BR1UzT2E5aWVscGpOWTRhSXdzQjRpeEJUVHNLdFg3SkYycUNITF83RGZmVkE4a3Bhb0Z4TUc2VENIZGpyRGhzSmMwdg?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795981020,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Nvidia (NASDAQ: NVDA) Could Return 177% By End Of 2027 While Palantir (NASDAQ: PLTR) Faces A Steep Valuation Cliff - www.foreignpolicyjournal.com",
+  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPejZob1QxWDZGQWEwRVlldE1SX1lqRFdScGRrVGFxblBoMjVpT3I3WUJicUtkTUhKUXFyN2hJMTJ5Qk1wMjRRWnJxS0hac280R093Q2U3dHlxcHhTTFVrYUNQa3A1aUZuZExDM19nb0NFV01Ub3lidjdFUkROV3FSR1JBVElGYWRFWS15M3RwWXdiODRFWkZ6WWEzMDNrWjBaRmxrbUN5ajR4S1FjVkN5ei1HOTJLeEhabVhRbGFlRUltSWZUVlJXOVd5ZlQ4RWE0LVpnNTF2R0FKdmY5OXpyb05VZUNibFl1M2hoZA?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795980873,
+  "forras": "Trump – beszéd (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "‘How About Over Here’: Trump Puts Officials on the Spot During Disaster Relief Meeting as Viewers Accuse Him of Begging for Praise - Atlanta Black Star",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQ3FXaWQwdzgtSmNjVlNOdWVYWC10UmF5N0h5WUtvZG8zN0YzVkx3UFNlb2szcFp6ajBLQ1Z2Q3BGeU9MM1Y4YjV5RTRDTExBMHNSUlQyWm1wU2IwRmEtREpGV29wV3prZEhzOU9wbjdOZlVNWEhXY3RlTWRxZzZJSlQxeGp3SkNvdW9hZ1M3WnNwRE1yRThGWjB5cV91SElISDlFWmNBYkEtZEgwZWRTVjdCaldGSG1EZk45c1JiTk9mcTZMREh5N1c4OENEVEhWQU1ERmF1NkI?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795980852,
+  "forras": "Wall Street Journal",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Exclusive | Venezuelans Sour on Trump’s Post-Maduro Strategy - WSJ",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSy10NkhnWlBVS2U5cE52NDJkTTAyVHNTZHVmbjRFVmZUcHNfTjhjNHVUOFJIODBaRmNOdFBlTkUzbjBFUlpoNzM5QW05NktXbFM5QUgzSGVhaGtsRWNpUkYxQzZ5d1dFZ24yNlFNZnhkXzZESTZOUDlMV0ZneUthN3hmSC1xb0pyZWZjWVJFdHNKdVdZQWc?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795979640,
+  "forras": "Trump – beszéd (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Volodymyr Zelensky condemns Donald Trump's remark calling Vladimir Putin his 'friend' - Wonderwall",
+  "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQbzBCUFlNSjJ3Z2RNUkpiUEtVRW5QVjgxNERqUTVwTVdUeElOMWV4TzAyeUVuVXl3SVdkRXhxUktIWGxGUFJvazNheGVuWlZ0MjBsT1JaUnlWeGplMmtfMUhKYnVzSVpuRklUYXN3bFM0R1hqQnU5ZXAwTlJuZGRELUliSHozQ1ZBX0Eyai1YbzlFZXNndWlCVFRUM2FKVU9TSkptQnBEYWU5UnkyVkRQT0lzb25LaEFtTkJkaVlrclJzemhmZi0tYWxYQm9IWnpXNmQ5emQwUHdjaUhTYWt3T1lDYkZuaE5UZUk4Q3Z0U2VOUnJGN2lPVlRLVk5pVUdQZXNLVGo0U0tzUjVyeGFmNFB0S3M?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1795979082,
   "forras": "Trump – háború (Google News)",
   "temak": [
@@ -848,63 +904,6 @@
   ],
   "cim": "Trump Renames Lake Ontario Lake America Amid Canada Dispute - cwibc.co.id",
   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sWEYwVExZTUlRX196NlVFY2liU3VTY2RYNm43NzlKOUNLaXYyeGZpUmhhMnRGdWhXbWJwS1M1UHBXX2tvTmg0M1NWTzVBa25xcGY5UEtiZ0taMHVtd0E?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795967281,
-  "forras": "Investing.com",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "U.S. to tighten chip export controls if China diversion confirmed, Trump aide says",
-  "link": "https://www.investing.com/news/company-news/us-to-tighten-chip-export-controls-if-china-diversion-confirmed-trump-aide-says-5054566",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795967063,
-  "forras": "Wall Street Journal",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "GMR Solutions Inc. (GMRS) Stock Price Today - The Wall Street Journal - WSJ",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HcEdDZnZwSmdoU3JzQk9teUJsbVVhbGtCcDBDQkY2UmVsLVctUElCek5DTzk5WGNyT2lfNHp6ai0wbzhxNzkwUUs3M0JSWkR3TWF3Rw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795966884,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump",
-   "Világgazdaság"
-  ],
-  "cim": "Republican Lawmakers Rebel Against Trump's Tariffs - 조선일보",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ3JFLURPY2VxVFk1UGMwTWwyZTU2Q1ZPQ0IxUzlnS2FaaHF1eUpkOVY1NDVobWpueWxkcjlKSG5oWExsX2xUcjg5eFhUa2VsTnktMVd6eXk0OWZrV3FqZlJuU0cxN2RGcWZuMExwMllxb08tVUxSQ0JhLUE2SkRLWjFONHE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795966630,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump Labelled 'The Biggest Loser Of Any President' By Peter Schiff As US Trade Deficit Hits $149.5B - inkl",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNXFmbjRGRlhCYTU2cHJXaEcwZGFJZ0VGdjlGYUNFc2g1eUQzdXZRWnc4LW5Qd0JIYk9yNV9xT2xqNFpGRUVnZHNkbnJRZXZTUHozbEhtQ0kwaUlJNTI0Y1lxYk5KWElwbVRuZEdTeDhPclAxQjJ3WnA5Q21lbV9odjF3MXhMUjVWc3RMeXQ2WEJ0TnpGNTZ0dXQ2NVhRRDI4SnNXMWZCbHJISEVUSWJMSThYaVJ5WGdRbEZuMlN2Ync?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795966369,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump Targets Fox News Host Shannon Bream Over Use of 'Artificial Intelligence' as He Pushes 'Super Intelligence' - RadarOnline",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS2dKR040d1FfaEVOSjI2bE10Q0pLMl9laHM1ejZvbXJVZEQzd3ZiXy02clBtM1pFSUNOcWtVVTljeExENEdMQ2gyano5VzZ0UGM5WXNUdkxqbFpVdkFnWms4NDE2Tjl4bzEtVFJHT0xFb1c2TW9icVBMOHNiRHlmNEV3WUcxQ3VaY3dKMHdtdDRQaDBTb1NhcWUzalhwdGxQbU5Nak1sOGN5YmRMVkpfNDlxM2ZRbjcy?oc=5",
   "surgos": false,
   "eredeti": ""
  }
