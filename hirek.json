@@ -1,5 +1,16 @@
 [
  {
+  "ido": 1795977960,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Világgazdaság"
+  ],
+  "cim": "Hát ez ennyi volt: nem tudott megállapodni az OPEC",
+  "link": "https://www.portfolio.hu/global/20261129/hat-ez-ennyi-volt-nem-tudott-megallapodni-az-opec-879974",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1795977325,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -123,6 +134,17 @@
   ],
   "cim": "Nvidia And AMD AI Server Demand Puts Wiwynn Stock In Focus - Simply Wall St",
   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM1BGUkcyUHVTb09yeGhxNmYtNXhhRUlKV0gzZ01XTV9ZMzRKRjlMWXF5SGZtS0tiUzdmWU1TUVdLUkM3ZlFNMWNhVTlXQmxsUFR5eXYxaHFLS043WUwyTkNtMjJsWERBQTRqQnB6ZUxCakRaTV9HOHFpUzNfQldPRWNwRlBvRjhqdXZHWjhpX1MtMmp6Q3RnVmFzZXNMZ3RpWlVGM3E1MFlaME9teU9rcGhUUE9sOTZRZnJKWHlacUVDZ9IBxwFBVV95cUxNTFZOOW5CcDBkSXlzcVdNWlc3NXpvZzVhOVJDbVJvWGR3dHRoam1QdzRnUW52N0lhRy1kNTNkTEdPbGxCajhVSU04QnZVZWNKdTMtVDYtaWpSY0t0cUdwRUpXaXZJZjNnVTJsNl9yMDBzc3d3LXlGYWptejNwZEdPazhuVDBvYmRScnlCZjFDTUR3Sm1QcDBKVUNuaUNMcFNKNDdidHpCcjBxTnE4cUNaUS1iUzlTVGFERDZOZXdaNjNRVHNYSVE0?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795975500,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "S&P 500 Surges 5.6% in a Week, Biggest Gain in a Year; Wall Street Split on What Comes Next - BigGo Finance",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FdUFHdGNqdzFVRko1OTUtVVJ0OHVtYzhNX0ZzbHpFdWhMV1pxS2pCMEdYQ0VtLThvaldwZU45OVJTVHBYZ2MxMEJOeFl1Sks1Vk9uZHBJTGs4dVVBQ1JNdU1GWUVfVkNkU1VTSW1Yc2RjSE5tMGc?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -887,28 +909,6 @@
   ],
   "cim": "'Finish This': Nikki Haley Reveals the Exact Moment Trump’s Iran Strategy ‘Went Wrong’ - Townhall",
   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRWJUNkZNZWZyRTQ5WDJLa05hY0hKaENzbWVCdkNxUkh1ajZibHh1aTNrOEkxanlMSXhHd0o5ZngzeTRaYURSQjg5d204S3JleWJlMlo3djJMY0pxT0FSYU1odW14U0lhU2NFVHQzYnVKdG5jdUVJX010NWtyb2oyYVctcVFrelE5N3lUWk5Ub3YtcFdoVTk3Y3h6TlhVb2lEZWxqQnp3aHZRZjZjN3I0eU9wSlZRemlrMFl5alpVd2Z4YmFGclNTaHFRbVZTWVZjYlNV?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795964975,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Kripto"
-  ],
-  "cim": "Nvidia’s CEO return fails to resolve AI market challenges: Canaccord - Crypto Briefing",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMDVqakowTzZqQUNZeUlJNnZhZWFwRnJLbWhLY19WbWU1bGtSclp5WDBFOHBIZ2JCUjR3aXplZW12Y2tHMWNVa3ZBQVNMSzkxcmxJU0ZrMzFVUVBUV3RXSVNicmhuc2NORmZIYnpBTHJVMzFDY2ZXYXJzWkYxQXdhZ1lVcnZvalJiTWFlWmo0c3dIVTU2NGh4emlB?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795964880,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Democratic governor says he set up Trump accounts for his children - The Hill",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX093bjJZejhtVUhFZEF0ZURWZW5hVFFyZDN6YjJ4Ty1wMEZ1THpDS2loSG9nRlpia0o0M0hpaXJZS3VoTmp6em1SVnBvZUE0RTNvYWpYUWVtbHFnXzRXNWVFMURpNDVHS3NUSWpQUjFvUkxBVUR2c3BERVVsQ1JzY1ZVV3lWdU5r0gGOAUFVX3lxTE91N0g3QnlVeUhfandkZmVLWnNtODZnaUJWeXk3OUZrSjl1ZmN1UVE4bS1EZzB5aFU2MUZkWC0tWk1pWDQwa3VwWHJySzE4d19NQ3NucTFWcWVqR2VoNU14cVVFTVRvN2dVbjRJeWhUQ0o0bXFnRDFyX0tSdlJVTnlnbmhBWGpCdVZhSUxDUkE?oc=5",
   "surgos": false,
   "eredeti": ""
  }
