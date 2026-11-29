@@ -68,6 +68,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1795949633,
+  "forras": "Bloomberg",
+  "temak": [
+   "Világgazdaság"
+  ],
+  "cim": "Niger Dispute With Chinese Oil Firms Escalates Over Payments",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-29/niger-dispute-with-chinese-oil-firms-escalates-over-payments",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1795949512,
   "forras": "Blue chip 2 (Google News)",
   "temak": [
@@ -197,6 +208,29 @@
   ],
   "cim": "Putyint maga mellé emelte Trump és Hszi Csin-ping - | hvg.hu",
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb01HbnJwOS1lTTdEZkZza3VYUGhXOFZOSkc0QTdlRVc3SWVaRzVIYkQxWE5zOWtCb282RnlkamJOYk4zTWNMaFpobnhCcGpYNmt2U29MYnY1YkVwWFlwcV85dENVclRyeS1icVBveU5UQnJ6dlNScTZaTFNYWUIzVFdOSHNnTzBfYXVScjI2MXo0M1RjbzVlTWU0dWlWVEh0MS1GSA?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795947839,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump fires DHS secretary Kristi Noem, replaces her with Sen. Markwayne Mullin - ABC News - Breaking News, Latest News and Videos",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQejRNeDdaRXJuRV80M0kzSVR3b1hmcG1JZE9fTG1takY0dklqMC12MzlDT2x5S0lhQndBUTB6X0xzSDlDc0M4dWhSSzRaTGMyZkpmMUpJWVlqblNlRm9fT2RlVHlYcExrR2pqblg5YUlIb1pMcVhMbGtCVzJ0MlhPbW1xdmozNjVTRDBySmxCcm5MSFZxdHc4QklmcTFERVEwZ0NKWUxjUE5wWGEtWWxMbdIBtgFBVV95cUxQQ0pmMk1YV3NMSG5IOEg1VVV5TDdrYWdvN0pBaExDMW5HYXhoanJQNVBEcmt0NlMyaHZndUo3N2dFWDB1RnQ0VkhtQnp5Vk1DWl9ybXBTUnJzdkFPWFpYdWtzUmhaTV82Z1U4bkV1d1RYaGg2N0UyMGFMeUdJM21JVWpMb3lMbUc4bXRzT3ZBU0hWQkNHdnI0dHhMM2FfMHQxREJYRUdGN1o3S284WUZXRDBXUjh0Zw?oc=5",
+  "surgos": true,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795947132,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "6 Trump officials shift to military housing amid fears of Iranian attacks: Report - Inshorts",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQ25hVXM5d0VXRGdHTmloU1BzVkZYNExCOTJqMXlaMFdaUkNBRHZRcVRpN0NObWhuWGo0a0t4aTRtQ0xMU1p4YmNhdUxyU0tyTlZPeHhodkdUbFZLSVYxeVFFRDc4bjh0bUkyX3ZmaXA1eFQzM0laUDZzX1AzSjhJSEtCdTZUQlVxaFY5aV9Oc3JTUGktOWU4ZlFfOVBsLUdHWnlGdUlCdTRYb3Y0TmQ3U0JBb1hjcF9hcGxid2FkanRlZw?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -863,39 +897,6 @@
   ],
   "cim": "Amazon.com, Inc. $AMZN Stock Position Cut by DMKC Advisory Services LLC - MarketBeat",
   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWld2eHBFV29CT3FETVdtTm9rV1dQRnRXZzBzUlV5ZlBraWRWUGlabjdMc3RFSFNXSGQ3bW1vZy1KLXhjSkNmdF8wMERpUU5QbV9sNUliZjktZ29obkR2d1c0bXFSVDhwU0g5QmJKMGktb0VjcFA3RWRVVzgxeGt2elZTWUR1ampueWxPbG1aRGNlZ0lMdTJ3aDB3dURndWtsTXd4aFh5LVdTNVJGODhKV1ZkREtOSV9jWGhybHZpS0FvNTdvTDlN?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795941423,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Apple Inc. $AAPL Shares Sold by Costello Asset Management INC - MarketBeat",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMnNlODNSZHJSemJubmM1U193eDM5NTVFaDc2eDZsNGVMWEk4VjV4UDhtOHA5S3AtLWlTQnhLSFE4cnR3VDBleUdlZy1wbFNxOEktd1g5R3AweW1ORC1XdGtzOVZjYmM4Z21POUp3MjhvQTVHU3Q2NjQ1UzBnWjRyalprU2ZhdEVVS0F3amRiVGlqc0Y3bDYwSmZXZDFOVU1jQy0zZWxUTTE3OWpYVFdFeGpKUmJTLXY1eXVRZA?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795941423,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Apple Inc. $AAPL Stock: Bfsg LLC Grows Holdings - MarketBeat",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbzl5VE9Rc05obl80RFFDV2FBZlRhTDZtVXhKYXdIaXpPcndfMDVpeEJTYlRnQWs4OGxUeDU0WEh3VG8wZVg5MHRXY3c1T0ZDbXQ4SXFsVzhib2ZZNkVvYVBHaUFWMzZUaENhMkNHdW1TZEpJWlg3aHdvSkw2ZE9FZS1JdWFkTEozRmtla3N5TnpGVkdWbENBNURfQmZGUUFYcXNPeEhHbGg?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795941300,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Freedom Capital's Jay Woods Says S&P 500 Rally Is a Countertrend Bounce, Sees Retest of 7,000-7,100 - BigGo Finance",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kYXRYNEpfUlRLTDkwR1YtTzFMOHo2WjV3OU1pZ2dxdnhXbmpGenVzcWZhYjU4VjZhR3hFcnRiZEkwZ0pPWjRnMnh0YnBDTlhzWUZHX0dRMElNRThFdEFWRnotVnZvT014WHdkalprdzA5bnotQ1E?oc=5",
   "surgos": false,
   "eredeti": ""
  }
