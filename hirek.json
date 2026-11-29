@@ -1,5 +1,50 @@
 [
  {
+  "ido": 1795943522,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron) - The Motley Fool",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYlhGdjBpVEpPMkQ3ZDVtaHNjaV96cktrY0g5QmE2X29UMkxUMUZxc1VzN3lrMmNWVzdTR0hCekhfVVh2RjhualRUZGs5eHFQMUFoYnJpREFidm9rMERQdlFDVVNaRlNkcldubWlhbTFFQWVsTEQ3SmNPSWI4d0lvU204RVBYRVBfSkhkbXhibFBDWm10V3lVYjhyellJclh3MWhYRklNc2Vldw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795943454,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Micron's stock seen rising 34% by 2030 despite a cooling memory chip boom. - Pluang",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56RnIxRThHaHFnTl9PZ0t4ZkthUThLTmZldTZTeGkyQkFwZnhmQ1VBUE9rYTlGVXQxaTB1YU82THh0RDdEUHktNDd6VlVrR0VObjJjTkEtUHhKVTlYZldLREdBMVpwNlJxT1JLMmJpU091WW1OTG5j?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795942935,
+  "forras": "Wall Street Journal",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Aaron Rodgers Crashes America’s Thanksgiving - WSJ",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVEIxbDJDNHR6UHdXWFo1dWJMM3RudmNQUkR5NzN0eFlkV2pXQnRSYTJ3RmRYYlhlSDR6bW11bFpwN21IYVY4SDdnTXJxTUp6SWpwdEZoNDJ5WHlLYnZpUTFWTmNrWE1ubG9pRXFhZmVpaEtVTl9zb3lnOHpEZ001bHZ0T2RlMkk?oc=5",
+  "surgos": true,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795942658,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "US presses Israel to advance Trump's Gaza plan - Israel Hayom",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSWZDc1pEUG8xekstQTVCa3diNjVObzdFMFdMeXRJVTdybXZzNlExS3NxeDEwQ3ZIQVliR21zenVnQkowZXN1Z1hwWm9ycmlTMnpyek9wN185dDczWUtIaDRPbmRkTFhUX0FHR1BRcHBnSW1nU0pjbUUwSzF5SnJVR1dFS2o5bWkyeFo5Y0xR?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1795942260,
   "forras": "Portfolio.hu",
   "temak": [
@@ -117,6 +162,17 @@
   ],
   "cim": "Apple Inc. $AAPL Stock: Bfsg LLC Grows Holdings - MarketBeat",
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbzl5VE9Rc05obl80RFFDV2FBZlRhTDZtVXhKYXdIaXpPcndfMDVpeEJTYlRnQWs4OGxUeDU0WEh3VG8wZVg5MHRXY3c1T0ZDbXQ4SXFsVzhib2ZZNkVvYVBHaUFWMzZUaENhMkNHdW1TZEpJWlg3aHdvSkw2ZE9FZS1JdWFkTEozRmtla3N5TnpGVkdWbENBNURfQmZGUUFYcXNPeEhHbGg?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795941300,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Freedom Capital's Jay Woods Says S&P 500 Rally Is a Countertrend Bounce, Sees Retest of 7,000-7,100 - BigGo Finance",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kYXRYNEpfUlRLTDkwR1YtTzFMOHo2WjV3OU1pZ2dxdnhXbmpGenVzcWZhYjU4VjZhR3hFcnRiZEkwZ0pPWjRnMnh0YnBDTlhzWUZHX0dRMElNRThFdEFWRnotVnZvT014WHdkalprdzA5bnotQ1E?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -383,6 +439,17 @@
   ],
   "cim": "Intel Corporation (NASDAQ:INTC) Stock Rated \"Hold\" by Sell-Side Analysts - MarketBeat",
   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdnU2dXRIdGo5dnRFYVZuVW41eEtGTTdFRG5qZWQyYUNwa0ljYVJ0SC05N0Z1TmpTUy1KT3JLVENkZDk3X1VrYW8wSzlid3Z6UUdsNnVaVVluYzNoQ3B6Ul9YMzJhYlpXdllEYVZ3Y0R0Y05OVE5fME5BS0R6SXBqcGllLTlSTHBHZkRpUUhPYUY5a1BXZ2NnRlV3VXV4NEhkVHJVTE9UNkZFVi1lV19TRDBlS3NXS1RuQjNJT0ZneVNnWDN0VDJPUWhNZnY?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795938398,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Világgazdaság"
+  ],
+  "cim": "Fresh US tariff for Bangladesh, 13 other countries - The Daily Star",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMU1XeG95MXVUVVNQTTZxMUJBTVhIRUp2d09EVnczck1OSmFZb1RUUFJsYjN4cENmQU92MVFEZkRMTVRQOUdiQkRUVTN2WnFKX2RjeC1taml0QmRUUGk0R1dLY3RMcEw4cm0yNGtXcGNjUWE4MUI1cDZSWGpKZVRzOXZVTkpkZUhPdG95LUJuUy1Rdm5LZWNTRkhEX1ZTRHpwQ2lmZ25R?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -823,73 +890,6 @@
   ],
   "cim": "Stephen Miller praises Iowa Democrat Rob Sand after Trump criticizes him over explosives blast - MEAWW News",
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOM0tjY3dVbThNT19TYklZNGJOcDZaaUJ1RC1PNTZodHFSVUF3Sy1ZbncwelhHRTl6YjVnWmJfNnpoN3ZPeXFrMVdDMHJNbnRoYkI2T05qYWJwUTkzU1NwNlRRRjNIQTRjdEp3R2ZZNU1ocFEyYm9PNnlkN2NkSlhNamwwc2tPQ0g2cXF4OWRoZEVQNFVwNXN5anltazYtdDFNalcydXd6Um5mOTlXTVhjWUw5VTFpeGpF?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795927798,
-  "forras": "Negyedéves jelentések (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Nano Nuclear Energy Q4 2026 Earnings Date and Estimates - MarketBeat",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbHR4MGFncWNUbkNfNkJOZzIzWVZBMS1KYWVfTm56dFZhLTdLVVZ2b1VBZHdUZkpDdDlSQURKNXZYNEJrc1dJSUlSTF9mSW5lbXBSaXpqUzBoMVJqRVFTbEI2dHpUY2JvZTgzald0WHFueUlVUWZFNnIwUkhDbEljTjhOUXVwZG55RWRtRHFR?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795927417,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Apple shares bought 10 years ago hit $1M, payin... - Pluang",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR0UydlpfZ1ZqZjNvNEcxc2VXaUxqRExGZ2UwOUFQTXFxSzRSZWlvMGoyVmRKaVgtYnljbkVTazJscDVhT1ZsLXROSTJHY25yY0YxWklvNklVcjAyd1JxN1J2WVgyYmYyc2M3VjNpLXFpNXVlTEdPc0diTzBnNDZQckFVN0R6T2VzdWgyUWwzUQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795927413,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Warren Buffett Said \"Mr. Market Is There to Serve You, Not to Guide You.\" It's the Best Rule I Know for a Stock Market Correction. - The Globe and Mail",
-  "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNQWlENTdDTnRaWDFzQTdHS1A4QWRYeEg2dmR5VHlFNTFyZUNlbXVoMDd1bDA5UlhCN2Y4Q0paczI1bnI1VDhLNGc1NDVBUWlPU0hyaFRYcE1xWmdmTDJDVkU0cUpHa3VMYjhFTWltWG10WEN2RXBGNW5ROV9yRzNhU0R2ZWZaWjVuSDQ3b0ZER1c0bGt5dWZTZUxvR0RzLXdnME0tVllNal84NHRHQnVBN3hKSHpCTTNFcVdnQVkyaFo5bTl5aG9tamJZYWtsLWttS05YQTgtaUlTTkdoWVVDMjd2NFZpQWJpeHNGRE4wWFM3ZGtNQWQ2bVNnTnpob2psLTdRMWlWVDFUUmcwbzN0dEE1Ri1uYThoaXRwU1NUMjJvRzNoeU5Pc3RiNnQxLVAyZks2bw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795926180,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Apple Just Closed at a Record High. The 700 Shares a 66-Year-Old Bought 10 Years Ago Are Now Worth $1 Million and Pay Him $252 a Month. Selling It All at Once Would Cost $183,000 in Federal Tax - 24/7 Wall St.",
-  "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNZUhYU1NLdTJBRm1lOC1id1BnUE1zWlRsalB5RVBXS3Vacm1LV0Z5NGQyanZOQlJ6Z0laZGkycTNjSXBGMHk5aFpvOFNSRURKcFdBXzFJT3NyR0FGNEFJS0w5OTdoTTh6b1BVelFzOEYtZXVTd3Z6WnZJM0NXM2pKb181QjJrTmJ0QUVTY2FaTWZ4emJOMm5Sakxfei1ITVo4T2Z0QVNHc1E1bGpTRmZpOUNHSHFlMXZ2Z2xZN1FoMFl4T05SLWZkTEtDbk5Ma09RTUZkMzB6bG5JTXo3QVZWMmFQUDN4WDFfUTdETDhGNjRKTFJjaVBwbWhpUzItTmdJNUpkb1dxdktPX2tlUkxuWTdscGFfdThrTU1zUVo5dVVyS1B3SzZLMW1JTXZ4b01HRWtkN1Bwek9KSzYtaDFwcGRsQnNFSWNsOUxuQncwYzU?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795925784,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump",
-   "Világgazdaság"
-  ],
-  "cim": "Democrats Face Hurdles in Reversing Trump's New Tariffs - Demokratis.co.id",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00em9vM3FzdjZxX1VMcDlfTWdKR1c3THROTTM2MHRvVGcyaDExWk15dFJCckY4bDczTFlPcnhCTmJVdGdkeVNBOWk1OTlLcE55V3dPcGVHSHoxNXlnYVdlSzdYLUFjczBLLVc4?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795925417,
-  "forras": "Bloomberg",
-  "temak": [
-   "Kripto"
-  ],
-  "cim": "Binance Widens Stock Trading in Push Into Traditional Finance",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-29/binance-widens-stock-trading-in-push-into-traditional-finance",
   "surgos": false,
   "eredeti": ""
  }
