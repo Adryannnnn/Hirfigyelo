@@ -1,5 +1,62 @@
 [
  {
+  "ido": 1795910400,
+  "forras": "Bloomberg",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795910296,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown - Al Jazeera",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ1hhcGJTN3puXzRxX1lidE5TMmprOFdlSEg0cTFrQjNCdjVFMVJLd0dsN2hfT2xPbHE4MmxmcHV6NHM1ZHBuMGxDeHlPbW1lRzRIc1h4OWk0anlWNlUtMXZ0ZzQ0a09TWUhFZGJiNlRDdUdMdkNvdWtTMkdTZEpXWlN2NUZScnNYQ3c4dlViSl9iTXBBWmhsM2FmX2NuNW8yZmUwbWJoaEFycF8zV09RQnVtYW_SAboBQVVfeXFMT1hheDhvMUtZaTVHNXVkSmZnaEdhTVdRZmUzV0l0d0s4RjdyajI5XzNTVFdwVHBXT0dqcGZFLThqM0VNdVpMZWs5QUh4WFBST1NIbFhkb0gzc3pkS2tCeHpnVHN0TVgxc1FxTEFxa1hZc2NxRWt6ZTQ5VW5kdjdFUE5OYzdhRVNQSElnZDRlRk9uT3BqT1BVOGRDTk9maEhadXNZTmFzQTdhaF9QZkZSc01ET1Vwekd3akxn?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795909989,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump Shares 'Veto Corleone' Image as GOP Loses Control - Wisevoter",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTzFhN2tpaW9uRllZZWl4clZNNWJ4enZqRjhRY0U2VUNpLWI3WXVOTUYzQ01vN25qR2JNNm9GTG9QZ0tiSzVDWkh4Z20zcTZ3N042emw3SGhuNWlCLVEzeXd5VHc4QXg1dGVlZTdlaDBZVnBxTzFRMGlxMURuSGFfY04wUWhxZUc0TEZYS2tzcw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795909888,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Kripto",
+   "Blue chip"
+  ],
+  "cim": "Nvidia stock drops 26% in November, worst month since April 2022 - Crypto Briefing",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSnFDZUtQSk9XSF9qaVNwVklDUElNLUdwTjY0T3NGZXRHNnJkWk9iMkktUGdxYmttTTdhb1BRZFNkZm9lM3pvLXFNTENFbzBNcEFkTER2bTVWa1pZSWtLSWozY1FDb3VMS2JpQWxBNkgyMEMzWndaWDQyb1JzQ0hOSDZPcUIxVlBIT0dENHJmREVndzhj?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795909622,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Nvidia Is Headed for Its Worst Month Since April 2022. History Says What the Stock Usually Did Next. - The Motley Fool",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOWtsVUVYRmUzTHNzb0IyUlJTYzVSbnhPTlVJOFdZRkhBdkoxLTdheGM4S2pFRW1jR3Nyd2FtZjJnOVZVN2NaeDdrMnNaREVrR0I2ZHJfaWtzVndMSGpLalFLakpUQ1NKdW04M0VwVkoxZHFLRzUxeWI0bWlnWjZWdGl6N1RJRnJ1dWpZRjVLRUVobk90ZmdQTVRNN211ekFhWUpaVlNsTzVSQ2N1OG9ISVNIb0poQWVZUElUYVdkOHRJdE5XUGNhYk1HeUVBaURZTkpLSHFWODg?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1795909318,
   "forras": "Trump – háború (Google News)",
   "temak": [
@@ -43,6 +100,28 @@
   ],
   "cim": "Trump may be 'secretly waiting' for new Congress to pin historic blunder on Dems: expert - Raw Story",
   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmV2JBMXBqOHVTM3d3dVFsVHNzQXNxU3dVV1JsX3J5UURmeUxHZnJTeklSdkhJLUtCWkVhMGZ0UGEtM0VTNHA4cGtJRkFNT0R0MEZKbXFrY0MzMG_SAW5BVV95cUxNd2dUSTAwTk9kU3hyTTBqWUFPaTV4ODIyMTNzQkpSMkVkdnQtTGh5d1RJbUZOczdUX21VSmtqUE1PYmtaZVpBYTJ1Q2lhbkRwYUhXTnpGUUcwNERWRkh2MUNvZnNPSU03b0VVT29fQQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795906705,
+  "forras": "Investing.com",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Is selloff in copper prices a buying opportunity? Strategist answers",
+  "link": "https://www.investing.com/news/stock-market-news/is-selloff-in-copper-prices-a-buying-opportunity-strategist-answers-5054445",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795906051,
+  "forras": "Trump – beszéd (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "\"DON'T BUY OIL FROM TRUMP\" Queen of All Media Kris Aquino jokingly remarked to President Ferdinand Marcos Jr. that the Philippines should reconsider its oil purchases from the United States. “Please don’t buy oil from President Trump,” Aquino told Marc - Facebook",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUzlkT2JxNlN2UnNlY2Q3QnkwVF9xa0UxME1aMk9IQmZqMnE4SzJ1UHpEQmctemc0ZDRBME9ZdzhlRU9nM1JVbUpkbXlYS1RtMVcyTHpoMTNubjROYmpWSHJzU1NrS0wxQldkT28xWHF1T1d6cXhEakJMZndwaVFaNVV6X2pYWDhkeVBqcDh4QUc1YWJfUmoySDVKUl9yY3hqRXludTl1RjlvbVIxeHRSNHNRUjdTZjBfdlo0ME1uVzV5U0YzUjRhdjlTdjR6RFhwcGRTUUJpNGY?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -204,6 +283,19 @@
   ],
   "cim": "Second Federal Judge Blocks Trump's Revised Birthright Citizenship Orders - inkl",
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVTBPc2I0QVVkWGdwcklUVXhpdDFVcHdWYUJkTV9KZzRLRkU2d0FaenliSEw2NDFiNnpzNEJ1ZXFkalBISWc4bEdWNWs3emJTd3l0cjMxS050aWNfSlpOeDd1eDF5aFhMZWptMWZpRUN0UnBVOF9DcVQ1dHFIVUJGWHlqeW5UVV9rX0lzQkN6QkZzenlwTzlZTTBpWHZkMjA?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795899540,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump",
+   "Világgazdaság"
+  ],
+  "cim": "WATCH: Chinese academics speak on Trump's tariffs, South China Sea Code of Conduct - The Manila Times",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxON0FkVWNFLVlXMUdLX3pObndYX1JQV01Xdnc2M2JqXzVOVE5nQzRuVWdYT0NYbFNhY3ROZkNQXzkteVZwdy1RM2w2amhyYm9sUE4wY294NWZ0bmd2X1NXSGQ2QW9RQ0tQc1ZiZ2hZM1dxNkFEQWhWUzlBNzRVaHliWExmVTVOb0tKeG5oSEw4UkthTW1KdnROdmloeG5Mb3pYcU53Q1A4YlppbmNKVDhUUlJTczd2WXhvNWk1d2Voa1N2enM5OV9LQ3d1NTVRUdIB0wFBVV95cUxQSGNlRUJhaEx6dzRWYkxuM1lvUU1kX1gzZ285MmFteEdMZEtyU1lMR0NTNlc5UHhSeFp5SjJpYXE3Skp0Uld0c09SSFAtSXJXMUpOVmpxU252dXBVR0dMSk92WHR3eFpxNGFKamdFT09OcXhTd3RScl95dnRNcFdrQUFfTlFCRXRWNjlxMGxLOHRqenJyWmF1S3puXzJvcE9iZTNYamdsMGg2QXBpRzVaaVNUWDI1Yk9abUlSakItNHdrQzc0T0VIRzlSVWFvbDliLWpZ?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -814,96 +906,6 @@
   ],
   "cim": "How will the Democrats exert pressure on Trump to end the war? - The Business Standard",
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRWFnVDNPX1VjYTNhVV9xclo3a3J3UlRsZ2ZjWWdLWVNpNU9CVHBzZDN2REl5RFZHVlRwb3JmUXVQR3d0YW1DNWgxbzlCaUVCNHZHZVhSTXdtRzRLS3FvaGlUbFR4dTh3TEF3UlRDUUtuVjVwQXJVd1lrSURJMHRXM1FLY1lUVTZGMkZ0bjhfcmM3cU16aXFsVy1JcVo?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795888800,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Hageman reports stock trades well after deadline, including NVIDIA sell off - wyomingnewsnow.tv",
-  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPd2FHNDNDc0R3OFEzenhwdUI0ZDN2RDU2elIyak03Vk8tYnFsLThwTEtTSlhETlBrcGxjcDI0Nm4wNDJJRjNhNEwtNy1WUFhzMjFwZDZCMEt4V3o1SFUtNXYzM25aN2Nnd21wZjRxRzBaNEZaT3Y3Y3owSnozN3pBQ2hzYWdnaXlTTlFXRW9zN3BQMGdjcW9TLXFCZW55SzBqd1NES2pPenU3a1V0Z3Myc0lSbGJ1WVFZZVgzX0h3NkhDNzEzbnZTR3hCbk81NTFfdUVkT0RvYmp6Slc5M3M0ZldoR19hN3Z1LXRSWlR4TEw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795888575,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Why Does Trump INSULT Those Around Him? POTUS' Kin EXPOSES Secret With 'Mashed Potatoes' Bombshell - The Times of India",
-  "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOM1FGM0NNQVF6cmJxV280cG5nb0p4ODd2cndDN01wSWthTlp5VTZfRkJSam1ObDVfLVNGQ2d2RzR0UXlieTB0aHZwWWRqbEdUa2FsNjd1cnkyV09GM2J2c1lrajJJajBwY2pzRnhxSTRXWFdQWURnX1RHS3RiekxLMG1PZHRvczE5V3BqR3JIbnUzeXU3T05hWFFQWW5rbW5DUURZWlBQZTMzT0RWcUV5SG9ja1JSOGxTSEtCb3J1RTRKRnNrUWx5OGZQZF9ETEV6b2VEbkw2TGNDZjNKeTJBenBHcFBqV0ZIUE5kdTc0Zi1rYTJqejFYcUhXSGcwZXI0dkxXVHZ30gGLAkFVX3lxTFBFT0VfYWtGaFRiejVhREE3ZGhhcHJmSWhBdEJSZWlicl80Z0NfWFRZVU9wQ195bmh0ZkVJZDA4aWFaTDBLY2hPWVdlbHBNSGZqVjNheDg2YjFwMUpFR1NRSlRJZDZWUlo1RWJad1R4OERLYllVQlpyMzY5R1lWT2lpTVd5aHgxVHg1M0t6RVc2clA1aXl3cmF2VU03b2Z5eHdIQVQwZGRNdG5vcVlobG55RTFkZFFWalZvYkE2WDdSSmM3N2NFMDVSbzVkME1fTXFobHliR05PWHo5UDd1R0xpalp5WE94Vmh5N2pRZHdPSExJXy13QTltdV9seUt6b0otM2w3akVIdC1RUQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795888421,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Wall Street Rebounds as Dow, S&P 500 and Nasdaq Record Strongest Weekly Gains in Months - Tekedia",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd2N3bENDWVI0aU5tbzd5RGk1WGgzcFFMLXU0NUxueW9MbGNMZ0tiYUNCclRvckJ4dDRpOUtwTGoyYU1FZkdfZXpCeUhzUHlOT2hibGZLVVloTzh5dGhRTTE4Z1Zlb0RMX0tXRkNhVGJCR21ib0Rkd3Bnd1g4b0M3TnBsZmx4d2ppMW1VeE5nbHMtOFJrY1ltdW1GclBjQjJrbUFNRzAwYTFyTFVkcnFz?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795888201,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "(AMD) Volatility Zones as Tactical Triggers - Stock Traders Daily",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRXBWZTFzZFdVc1Bjek1zaWRDazVXQjFJZno5VmJKMGdSenl6NkRiYmREeDNiUFhIM05WMVlIZmdXTHI0ZzNrb2dEV3RwSHV5RXQ5bTRaclh4S2hjY2lWaGdWMVZFZDJyZ3RkaUJxNWZ6T3lia09pVnJxN2xXU29sYmtHQlBSTG9hczhCWFVrTTlwbUhob3Y4SUdFSHVSQXFkY2hSSzh0UDhwdmVFOXpmSVZ5QVUxdUJZRGhlc1VR?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795888015,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "JPMorgan Equity Premium Income ETF (JEPI) Stock Price Today: $56.73 - Pluang",
-  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zZmU0cGN5Wl8wOWxTaXJOZExGMzZhYzdrRlFwUzFsOThZTVZtMkh6NTFxbjVUS0tvdWVnX00wc243dWZZTU91aVIyZkRLR3hKTjg5dl9QN0k4QQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795887945,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "Tesla aims for a 30% stock rally by 2027, drive... - Pluang",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWjVsUHRxWHdWTkFVdERqSVhwaTNlaXhkOGVneWV3RHF4TVh2NkZaQVp6MFl3SE1PZzVmWEdVU3MtMjV3MXF6RWVweFF3dUQ3c3NCbUQwdmUxT1dOT2V4NVluZVJjbExJTk9QV1dET1BybXNDeENkOEkxZC1VbUFldHZHRVl3WDBvMEE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795887902,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Walmart and Costco Are Beating the S&P 500 and Nasdaq This Year. Here's the Better Buy for 2027. - The Motley Fool",
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZTF2Sm5MQVhiRTFHNDhFOGEwckxreXRSeFVKVDFyRTJBY1RFTklwendPMmtFc3dnbGlGUUJSXzNqWkVLa0dGU0RUYjVGMTRxTEZJdkJXOXYxdGo4OFYzejZPLWpSWDJhWERUc0V6eXdLam5nbVdnMU9uNEc2UWd0REdvWGdSaHpOUTh6R0o2cFRKVlhYeWNibUtsc3AxQUtGWkljMmlMc3Jndk0zYVJBN2VZR2FscGhNd1NYVEpKS01jeUJGYUVqVE8xWXl6dngw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795887240,
-  "forras": "Trump – beszéd (Google News)",
-  "temak": [
-   "Trump",
-   "Világgazdaság"
-  ],
-  "cim": "Carney’s Rival Heads to Washington in Bid to End Trump Tariffs - Newsweek",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSWFMMElxTWhqQktzTXFXY2c4N210LUZZRDhERTMzc29zR205ZVZ4Wm1tZVVpRW16a3FERndJcHdDM1RZeEhTWjJQN2JHQS1maEo0b3ZYNExUQ1p6Z2FueDgydDZOUzFuQnZBZzZESjV5MmhINHVqWGVaVGw0Z19KTW1RTXZHaC05a1hybUFB?oc=5",
   "surgos": false,
   "eredeti": ""
  }
