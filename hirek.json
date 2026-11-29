@@ -1,5 +1,17 @@
 [
  {
+  "ido": 1795919018,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Trump's Iran War Hits 9 Months as Adam Schiff Demands Congress Step In: 'Bring This War to an End' - Benzinga",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdng2WUN4VWlENDUycHcxeVhWeDlqbFZVSHNPU09kRy1YNHQwWHRhLTNkWDZZV2NCZF9tRDRQSmlXaXI2d3I5REVWZC05R2Z4SWlYNFBmZmRNWVlrc293WDNjNF96QU5BbUs1bmc1d1BjSVk1aFZ0Z1dxbzBYRU1FZG5EcngzUmY5cGZrQnlUZzM0RzBwVTlrWmg3VWp6UElrcHpzOXZSYWxFZlJWN3dGTDVhVnVreUx4RGdzWA?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1795918076,
   "forras": "Trump – háború (Google News)",
   "temak": [
@@ -75,6 +87,17 @@
   ],
   "cim": "Nasdaq, NYSE to Offer 23-Hour Trading to Dec 6 - Wisevoter",
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ0d0ZUh4TGVhMEpncUd2UEc5S19raEVZSC1FY05BVHFBNnV1M2M3V2g5Qno3RTd6Y2ozRDFnVV80RzFmcFFoTk9XeFNaN2dQYmhoemNuWllXb1VmZTdoSDhTNGxyclBQSWRGMjhVLWtZNGc3eUtVWmxzNkx1bzhBN2ZXYmtNcHRNekRj?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795915546,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "US President Trump Announces $300 Billion Partnership with Reliance to Build First Major US Refinery in 50 Years - News On AIR",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZUMzY0I3MDZ0bFU4SkI3RzlIVHlUVFBWNElBN25NY19pWl90akJwSU5iWlpKS3k5UzZrdWFQMldQZTk0ZU9KdXk2VE1faXQ1UVItdmdJRFhjcV9mZlJsTF9uMlVJNzFDekdEM21EVXhORzFWNGs0TG94Q1V0WmZqSDBuZmdmSkdiY0RRUFpWdGF4MmxwRkVpbXZEOXdHWmNodHhPb3VHZWlvWjRYcE4yREdZbDIwaTJFM0VCWVotZ0NXR3NGdmd6MXJTbXdKY2lNbFhr?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -234,6 +257,18 @@
   ],
   "cim": "Nasdaq (NDAQ) Stock Could Be Fully Priced Despite Record Recurring Revenue - Simply Wall St",
   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMzlvVDItVkRMRmNBTU9SLXJIVnE0aUFDVFdCQ05kdU9QeWdLeGxWbXdnSlRjcVRvLWRuSEY5UHNtYWk4V2NTUDJtWDkxYVFZZTRpdXJpTkNSTUdBUjlKbUNhT1hmVG9OX1ctZmlYRzVwZkppNlBZb2diSkY4QjBkMFBJNUtFbEJOblNXUmlnNlBnNmViTDBYMXFqR2E1Unc3WXo5dFN3aU9zblFnM2w5ektWd0xyd3hRb2t5b19YQnB2OFR5T01aV293OFd6cnVSekYzWDBB?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795911057,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Világgazdaság",
+   "Blue chip"
+  ],
+  "cim": "Stocks After the Big Rebound: Jobs Report, Fed Meeting and Nvidia Hearing Ahead - Around Prague",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObnMxVV9wTVJMZkdYSjlSTmswMWdNbnpuM1hfWF8yZjg4bFUtQ2dUVVBvMDRDUG9lVUphcmpQRnBFM3FlLUxwUkpzMGVaSTV4QkhJV0RXMHl3OWlicVFURmJYQnNUc1ctWFJtcnllTUJiQTBHeWh2aV9Ib00tTmZZWjVTZjdUQUg4VzlGR1BRazVYOTc2c05vRmpiTXJpa2Q3M1BWVUpuSG00Y0VteEpteGt3?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -874,39 +909,6 @@
   ],
   "cim": "ASML Stock Recovers as Dutch Ministers Seek to Block MATCH Act - ad-hoc-news.de",
   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObFVrdTdYUzFad2FaMFJDWEJwY3dtQ0VVN1l2NEN5OWJsLVpkTncycHhtZzNaa1J1WHBvSGRpZGM2VVIwUEhuTS0zVEZEaG8zR3hWc1JHNEdBRk8yMUFXMkRKLVYyU1A3bXVxQnQ5MWpCNTNVb004MUM1cXZOcnpLNlR6UWQyelQ3djNEQ2dfdlZhUVRzS1haVXlqckFDcks2WXVTZ2FKeFZwSWdfSFNETFB3dDR0TWY2TXVmLUpDWlNodS1OYkw2S0xlS2JzM0U?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795894706,
-  "forras": "Trump (magyarul)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump nyíltan kiállt az iraki miniszterelnök korrupcióellenes politikája mellett - Magyar Hírlap",
-  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNa2ZfRkMxdXRmaC1WQ2d5Yk5felIwaDFxdVpSRFpNSVI4cnRwVTB2M2dxWWE1dno0aGNiZHJHVE45ZWJ4Qlo1VUpTU3JRai12ZjJnaXVHcG0zQTdTVmRIZm1oVmRmOV9URUYzbzc5TUpDN3JRRXRiT3NtalYxeGllVXlsSDVCMGVVbDdBQ3hOQUFsNDhRa1c5dUd1dGFZM0k1NXc2WjZaVExIZVhWYkp2RDVWaDdBdW44Nm9FV3pLWDFoNzdEb1pIeEF3NG80NlUwa1NEcFA1YnI?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795894189,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Vance, Rubio Face 2028 Hurdles Amid Trump Allegiance - المنتصف نت",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JOWV6Q0NNNi12Y0E1dV9JcFZfWnphdDFrODl0eE00dmdaOGxuQjFYdmNmbDVKUVNiZ1NjOU1jYXlzLVE5dlM4OUdaaHhUYTVPekQzbQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795893611,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Is JP Morgan Chase & Company Stock Underperforming the S&P 500? - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUEd4NXFyWVdpeG13X19hWlNzNmxjbXlwai13d0tBTmo0Y2dTUGgxcXdXTkFQeE9MQ1RpM2xWam5OMmhRZEZzdzcwT25JdHVzT0Q5N09IRlNuUXl5cXNoamhsbFRGR2ZUYWZldUlZMlM4bGxCUUJKTDNNamFraGdtM3U1X01iWWM5emo3WG1fcTc5SktsOW5EM19R?oc=5",
   "surgos": false,
   "eredeti": ""
  }
