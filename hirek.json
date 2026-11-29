@@ -1,5 +1,39 @@
 [
  {
+  "ido": 1795982653,
+  "forras": "Bloomberg",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Israel to Allow First Foreign Peacekeepers to Operate in Gaza",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-29/israel-to-allow-first-foreign-peacekeepers-to-operate-in-gaza",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795982400,
+  "forras": "Bloomberg",
+  "temak": [
+   "Jegybank/kamat"
+  ],
+  "cim": "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-29/bond-traders-look-to-jobs-data-for-clues-on-fed-s-rate-hike-path",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795982400,
+  "forras": "Bloomberg",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Brazil’s Wall Street Revels in Getting Its Banker on the Inside",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-29/brazil-s-wall-street-revels-in-getting-its-banker-on-the-inside",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1795981023,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -872,39 +906,6 @@
   ],
   "cim": "‘We Don’t Need G7…’: Trump Stuns Allies With Putin-G8 Shocker; Then Issues NATO Warning - The Times of India",
   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZm5DOFRHNFFJcWswUXd1dVd1OWQtTFZEMW5aWlQ4VkJWR0dyZ0xnTjEwV09SakhnRGRUcHZHT1BsY0Q3X0tSMW9ESmVPUEl2Q01jeHBxbE9lN1RJd04wb1FMaHF5NXE3dTFtSFBXX00zM09MNkpEVUhWNE1rSnBQeVR1Wkp5OEZwdXZEV0pwRFRrb1oxblVUZHNfODVfS3U3TGR4aXJsX3gzLUFtR3dNSVBPMWdvOV9GQWNPdGdaa3F5QTd5TzBKNTFLWW9EMThoenUwdFBmYUM4NHJJTi1rNWVudV96czB1OERLSlFOb2Rlc1g50gH6AUFVX3lxTE5BVlozU2lRNXIwRFZZM2hIclZlUHVEVXVpZkVUeFlZWExBWjhkY0hUUHlaOHQtc0pVVXpQcVlmZU9nc09xNzlYVHA2d1ZPbDBaNFhYVGcwLS1vRHJXTEFSQUc3SlVEd3hzRjdBQnNtNHIxOVlic1FuTFcyWWtkd1lUNW5VelVuMGhXdmlVSzJ1cl9hQjc4c3VheklaNXl1cWg1MkQyUHp0TUVKX0NhZVJNa29ZLVRkbDltbEpteDdJWTNVZENXVXY5VG5JRU5uZk52TVdRTGxkblhIaVBEOVNNNjljc2pPM2hXVEJpTWpLcU5PTXVDYVhKVlE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795968769,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Steve Bannon Defends Trump's Stephen Miller Appointment After Republican Midterm Losses: 'No More Hardcore MAGA Proponent' - RadarOnline",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcUUyWHdISHhlMHFQMmduaEJvaVE3Nm5aWmM2MVJxMFhwcVNjaXk3NTZxVnUyY0tqVU11S1o0M251N3cteGEySUg3b1pRY0FyUnd1dGVEMy14cmd0WHo0dDRtN0hqaHQxUGM4WjJHRVFfSTlRREJJZk1OUVdub3JLbl9rYlRadTNmVkRrQmpFMnNNT3hfdmgyZVM5RQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795968120,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Jeff Bezos Donates Nearly $200 Million in Amazon Shares to Nonprofits : Finance : JKN - 재경일보",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tYXA4cGVOYU0wdVBpOEV0bWV0NVVSSkluWGdOc05CLXJ2aGRKNVNKcVVUUC1tQTJfZmFJMDhzVmZtTURuVEd4eDQyN2dYc0V2bzB5cFZxS2QzNjhfcGtzR09B?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795968000,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Világgazdaság"
-  ],
-  "cim": "Notes from Central Taiwan: US tariff uncertainty could push Taiwanese firms to diversify production - Taipei Times",
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16bmF3RzN1N29pZ3NmdkdCYTVoNTZ5b3BuajJJRXZvTHBIazVna1NIVW5MNEQ5VTZ5a2dJZDdUNWFoZjFLQ1dJMWd6eE1hTHE3RmtVZVkySmVwaHk2LVZCWXVqazMybGxPaC1vVXgyYVhRc2ZrSDY0?oc=5",
   "surgos": false,
   "eredeti": ""
  }
