@@ -1,5 +1,61 @@
 [
  {
+  "ido": 1795999260,
+  "forras": "CNN",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump’s big week after Thanksgiving holiday - CNN",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMEhPVS0zUzNUV0x0UTZKdjVOUlExVUdTaWFFdTduWHVFZV8wMjlGZFVyZjFaNklYa2tvTWlmSmo1eHNPNGg3R2ZuX0VjN1IzRV9tY3R3d05WVXNjTnRUa0w3SGl3M1dyV19SeW9DYXFKRnd5T19MYzNYLVZsZzZUa0NHOFZzZ21INkxVdUMtSlhOWkx2NzFWcVJXVlZTNzNsNU9XVEZJRQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795998600,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Court again shuts down Trump's birthright citizenship push - IslanderNews.com",
+  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdHFsd0R2WDNZUWwwUDExZUhid192SUlBSmFHSlR6N3R0eDAtOEpiY2RhQkluYTFGZUQ2a0k2cUNyY1RmTlNnU2pYMVJxei1DcjBBTzNRdGtzd0JtSUhQSUEwcmV4QjJJRDkwNFRFS0hUTjlJVGI2SzAxS1M2a1lVTDNsVkRWSFJfbjhpYzh0QUtfM1NBNVR3ZHluZV9wRnZpWkpaVzJCb1c3YkcxQ0VHVThxN0EwdG9Zb0V2RVBodjRTN0g2Z2tyMGxJQ0hNdVQ0cUN3bzhTV19VOWRxSGtSblRKQUtSZ3hQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795998437,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Trump Calls Zelenskyy's Cease-Fire Proposal 'Progress' As Ukraine Talks Set To Intensify - Radio Free Europe/Radio Liberty",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcndfbzdIeVVSSE14QnItRnpDZHJURUdWZzBpVVp5SUc1UlVYb1BWQU44VTVPak1sM0VheGhiLTlhcXEzemdNajFCWlB5TkN1Q3BXRmlCRFBxdnJFMkE1Q1RaRUJLMzdjQUxkQzdteHRDT3B1TGtnQ2FNLTBuNm5hTlJ3ejBsTmhXekRoQjB6d9IBkgFBVV95cUxNZl9SZ2FMQS01dkhrNzBnMk83N0pXTnFhWEt0Y2xxdTNBNUdqUTdqanhnSFNTaldDRUxuNmJJX1pKbmlKWl92aEdrd2VkUEJNVnlMSVJuNlNJVFZ6cG9rYWdiQ19qUTgxTThZcEplemdta2JYUjNVMWtsSXhQUms2cXVfUF9mRUQzWkdobVdYWXRPQQ?oc=5",
+  "surgos": true,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795998360,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "The \"Dollar Funding Squeeze\" Lurking Behind Nvidia's Stock Plunge — The Truth Behind the Anomaly of Even Gold Being Sold - BigGo Finance",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1T2xfR0FDN3BSRzA3SWg0X1pQamxvaEtSeDRJX1lvNEVlb0VVdmpaUE5aN1pDYjNld3FYakxpaG1OQnUwT2VmLURqQTZmQkxvcjh4NG5YS241MVdZUkhPZ3IzVnk4U3RlSXNOVG44azZJTTM4R0E?oc=5",
+  "surgos": true,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795998300,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Világgazdaság"
+  ],
+  "cim": "Jensen Huang's Congressional Testimony and Jobs Report: A Watershed That Will Decide the Year-End Market's Direction - BigGo Finance",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mZ01jRUlSbG5qWm84VmJjTFpTaW51eVZJb1h4SEFCeHItOUVlLThVSWFZTDZ3ZXU1VkNOa2hjc2tXVTZKNW1hMFJvNmwtejFPN1BKYXVoeFBoT2l2bTQ5bC01M0R6eU5Fd3VPZk1WaWFFV0FKRXc?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1795998230,
   "forras": "Trump – háború (Google News)",
   "temak": [
@@ -8,6 +64,18 @@
   ],
   "cim": "US President Donald Trump says Iran may have accessed Starlink to conduct - Al Arabiya English",
   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVGQzeHRRYzBKNGpuaDRCVENtajV0ZEUzTlQtbjFCa2o5ampuMzE1bDNNUnM4dFN4U3lfbmRpVnRSem9MUnNRM0dFdXJWOHoyV29DTE9XR3RwSFRTZG5yWFhiLVM3R19fTXlyeUczZ1VKQTV1cl9nWUxJRjB2NU1oVy02S3ZsczQzeTM2X2VfSjNiSU00X2Uycno1Qkw2c1JWWTcxUmNqbjE1Z3RwR1FlNmFuWWFsVGwtWjI0dERkWHFicnZO0gHKAUFVX3lxTE13bEJVaDJwTG9wR3JzcFhKYzlSNHBLN3d5YXVEMDlSV3pnSTFmM0tiTDZ0WWhEZ1RsVXhMWHhGcjBqREVDc0JCTGx2d2dQUV9LbVBCNGZheGtxVnN6czV5Yk50VlNncEVDZTM5a0tmXzJIU194bkpSeFk1QVRQMnpSeEVraU9Hc0E2b29yQW1SVU9Na0Q3TUxmNTRLZ05VVXVwUUI3eUhhVDliQTZlYTNLeU82eEpidmRVWmxQaHRzZ2JwU2daZ0tMNkE?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795998117,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Trump suggested that Iran may have used Starlink to attack U.S. troops in the Middle East - Українські Національні Новини (УНН)",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONHpYcWc4TkhKRXBxeG9aOE1sU2V5RjZ1b0xXMzN0U1BZdkc0LUxwQ25wRlhtSjREbGRyVld4ZnFIekYtX29GcU55WVJOSUtIQm9McThfVXNmNW9iMUJxYUJGbkY4TFctSnVWRms3MFZyRUl4X181aThCUHY1Qnd4RHlWbFpVUDFoNHgtQVdjbW1RazFSdnBWYzU4cU1QeVB6YjZ5ak9DZ0RKM0R6RFpZ0gGuAUFVX3lxTE1OYkprX3ZrUDJtY0gway1WYktIMXNINXh3V0RYMFpieHZ4bFRYQTJLcWV5S184c1JCT1BScjRWY3pmSWZYWU1qV1RPNGxaTzctSGRXa19sbmtKOTM2M2NpMm5sVTFNV1FSVDc1M2RkR2FEOFNzdXZfa01lT045ZndJeFE0MXUxcEhRd09MZ09DVklyNEhNaEVWNk5hYmZVWXRJelozRVBmV25IM2s3Zw?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -90,6 +158,28 @@
   "eredeti": ""
  },
  {
+  "ido": 1795995744,
+  "forras": "Investing.com",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "What is China’s ’national team’ and can it stop the stock market slide?",
+  "link": "https://www.investing.com/news/economy-news/what-is-chinas-national-team-and-can-it-stop-the-stock-market-slide-5054778",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795995017,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "US President Donald Trump praises NVIDIA CEO Jensen Huang, calling him - Al Arabiya English",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT1NyWlBxRmtTcEpYYzNCemFZMmlHcVBGZjZ4MmhCNHlZc1F3N0J4RWpfQjhfOVROU2FZcldOaG1wMUt3N09sVk1MU3BIeFhIRV9fVUpyNktURm82RWxzdk0tQXU4dGtIazBLYzNWVUpFOC1aSnliUmktWFhuT2FHV0hrd1Rtd1FtTHBISWxIZGVUaFd3djNGdVNkdlNNVkJDc1F6Y3pKTXhBdFBtTFV5U3R6YzZZQXpIUEpkZ0phV013aUZG0gHEAUFVX3lxTE1PU3JaUHFGa1NwSlhjM0J6YVkyaUdxUEZmNngyaEI0eVlzUXc3QnhFal9COF85VE5TYVlyV05obXAxS3c3T2xWTUxTcEh4WEhFX19VSnI2S1RGbzZFbHN2TS1BdTh0a0hrMEtjM1ZVSkU4LVpKeWJSaS1YWG5PYUdXSGt3VG13UW1McEhJbEhkZVRoV3d2M0Z1U2R2U01WQkNzUXpjekpNeEF0UG1MVXlTdHpjNllBekhQSmRnSmFXTXdpRkY?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1795995000,
   "forras": "Trump – döntések (Google News)",
   "temak": [
@@ -141,6 +231,17 @@
   ],
   "cim": "Nikkei Could Fall Below 55,000 Depending on Nvidia CEO Hearing; Risk of Deeper AI Stock Correction - BigGo Finance",
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mckRKeFB2U1cyaE85dC1KNTY5UE9Ycm41NEpIc0JReHlTUnoxbTB0Nkc3RnpBcHBodlNpOTN6cUZTSnItbzFQdGVPY1BMel9td1NpV2FQaDlUWldWOVI2N1BVMjJLMkVWREpFWm1sUS1mcW9ldVE?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795994590,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "US President Donald Trump says he cannot rule out Iranian involvement in - Al Arabiya English",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWVllc05DZUtNZkNybmNvT0FqM1lDRExsaUlzclkwYVAtajdrV0hsU0JSV0oyWno0R2lLaUVRRnVLZUFfUUNRSjF2bXBTN0FJZG04NUNNRjdvenQ4aHpUUEtLY09PT3JLc2V6all4d1pIUHBKbl9rR0ZIMGluNWM5R3RfSWNOdzZjOXlQQjYwYjdGLXZEaUVhakF1cm41ZWhZVm45SHJ4aEFhTFNtNGF1NTIteVRmWU9hTTdSTWtKQi1VZGVMZ1lWZ9IByAFBVV95cUxNWVllc05DZUtNZkNybmNvT0FqM1lDRExsaUlzclkwYVAtajdrV0hsU0JSV0oyWno0R2lLaUVRRnVLZUFfUUNRSjF2bXBTN0FJZG04NUNNRjdvenQ4aHpUUEtLY09PT3JLc2V6all4d1pIUHBKbl9rR0ZIMGluNWM5R3RfSWNOdzZjOXlQQjYwYjdGLXZEaUVhakF1cm41ZWhZVm45SHJ4aEFhTFNtNGF1NTIteVRmWU9hTTdSTWtKQi1VZGVMZ1lWZw?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -229,6 +330,18 @@
   ],
   "cim": "Trump Defends Jensen Huang as Hearings Open | The Daily Letter - Howl.Link",
   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5XVzhFc1gwa1lVS19tVmpyWkFBU28wc3lZVDNNc1I3cjRhb3QwRUdPUVg2eE9mS0ZYRzZJ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1795993200,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Jegybank/kamat"
+  ],
+  "cim": "Nasdaq-100 slides into correction as AI doubts and inflation collide - The Business Times",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQndxS2I5OXpQZzExMVFWWGtLX2l5eGlLWlh1UkRzOUFlYmVvbVdnSl9nUUg1TnNWNmQzazlpbVNlRFAtel9pc2w3Z1NQUnFqZS1PX3AzMmpkQzFsbnJiRU1DOWJhbXpLeDJ3MFNYRGtfZ0QyMjRzejc3Y3ZvS2pKakJFcnRTVUh4aVdqeWR5S2NkMGg2MDZDQ0tDSzhTMG13QnJTekhNNjFHS0ZXcEtiSA?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -799,118 +912,6 @@
   ],
   "cim": "Nvidia stock jumps 31% after CEO Jensen Huang i... - Pluang",
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN0xSeHNHaER1MVZpeUxLeHRGd1l2bVVGeTU2cXVDSzhPX09XUnR6ZDhwaktTaGtaM25pNm1pc2FqYlZ3a3JuUUw4VFo1eWU4WnpuQVRZNm5NLWw1anh2OHktd0Vib0xKOVE5Wk9hSVZRdHZraC1ZdGhOMFFiVkNta2JLaERFb1FVdElGREVn?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795986218,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "ASML270716C01800000 interactive stock chart | ASML Jul 2027 1800.000 call stock - Yahoo Finance Australia",
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zU0J3X1VSQVpBci1HZ1F3bzZRaGJkeEJZbnZJXzVVUzFUcF83aWJEQzEwQ1dqT3VsMVFRZTJ4UWdPQnM0T0N1TTdsSWZkSEJwOURvUmFwaUVXb0MwWTBCeGhraEE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795986120,
-  "forras": "Negyedéves jelentések (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "CoreWeave (NASDAQ: CRWV) Credit Default Swaps Signal 68% Default Risk Even As High-Profile Investors Double Down - Foreign Policy Journal",
-  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMndxc2lhcGNrVXY5SGhxcGpZUEpIT1Vqamc1M3YtOEZxQkJmX3B0TnBzRXhKQjc2WVlxQlZTdDctR1FpcEJqdUI2bHBEVWpWS0xtZmdXVTg5YnNTWjdZUXN5a2R3bjJVTTF3SXI3eVhCVG9Md3B2RkpiWjQzWTNCMW15bUxFRnhBakkwNUd0MHlEYWdJaXZSdDVRbWEwZlI1T3pQR2dvSUFvc2M5TDFvRi02YVlLbHJGanF2MENJVHc3N2ZYTk8tTFZubHpNSU9lREM2bnYySzJ3c0R6bWp4elJLb3lEcXlDckxRcE1B?oc=5",
-  "surgos": true,
-  "eredeti": ""
- },
- {
-  "ido": 1795986083,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "62 of the most stupid things Donald Trump has ever said - Indy100",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdnlTVGZzaUdVLUdSX1dKcm1ycDVjcHZBUGhXa041RGFocmdPODg1LWtCUGtuQkhMNHpzOGpFNWg3ZjBYdzNrZDhpTi10UUlxYnBpUkhHanJUUkg2Vnp5a3VGc3dFSUo0ajFmSjZOeVhRQkozSDZ3N3hmN2ZTaUxNM0k1bTNPSnh0Ukc4bjZRNFA?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795986023,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "ASML Dec 2026 890.000 put (ASML261204P00890000) stock price, news, quote and history - Yahoo Finance Singapore",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51UVFYblJBc2gtbGd1U2VFV2N2TjNtdE1uRlZZN1lucEV1ei1Jd2hJcVUtdFk1Skh3RG5ZNEREcVBzYnZuUllHNElOcXVzT09yZDBYd2FXaWRaNUx6VnVrZEpUUjlEZw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795986002,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "3 Reasons to Buy and Hold Alphabet Stock Right Now - The Motley Fool",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcDhfLV80LUhybmU3LXlJcG1PN3Ywck91UHBiZV9ZS0Y0VFdqa0hBcW1Ed29ha0ljMzYzR3NmdkpVU0VQdk5XUUUzaGIyTlRmOTc1V3lSbGVMNnpwcF9za21PYXlRNVF6RjVMWWYxQlRJelFKU3ZEVVpYMi03ZmtvMjlBNmZONmlOMkp1SDg3NDNGbHNfSUhmQg?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795986000,
-  "forras": "Bloomberg",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "BlackRock Japan Upbeat on JGBs as Global Buyers Eye Lofty Yields",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-29/blackrock-japan-upbeat-on-jgbs-as-global-buyers-eye-lofty-yields",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795986000,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Asia still stuck in Trump’s Iran quagmire - East Asia Forum",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTDVncVBoNWQ5MUxZMVk3WTgxbllTenc3UmpvaC00WlZKNzE3a2xRb0IyeGNkZ1JyYkpvQ180Z0JoekdwM1p3M3BCN1NDTWh1d2l1Yk1palFUa0VCZkdjUHlIVURyVmpILWNkbGVPOXRNUjJLQ3JxZ253WjBpZHJvVWFWX1g?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795985680,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "ASML Dec 2026 1880.000 call (ASML261231C01880000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91NjQwckoyODg2MTgzZko2Q2xOd3RUMW4tVEhXWF9SQ3ExRDdqNnRVY3VMVFhZdVZ0RWctQ0lXUGhhOEwwSTl0bk9vVjUzSlNiV0tSdVdkWWQwQ3Y1bjFPenc3cWFNQQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795985405,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Marvell Technology Earnings Preview: Lumentum Bid Puts Options Market on Alert for a Big Swing - Benzinga",
-  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdndpQ3M1d3EyMWp2NGFEN2Z1clREcS1jWDJyR19uWjFsZUxvd2NYYjl3R0pRNXBJV0RyZklPSjFZRXdGU2hnRl9WdHh4T01TX3ZHTllpUG5fNkNmZXY0OF92YkdhTEpIcXNsbVpNZXJwdk9oRklRTzVFRHM5cEpvbTN5b3FrZnBwZnZEZVhvb0QwOXVjTUw0ZWtVdk01dXJ3LWQ1UnVrSmhncVNCRjhYNC1ibHB3NExJclVGdHJFTFQ5RlJoQi01MmdlUmt2UDlxdWhUdWxjT3NOYXpmTUFvRnZneVk?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1795985167,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "BoP official: Trump wants ‘frank’ take on Gaza plan, Israel could lose trusted partner on issue - The Times of Israel",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQODg0dzA3TVNtdGhmV2FzOXZjaWxLMDZ3MkNoZk1BRTRkaDFQVW1DS0J4VFhLTjJMZmJKck9EMndBaFBvQ2ZLNWgxdjBrR0loeC1ONDBBZ2QxZmJkUW1JQlB4c3FTZmdPUXFXbWJwNGRsZ19RazhmZFBnTnVpUDdVb05LV3B3ZDlxNlhNSnlzR0RtVDA5S181WkpyM2VlR1EyUmdrZkFaU1JLQTFpcXBhQ0pKdDY0LW1OUjlHSlhyM0tGV3U1cmx6RTBDbEkza3ZRU1o0?oc=5",
   "surgos": false,
   "eredeti": ""
  }
