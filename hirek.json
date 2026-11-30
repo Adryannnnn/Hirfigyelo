@@ -1,5 +1,61 @@
 [
  {
+  "ido": 1796018097,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Dow Jones closes at 50,774.94 as futures rise ahead of full trading week - JournalArta",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY1dFWnowSFk1b3p6YUpuRExocnJMR2ZGdVZST1BJTW1adGx4b2M0OFdwbFpzaUI1LUVDeVZ1dm9fU2daTEw5amlaTXd5b0YtQUpvQ05fNXIyTHJQYy1UVDREcnZRUmtmZXVPT0VWUTdIVEUyQVFSTnNlby0zeFhwcWRBWUt4WEMxc2lURmRnNTVQZF9qMHk2eXg1bWQ3cTAwV0NBX1prdTdMbUxhalBV?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796017952,
+  "forras": "Bloomberg",
+  "temak": [
+   "Világgazdaság"
+  ],
+  "cim": "Palm Oil Price Heads for Worst Monthly Drop Since April 2025",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-30/palm-oil-price-heads-for-worst-monthly-drop-since-april-2025",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796017800,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Forex"
+  ],
+  "cim": "Jelentett a CIG: lemásolta a biztosító a tavalyi évet, de van, ami nagyot változott",
+  "link": "https://www.portfolio.hu/uzlet/20261130/jelentett-a-cig-lemasolta-a-biztosito-a-tavalyi-evet-de-van-ami-nagyot-valtozott-879996",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796017624,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Dow futures today: Dow Jones contracts edge up to 51,005 - JournalArta",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZzJab3VoRzFNamUyYVdZMmpncWk1eDhEM1R2MVgtZUpWYmJtbVBZclUzLVN0aE0yTnkxQnNPcElqZXQwcFJmbldEZ2pjcVBLUUdqaDNIdk90bzFHek9uTzUxcDFfeWVPQ1BGNlhITUh6aDA2Sk9penpSOG9Jc3Bkek1iRmlXbktxTzNrSlEzSTI0dnE1ekprNVpn?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796017263,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Board of Peace May Quit Gaza if Israel Blocks Trump's Plan - Tempo.co English",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM2UteE9UU1BUMmdTOU9ya0RGX2FxLVZ2Rlh2dWx0dXdENUVBTXpwVlk5SU5KV08xTVNpNS12empKdHZoTmFUbW10RU1xcTJGWVRNVkxGcy1tWF9ienBGc1dpZ2duZjZXWFBhR0RpOGhCLTlYMVA3ejBySEhhc2hfVTlJaXBiVWh6RTlnTTdFR1FUU3ND?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796017218,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -19,6 +75,17 @@
   ],
   "cim": "Sorsdöntő amerikai adatok jönnek a héten, a Fed is ezekre figyel",
   "link": "https://www.portfolio.hu/gazdasag/20261130/sorsdonto-amerikai-adatok-jonnek-a-heten-a-fed-is-ezekre-figyel-879984",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796016926,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Rappler. . Protesters burn Marcos-Trump effigies on Bonifacio Day WATCH: Amid the rain on Monday, November 30, Bonifacio Day, protesters burn the effigies of President Ferdinand Marcos Jr. and US President Donald Trump as they demand fairer wages, b - Facebook",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQUNJTFFWcXJUS2JTQnJWbzZRajBESm0yZmlkc1BSZDBYMVVQYnE3b21oX3JPRURUX2g3Uy1yN0drLXVnaUdjNHVucnZwQWF3TVJXcHFFV1o4QW4tWmlBSV9rR0NpeS1tYXdpNUY0Mm1KNGxxN2JaOU5iOFVVblhCQjlxM05nYXAxbU5JQzdjYXNHeGJ2b0FOMmJidnBCeF9QelBBeFkydG85cWVxYjNtazNVNHc3MWdpNGFqVUZKX29hNjBDa0hOMUMwQnpReUtBS3hTbjlmcXdTSHRT?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -284,6 +351,17 @@
   ],
   "cim": "Editorial: Take away Trump tariff power - Toledo Blade",
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY3FOX1lhb1k3VjV0MGVCZTdHdDdIREh2NFFPNVdkU0hFT2l6OU1MWXZiSzZPRXY0cVJ6ZGNjWXpDWFRlaGFfcmpqUDQxYkFTTTZZYnlBbmVQaFVOaTA2MGZJZndENlUydlZzNDlneWdtN2V4X3p0b2w4YVdIVmdiN3lBV2NIUnZETXJ4clhOMlhXMnRGTllic0J1dm4wZHJBQ0FEMF9fOWhCMkM5dkZjOFlMTVJFTlk?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796014201,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Siemens Energy shares jump 8%, extend gains for third day; JPMorgan upgrades after results - CNBC TV18",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTGExcmdZNVZHT2tOUnpzdF9TYmtUNFBFaDNsbzk0a3JtcEdSV1lGamVPR0J2eXR2MHp3Z0lnNzBlZWdRdDEzMkRNTUtnd3A4YWVXMFo3MWFJMk9Nc1hRTDVqZzF0RHBoemJlRzJPcllxZGU3WUt0N3FyMldHRUpiOXJ3MzlDWFhXc2gtR1g3THhYZklIQ3dIU3dHbG83ZFRCa0R0OXBYb2xoUUx4RFNvaDFfdU5OX1lQRnNVb2hUSUNjcTBF?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -694,6 +772,17 @@
  },
  {
   "ido": 1796009400,
+  "forras": "Reuters",
+  "temak": [
+   "Világgazdaság"
+  ],
+  "cim": "Indian rupee awaits RBI rate call as oil prices, foreign flows stay in focus - Reuters",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTHhBeFdkSUpDWGRiQkdxLU5CNnQzSzFwRnh1R09aTng2b25GeVJkVzJ0U2tyZ0tfRERwS0FhbndTRV9ZWTFjbVNnN1hUN2M3VmJrVDZJbmZLNUpuRm5fQmtzLWFXX2VsSjFQLXVnSzJWU08ySjQ3Q1lSeVd4NUFxYTZnZk9LTDMyLXZBZlBxWjRjSWstdWxFQzlZWVRyWFJNRGRYMUxxOFY4VTB3b0ZFdmVHeXlYb1V2?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796009400,
   "forras": "Blue chip (Google News)",
   "temak": [
    "Tőzsde",
@@ -815,98 +904,6 @@
   ],
   "cim": "JPMorgan Builds 8.5% DocMorris Stake as Index Promotion and Raised Guidance Converge - ad-hoc-news.de",
   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVG81V1NMRjhYekxvWDFfLXNBcFpjTzNTUnQ4azRLNnFYQlJIT2pva080d25HSHY1ZmM5RHJ6WnZkallHbFR0RDBiaW16dkxnWHpqclpWUEZKZkFlX1F6ZWY2ODNQOVFOaEhIQlhTREd4dnBhUjJuNjdVR1hpTHNZNzdzZEgyeFRMeXhTSmNYZEJkR041dUJ3M0tmdUJHOFJ1WTcwN0NlN040eG5rY0E5TmxrZmhpeDRWb2cyR3l4Vkl5Y0xRbWx0RGRuTFA4bFhkQTdPZ0MtV1g0a1gxSnRtZmZSaWJhdlh5UHdN?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796008177,
-  "forras": "Negyedéves jelentések (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Crocs Stock Hits 52-Week High on Strong Earnings - Wisevoter",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZU5FR3hnWkRtelpXMWM3cmFsRnhRSm9mR3JXb2IwS2cyMTNFRVNHdmVfZUUtS1I4Wi1MbVFUbm9kVDZxWUplOVlzRXhHbkJtbVlUUXFSdTg2TkZsS1BFdGVVaWwzN0NDNEVSRmFHel9jVmhtMjMxOXBMUUhkNFNOemtURHJKdWQyRHc?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796008160,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "SpaceX, Tesla merger talks could produce record all-stock deal by year-end - Traders Union",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ0NMak1xMEkyTHJFSndYVUoxT25ncW9YXzBtblNmNzVNSWhFTmp3S0paWnZLd3ZfS09OZkF4cGhqdjFxY3Y0Z2ZrSWh2VkVxeUtpMk1iNWFVZmlJRlA0T0NYSUFkMXVPS2NmNWZfVlQ3alZqVnplVmhDNkRfUF83eWo4Sm9pdkp0Q2VQOFluQXpfVW5keVdXLUxtcw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796008136,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "SpaceX and Tesla near all-stock merger deal, WSJ reports By Investing.com - Investing.com Australia",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT0h4Y1lnanlJM2FVLTlCRGRxZTZyT1RHNktkR1V0MGhDNjRSTmRjYnhydk5zT2I0NmxJOHlFN0MyTTNwVjRSLUNJaHE4bEV6RHItMlhCVHhRdDkwbVdJVXdBTWdiUjhNZlMwSkNiX1FzbFYwcnhOSGg1bkxTaGprLXlqdjdybXFaZUtoOEN0bGNHekJuV1JwZV82cGZrN1hhZnRQWncwWWh1b05wMTk4?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796007960,
-  "forras": "Reuters",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Traders gauge scope of rupee rally with equity flows; RBI rate path in focus - Reuters",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY0M5M1o3am1oVU9wUGRWZ09zVGJqR2tWNU44ZG9aSkFBOE5FemE1UnkzT29SS1ZoRjNuS202N1c1djFaX29aMUZyY01SR3VmWjFZZkl6cHZjQTZqNkQ1YUVIdnA3QWdNeHozVzBIbTJHR0dQdkdGRUlrWmdzUUR0cHhCS1ViNTlNYnRhdExWeE04bEdtOUhyNTlRNkpXekN4MGY2MnhrSEhRcjR2NXpYS2VnUmhfODRF?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796007900,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Fox hosts clash over Donald Trump's handling of Iran war - Wonderwall",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWElFTTNMUnpmWTBFLXRnanlWSFltQUtBV0s5eFd1eEJ1cUU3YzBpMTVTWlBEQzBrd0NLZEhjcVRIR2owYncxLWRDTWF0WGFmeHhZMmhtcUR0U2gtVlpuc1VRWTdQejJhMUF0R2JYalM3eFF6QU5vclNtVE5HSTFYVXJJMmJxZWl1VlhCbUY3b0FCX0ZxV2hrcHd5a3dMdmRlQTdBU0VDNVhicVAweXB4X2Fub1EtTDl5TXc?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796007779,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "\"AI Stock Guru\" Turns Bearish on NVIDIA (NVDA.US): Component Costs Squeeze Gross Margins, \"Current Model Won't Last More Than a Few Years\" - Moomoo",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMmpOMmxyc1BzNk9JcFhKNVNpSlc3NWliN3NUR2x0YVBKeXowTERGODNlZU9sc01pV3lGZ2d3blozMUN2SUhvQWVSZGRMQmg4WUZLY0hCSm1XVDBQR21vTnF1VE8xOFhVTEJNX3FEYzZ1VjB2TlZxQjlNT1d0ZnVXYjFhRjFpdGlCZmJFano3RzMyYUtpS2IwZFlpYzFwSUstcTFMa2F0Zw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796007646,
-  "forras": "Cointelegraph",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "SpaceX, Tesla merger could come as early as year-end: WSJ",
-  "link": "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796007623,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump helped bring Nvidia’s CEO back. But Washington is making its business more complicated - investingLive",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcjJBM2cxYTg0bWwzdThlX0J0RzNCVkNVQUhIaC03RHZDR2thcDRxeGs5NlAtLTlfVkliM2VtcXNoR2VLb0M1ZDh4QTZlejAxMTFfRUZPZENLbC1qMVBQWUpfRGpjMnlrbGRxUW11Vm1JMkFfOTdhUEp6SGttV1dZenVXam1mLVM1NExFOHd3MVpZUHBibnBNd3hHT0xrRGdlRUVXd0dWY29ZcGhIc2V0SmtjUEVrejhmeW5ZeUNYN1U?oc=5",
   "surgos": false,
   "eredeti": ""
  }
