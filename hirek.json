@@ -1,5 +1,51 @@
 [
  {
+  "ido": 1796077740,
+  "forras": "MarketWatch",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
+  "link": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796077218,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "The Bottom Is Not Close To Being In For Micron (NASDAQ:MU) - Seeking Alpha",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWGZPbGNqbXZ6V3RfZlJCRmx3T2FDdGtaNklLdlV6YUlLcjhlUlIwV1dlUWdRbWlxQ3MxX2tMY1ZmRmtwZjJyQjVfZmJzY3BOMTk5QUpocDBfcmZycVY0eUFQdlZGRTd5OWNCdzNoZVJCckpWLXNNS190SVVWUklXbDV5ekpoMzF6ejZNSVdvc0I?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796077115,
+  "forras": "Bloomberg",
+  "temak": [
+   "Tőzsde",
+   "Jegybank/kamat"
+  ],
+  "cim": "Fed’s Bowman to Finalize Basel Plan Soon in Win for Wall Street",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-30/fed-s-bowman-to-finalize-basel-plan-soon-in-win-for-wall-street",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796076771,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "President Trump’s Board Approves Troops in Gaza - American Center for Law and Justice",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5kTnpnSm5QUFplNXFwS21xRElhd0lPX1ROUHhMdmpONUVBYm5nN0s1dVNEcXlnTHlZVG1NQ2dPZ1BjOTJTTnFKNnF4SU13ck9qcGltSkotdy1zcUNOaUg5YVpzdEpCdE5BZ0w0ZlV6TndBd1JmaDRz?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796076669,
   "forras": "Trump – háború (Google News)",
   "temak": [
@@ -24,6 +70,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796076660,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Cyber Monday: Amazon shares tips to prevent holiday package theft and scams - WFXG",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZkVCUVo0cUlFV2pXTzRWd0JVTW5sOW5obkZIUldYWkJvbzJBSXoyVEJtb01iOUJyYWJHTU9hTFFWSUN3Rk1WVFNXZVVMQ3FTdzM5ZkFUb0pvMEQ3NEhwS0x3UHNjX0VTa19oTl82TXlyUzc1WS1nUlEtQVFPb2xLbHRBSW1KUUlPdnFSeHdNMXV0bENjaGluXzkzbzQyZ1RtY2UxdlRuVVJ5cmZLZGVzdXZxS0E0bVoyeG1KeVlFTzdGS0lZdl9GT2JqOElxTkZJY3hIREVkZV9zMWxrM1dLNWliSGE?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796076566,
   "forras": "Trump – háború (Google News)",
   "temak": [
@@ -32,6 +89,17 @@
   ],
   "cim": "Trump Officials Debate Targeting Iranian Leaders to End War - https://houseofsaud.com/",
   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tX2ZobFlERlphb2kxZkQ0Q3czZFFKbjQ0UnI4bDBHVlhIdDloWWNRMVhNZnpYQlc0NS1vbktBby10blZtUHpDcUxFSUppMzBMOEJMd2JjbG5peVVYOXBBMDZiOA?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796076369,
+  "forras": "Bloomberg",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Stocks Poised to Gain in Asia as Tech Rally Builds: Markets Wrap",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates",
   "surgos": false,
   "eredeti": ""
  },
@@ -161,6 +229,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796075469,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Knicks Make Stunning White House Decision After James Dolan’s Trump Announcement - Yahoo Sports",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdHhJdnVMcXo5NF9DVWszc3ZWcEY3WngxQmFqb3luMy1lTHBLVVVUdzFtQjJfSXRTMzNWNmZTcTBtSkctMEg2QjJsLUo4WTlMOE5wa1ZFem9IMEFUOGRvLVBCUmZvcDN6aXY2M256SWVZX2xtaURkU1JzMnFCVW5HWGVqdmsxeGpGQzdQLUtOQXJWTjg?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796075458,
   "forras": "Blue chip 2 (Google News)",
   "temak": [
@@ -241,6 +320,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796075055,
+  "forras": "Wall Street Journal",
+  "temak": [
+   "Jegybank/kamat"
+  ],
+  "cim": "Bank of England Proposes Cut to U.K. Bank Capital Requirements - WSJ",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNzdYLXFvTnZkLTFLRjFDRENtRmU4bXZfb3FjWkFyRkFRUWI0QWVRajRjb0dXYml2emhnanNRVXhzNVNrYkZqbFJWQ2lXT0lHT2hxR0Q1TS1VQ0lydlk0SjRsYksxYVNqNzhrWF8tVHJlRnQxRThaNzBGaTRGZ2NyWUlTUEVMVFNaTmZmZk5mVHFxSDRHYTIyaGF2bnlsbGND?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796074902,
   "forras": "Negyedéves jelentések (Google News)",
   "temak": [
@@ -248,6 +338,17 @@
   ],
   "cim": "Rubrik (NYSE:RBRK) Releases Quarterly Earnings Results, Beats Estimates By $0.19 EPS - MarketBeat",
   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPckVVay1zc3FjdE9nSURqS3NCTll2NVE5Wnlvd1lCOW51bTVVc251R0ppakhBTlBRUXV6OWhFcXRHUlcxUVM0TTJVaTctLTk2aGVuWjFJLVVnQ1dPcnlCbjJPbzdyVDlaN2t4MWNERUNOV2dTMkFhQkhNaW9RRlRGaE8zZ25KUHZIX1lYU1dVSkZidUJuVHN5VFc3T2otaFViS19DdkFaeFFuMHBYQ19KZEE2elZfSmJJeWJyWXJrRjJDM0oyZFI3UEhfb05oYUxJSVRDSng1S0RfQQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796074889,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "investingLive Americas FX news wrap 30 Nov: AI stocks lift Nasdaq as the dollar and yields rise - investingLive",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWFJ2YkxXZTNPdTdzS2Exb3BxYU9BMUtHcFlJWmdSQUdmWXljVHo3NjZSMUhnQnVsWFkwOVBXU3lJNGh2RkNQdEhUY3BfdEduTmdHLUgzc19FaE5tN3BmZlN3c1lLUDV2b0d1TlRIYnRscEZPc0I4Yk5mNFFHU19xc0V6LXBhaERoeWR6Q05oUENXUzR6VGdVY1J2RzUwMWwtVC1zWEs1VlJVVWs0VXN0dzRBZ284XzRHVzlUR3Q2ZkNYS3Qz?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -509,6 +610,17 @@
   ],
   "cim": "Rubrik Posts $461.5M Q3 Revenue as Non-GAAP EPS Beats Estimates - www.tokenpost.com",
   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hSTVaREs2TENhT0t4ZFNNNWhUVnF1ZlE2UDlWeFdSbEJSVldwclZSVlFyV0NLR3NRNzlLNXV2ZFQ5TVA0dGRERHpQb0t5TjRqNXY4QldrVGM?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796073292,
+  "forras": "Investing.com",
+  "temak": [
+   "Kripto"
+  ],
+  "cim": "Coinbase Global appoints Saqib Baig as chief accounting officer",
+  "link": "https://www.investing.com/news/sec-filings/coinbase-global-appoints-saqib-baig-as-chief-accounting-officer-93CH-5056996",
   "surgos": false,
   "eredeti": ""
  },
@@ -794,121 +906,6 @@
   ],
   "cim": "Rendkívüli figyelmeztetést adott ki az Egyesült Államok: Trump tárgyalása után újabb korlátozásokat léptetett életbe az ázsiai nagyhatalom",
   "link": "https://www.portfolio.hu/gazdasag/20261130/rendkivuli-figyelmeztetest-adott-ki-az-egyesult-allamok-trump-targyalasa-utan-ujabb-korlatozasokat-leptetett-eletbe-az-azsiai-nagyhatalom-880278",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796071054,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump",
-   "Blue chip"
-  ],
-  "cim": "Donald Trump Makes Surprising Admission About Nvidia’s China Chip Controversy - Reality Tea",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMlRrZkRNbF96OS12OGZvUjlvb0c4Rkl6TVdDVGR4eGhkTnl0a1E0UXFTODNuVUpuc00waEw5WDJkRTRLWXAwUnFOcjhTazZhSW54WWE4WnJRRnhHb1dVY2F6MjE0THpXeTR3ZnlSN2JhRjBNdGlFc0RtQnhUc29oRFF4YzVQRHhBelRFMjhSN3NpME9KVE1DRHNRVnJNaGVHUVgzckdlb3V1akg5VEtLN00tTVhIQdIBuwFBVV95cUxNMnNPcUV6UWFFVmp5MXRvY1JsWk5xMlJLZXN1czJGQXhwVHlRWERMcXJXOF93cDVzeFYzaXoxYzBvZkppS2VpOXRkNzZkV1Fpc0FTUUtDVUlyYXBFS2dsaTM5UVVQZ0JyUE9ydTNfTzVPOGpUR2xJeVpFZWVkZ1NzZ044RnlvTms0eHhFQk1kN0ZXdXZYQ1NGUVpKQ1dVMTRHQzhMY3hkMjJTVF8tRVplRDByT2d3RGhjLV93?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796070842,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "This Is Bad News for Micron Technology's Stock - The Motley Fool",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdS1UUC1aQ1hNeV9MMHNiMmhXMUFOTDVSaGtOaTBOa2Y2UlkxbE1wcWplX21hc01DWXd4VmxLQzdWVWZaOHowRTJvVzdGOGVtVHF0aldKeHBxNFc5N1d5R0pNd3ZScHo3VUFDTWlvZ1FVUTliY0F1VzBGNEFoN1h2MmRadjRlYTA5Q3pnejE0YTE0Vk0?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796070743,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Donald Trump Can't Keep His Mouth Shut: He Told Troops ‘You’re Going to Continue That Deployment’ and Said Victory in Iran Is ‘at Hand’ - National Security Journal",
-  "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMl9XeG9RVERFcFhNd0QtRXhtZmhSM3c4TWZMdEJ3d0FTTjNYaUd3S2NXT2VQSlJxOHNsYy0xcFVFT0YyY3JVTVowWGdOTXNtdEFoTFlVbXg4OTEzWGRfTjZMNlBEWkFQZThxTjVJTm05WkFXTWJYZFZzcVJxd19jYm1jM3ExM2h2OG95amtGRVZ3RkpMNklFS2ktaG1Odk1tWTRpM05ZekZmRHZaWGRVd2Fpd291QU85V3VHaHJkQjlNN25JTE82LUJkbDIwWW50Rk5DVWdwVmZtWW1odm5mWEcwMm90WXc2aUpYN2oyOUxDR1JNWjdNSA?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796070705,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "Ryan Detrick Picks Favorite Magnificent Seven Stock for 2027 - Apple (NASDAQ:AAPL), Alphabet (NASDAQ:GOOG - Benzinga",
-  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbjlwMk9LYVdXay16SndBWVRfcUFRdERZR0tlWHNHZUZDU3Z0OW5VQlQyMDd0N3g3bFFxcmxiMmNGUHZxdGdhb2ZQc0lmdzNvenBIa2lwX29jajl0bzRUTGZfZEVWVVZvNVpFVlZvX0RDRlRYVE9pOG0tY0F1UkMxZmtJQ21nWWlSOWhrMXRNY3JVWEJ1SHNjT3U0bllOSWoxT0ZlZ3MtZmU0YWxaZy1jVlA0Y2l0UnV6cnpkR3JJNVhfeG5RS2xFUTYyR0NuWl9CN1A5b2dpdi1GU0NFY1M3cVI4NGExY1JWU0dzSFFn?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796070660,
-  "forras": "Portfolio.hu",
-  "temak": [
-   "Forex"
-  ],
-  "cim": "Azbesztszennyezés - A pályázók harmada kapott támogatást az azbesztmentesítésre",
-  "link": "https://www.portfolio.hu/ingatlan/20261130/azbesztszennyezes-a-palyazok-harmada-kapott-tamogatast-az-azbesztmentesitesre-880280",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796070660,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Alphabet shares could shine in 2027 as Jefferies backs Gemini AI momentum - Proactive financial news",
-  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOEc0QnYyRkUxWkdPMkRsOF84VGlsWnBOalJyTGVIY2ZlbEoxakdIcy1rVDNEWlVsaEpJdDZQSXdETExtQlNRX09yNkxyTUdjWlRGaDIyNklrU1QwNWxubkJvZ051R1BHUzBSNlJ6a3NEbDBoX3ZXYWxYaVRqbktCNUdvUG1wRDlPenBudTB6MFlhYUVkbHBRLXl2bXc1a3VmSE5kc0tJcTlsb1p6VnVRSlU2MjVsQzVPZ2RIVHBGNFdaTlhVNG1LRGJySlZ2cG51WWNEX2lSYmJGTlVk?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796070630,
-  "forras": "Investing.com",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Mexico stocks higher at close of trade; S&P/BMV IPC up 0.39%",
-  "link": "https://www.investing.com/news/stock-market-news/mexico-stocks-higher-at-close-of-trade-spbmv-ipc-up-039-5056875",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796070604,
-  "forras": "Investing.com",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Canada stocks higher at close of trade; S&P/TSX Composite up 0.32%",
-  "link": "https://www.investing.com/news/stock-market-news/canada-stocks-higher-at-close-of-trade-sptsx-composite-up-032-5056869",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796070514,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Advanced Micro Devices vs. NVIDIA: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Motley Fool",
-  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORHIwM3Z4bjdqU1FfLUV4a2djM3U3TWhadXBfa2JBdm5ZRnAzRVFVSi16bHpBY1Vwc0VJWXVSNVNhbEtlblVKdXpSMnRMQzg3V2R4Rm1PMzh4dF85S21QZEExc1lTMEFEUlRwVzZ4VWJhYnBBMHhuTll2NEFRRGptaUpXYi0ybm9FWlNJRlRyOFEtWWRwNFd6RHRCek16OE9lemJnSDFxN09wN3VxcDI3QjVZMzVfY0NaVEN1bVVtSFA3MXlBMWZVWnRXM3VLMi1iMkstSWRNejEwYU9oV0RV?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796070494,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "Why Is Tesla (NASDAQ:TSLA) Stock Rising Today? SpaceX Merger Talks Gain Momentum - Stocks Down Under",
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rRU1rVXFXUTRUV1NMRFhrVG1WT2ZoX0V1RzNWSEpXdFlOamJpbWZGcXlEMGg0VWpCS05aWUhnYVFiT09DMFNsaWRwUW1rU3lfQWdzZ0Iwdl9pTzdxVVZNWHRidzBxWXZRSkplVlV4a1FoYW5oa3Q0N0JPVQ?oc=5",
   "surgos": false,
   "eredeti": ""
  }
