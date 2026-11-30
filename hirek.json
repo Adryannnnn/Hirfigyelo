@@ -1,5 +1,86 @@
 [
  {
+  "ido": 1796033600,
+  "forras": "BBC Business",
+  "temak": [
+   "Világgazdaság"
+  ],
+  "cim": "Should I fix my energy tariff? Four things to consider as bills soar",
+  "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+  "surgos": true,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796033273,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump",
+   "Világgazdaság"
+  ],
+  "cim": "Trump Resurrects the Trade War Against China: A Tariff and Chip Offensive That Also Hits Its Asian Allies - El Mundo America",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyT2lFMDBZNGZZZS1memo2NE9TLUFYUTJrd3MwN2ZBdkJNd3U0LVhqVm9XRm9PN2VUVVIta0xoci1nUF9STzJHWmlNUzdyZWVpdWhtYVQ0T1pPeUlza2gzM0Y4T1VyS0NaRWtwSnNCVFp6YXM1RUJQN2hfRHc3T1E?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796033116,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "SpaceX Tesla Merger: 2 Firms, 0 Terms Signed, WSJ Says - shattered.io",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR0t6N3JMWWdvcWUwMHFXaWZOSWppTnZrS0VmcVhOVnNwYWpOVk9hd1phT01TSzRFbWtQQ04zdVJ4bTlPdUo0UE83VHJlYzkzdG5tb3Y5UGpxSU9Yb2xhTU9qVUJKcXZSa2hWNGk4eWhfYWpHNmg2elFRRnp0RlJmTEtvRTdWNDd1dUE?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796033060,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump Family’s Ties to Nvidia Draw Questions and Criticism - The New York Times",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWWNzd29NMGh0dXY2TDN1SGpad1NpdlgxYWJ6NVRWWHhUOEtHZTBRWTM1NGZMdDJTOGNHbG04LUlTdi1ORjJuYXcyRW0tR0lxM285dVlzUmlsYTJLN2huZm1BU28wRVE5SWdabDZuR0syMEVlZEw5bVFGTkJPRThfcFJXNzdUUW9pN3hxZ1hORzRUWjRVTEtXYQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796032981,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Opinion | Democrats Can Lower Costs. They Don’t Need Trump to Do It. - The New York Times",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd2hTcm9HamgtSlZYQ2s4MlRJdHZzVlFJR3VTQ1ZMZzhHUEV3VWxLTkdtNFd3eTdxNE45WC13OEd0REVYUWtJUXdxblJjSzZYcnpMS0NuWTYtN0JteGZCU3JDZU0xQi16cGhvaWVGZlhYWDF5amNnWEN3bmhnTTFYVWZUSVE?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796032860,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Forex"
+  ],
+  "cim": "Oszkó Péter: A legjobb állami támogatás az, amit ki sem kell osztani",
+  "link": "https://www.portfolio.hu/gazdasag/20261130/oszko-peter-a-legjobb-allami-tamogatas-az-amit-ki-sem-kell-osztani-880054",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796032800,
+  "forras": "Wall Street Journal",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "U.S. Stocks Set to Extend Rally With Nvidia Conference in Focus - WSJ",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbVl6RnJ2VVVpRTJfdFlXQ3UwVDNlNnJUTVF4bFJXUFFkR0lLQjNobGVJc2RocWI4Rmh3eDlBOW5Nb3JmSmJPRVZfY0NQZ3J2VE5BeF9MdmNfVVd3Vmt5azRRV2F2UmpXc1MtNVRJZzhXQjI3Y2ZwTTJSUjVYX3hoRXJhRHFYUzNxQ3V0TlZSUGZmR2tLRnZZR3BoZkxjaU5YNnZhYm12WDRUQQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796032786,
   "forras": "CoinDesk",
   "temak": [
@@ -8,6 +89,17 @@
   ],
   "cim": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
   "link": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796032599,
+  "forras": "Cointelegraph",
+  "temak": [
+   "Kripto"
+  ],
+  "cim": "French Senate advances 2027 budget with higher proposed crypto fines",
+  "link": "https://cointelegraph.com/news/french-senate-approves-first-2027-budget-penalties-crypto-platforms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "surgos": false,
   "eredeti": ""
  },
@@ -41,6 +133,18 @@
   ],
   "cim": "Polis Signs Children Up for Trump Accounts - Wisevoter",
   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaU1aaWEzZ0Z3SkZuaGptMExYM3dZYjNUT2VYLWVXU1hSVUR2ZGJpNzhYMmZFLTlfWDZEbm9QWHNKTXRVWXFrTS1SQi16V0JKQXpacnNoZmtIV3VjYmRxcTVhaFZFcTllTG5TTk92aTRxQzI0M1B3NVk3ZlpaYm9RbG9rSkQtcnc?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796032440,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Exclusive / Trump officials wary of Israel’s next steps in Iran - Semafor",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY1ZjNjFURjlTTHNLR0JNTTlGczB4QkhpRUVmRndLZXA1SDdRXzZCODZwRkp5dVpRcTFXbS1BTmlXazZsVzlrSGJmbHV4YUFkeGxGVkR1Znk2NE1aaDdldXhFeXN3VXVQRmFkaTdCV3U4Q1ltV0ozR2FHYkYxY0RqX3Zhek5NWU1LNGkzVXZtb2xzMHd1WVZBVA?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -288,6 +392,18 @@
   ],
   "cim": "2,000 Shares of Advanced Micro Devices, Inc. $AMD Bought by CapitalatWork S.A. - MarketBeat",
   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPS0RGUmREWWszU211MGZ4LU9nUzhBN0JkVDlnSGtuM0JuakZuNFE5RjRtRDBPeW1XVUpEWC02QmNSSWR0ZTFwWHdfenJreHRGalBhQ3lUcGNtbXlkQ2t5YWZDa3AxMWxYMUt1LW04bnNLR2xVd25aMm12c3ctS0JXRDVnZXhiWmJ6Qm9kU0d0OXg2d0NnTVlfUlJXNjdsTzltcWFSLWE2YWtQSTJBc2NxUTRKdWJzUV9yZnNRX2xGQTZCa3dOS3NfVDZUclpOUQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796031174,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Iran behind drones over UK air base? Trump says ‘you never know’ as he reacts to Starlink revelation | Videos - Hindustan Times",
+  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQVBJV1prN0tJejBrYXpNZVZOUk9UTkltQ2p6LUtnRWdnMVMxLXdGclo4NDktbFBfWlpkMTlUc2ZURmVZdEhLSmE5OGxtYVlZQWgyY05CbDN4RjdkR3NTYjFpZXBVMkpZa3BEdzZzSG9kdFkzd3VqZ3BpcV9MYkVhdjBCM3htZVpmOHEzQTNjelZiUjd0M1FTclVlQTJVYVBqTGtZa0JMeWNVaEVrWjNYdzVJMmZKZUFJaFhpT0RkYWtSVFhWbkswSHBuejVJWjlsNWZZOTdodGdrTnNoU1F3aUdralBFSnVlN2dfTNIB8gFBVV95cUxNcmlDT0JDczZDSzhNd2hBSWlfWmhHYW9oU0l1NGRROHB6V1M4Y1ptSUlDVUZoV0QyT1RwLVVUelo2OElab0VaM3E2Y1J0Mi1NRFpJUjRNRzg4QllKTDVGdE94S3J3N2NsT1p2Ym8td3ZfY05WMEsta1NaQ1ZWejR3X1lBanlWS19BN0pNSjVKOUJPQm1KX1JyTGtqUnpLakRRMlFnWGJoSThJRWZQTWpDeXlXR2xmY1Y4cWFkT0ctZzhublk4Ny1JTWZfZjRRalFMMndkdkd4MWJ6WFZlY2JMU2ZpclZZakJuWDJYT3dLSlhfQQ?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -647,6 +763,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796029162,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump Plans Extensive Pardons Before Leaving Office, Says He Cannot Forgive Political Enemies - INDIA New England News",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbGFwSjhPNHo5VFVtel9KSzFWa2hpMFdkQno4YU5HdUFiaE9CMmxSeXFYNk84N2U5UzZYNlY0ZkkxRno2aWhQUVpsa2JjWDZhSWp0c3YzalNKT2ZvajVVMk1tdVZHblF4TmFjSk0zdTZ0cnA5UWtLRXlNMktQZmM0RDZmdnpoeDRpdGs3bFZwdkh3YnJNb1E1NkJiNlF4Vzc3LWx3T2dfYWpYVFhTLUJVOGxQMEJHeFI3OFRwVEpB?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796029112,
   "forras": "Blue chip 2 (Google News)",
   "temak": [
@@ -778,127 +905,6 @@
   ],
   "cim": "JPMorgan Chase HR head Robin Leopold sells $882,026 in stock",
   "link": "https://www.investing.com/news/insider-trading-news/jpmorgan-chase-hr-head-robin-leopold-sells-882026-in-stock-93CH-5055209",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796028320,
-  "forras": "Investing.com",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Earnings call transcript: LendInvest H1 2026 profit more than doubles as shares rise",
-  "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-lendinvest-h1-2026-profit-more-than-doubles-as-shares-rise-93CH-5055207",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796028060,
-  "forras": "Wall Street Journal",
-  "temak": [
-   "Világgazdaság"
-  ],
-  "cim": "Oil Prices Rise as Traders Assess OPEC+ Decision, Supply Outlook - WSJ",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTDkwTDlhRmxQbU5fV3VxeFlnR0NlTEQwWlVLQ204UWNYTFlMQmY3NFB6dmJCLXZ4NFZmVjFFaTB0cFZyaWJWUVRxdUwxaHJtQWM0TmQyUDRuS1duS1FvR0lpbjJscmJtNXNhbUhfTDBwcmRRRFJ6TU1UMXJseHlSWFBqZ0RrNXhGOWlaNFFPQnQtVkt4eG5MalBlV0FiX01lSlB3eE5XUllTbHNkYUdFLQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796027763,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Tesla stock rating upgraded by CLSA on SpaceX megamerger prospects, price target raised to $520 from $400 - Investing.com India",
-  "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPYmxyV2RNdk9yT0w2bWhFWjdQTHA5VFFydHhheGNzeXFfWU02RU9rVkR4T0pVTnhHcU9ycDRaRWswZXN5S1hHQVpkVC1EdF9EWnFnSEg5LWZRQ0ZQempwS09TWW9qa0FDaWNFdGlpNGlWOXZqcWkwOWJyMTdqRTI4OGNFei1Od0dhM1drdERPdnVVNHlxMVp2UllxZnFqOU1vWF9CQVBqYTBoeDRBNHBLX1NTczJ3cjJMZDRISmJIUFFmdHMtU0U4bUlaZFpaQTdmQVd1REgwSXlFZzN0dUV2Q2FPTG4ycGo0dTlUbWxZOEJqLTBUSkE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796027762,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Zelenskyy says he proposed 'victory package' of weapons to Trump - Yeni Safak English",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUFMtNldLQWVhaGZLY0VzZXNLd0ZWRWtmUlRrbjdDY29DWnMwMnktS3YydGRyRWV2VDlQbkZpSkxqM0k0QU9vVlc4dlg4UVdIcWY0eUVMMzVJNWtDenZ5YzZKLVhDMWFEOGhxX0tLNG13TVFWbnhZRjRoNDVsalRNX21lSjlVYU5CUnBCT2ZCVElRSmtjUkxGYU1ZUzVOa2xDbkhB?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796027685,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "3,570 Broadcom Inc. $AVGO Shares Sold by Avanda Investment Management Pte. Ltd. - MarketBeat",
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ2tuVExMbTl4N21ob0llelJ1ZEdIS0xKMl9Oem0zUUgtQW1fYklXVzJWT2I3RXZDZXlGV0VyU0NFczFSdkE1X2tnSDI5ZTdWSEZKTmdYLWg5d0NkZUNHZlltcy1SZlpqUm1QRWE1eUJ2QV8tSHU2dnB1Sm8wcFJjT1V4WWtUUE56WFV3UjNGMGZWeUVRVDhWQW5tQXBXWWFnU1dHYXFXaEs2UHZBYVNmMWYyOXF4Y1V0VUllYmNGVHU2dGpMWW8zUlFFZ3NUR201?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796027685,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Amazon.com, Inc. $AMZN Stock Holdings Boosted by Cherokee Insurance Co - MarketBeat",
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSlBWR3RfSURqT0pmYy02VmRYTHhKU2RTdVZ4cTIxVHNYZUt2U3RIdWxFVWxvSEoxdEw0c1MtcTFXQlZoS3AwaFgwakNDdDhIM292bkFIa3VFQ01YRmt4ekdCWkcydUVTRXZYbzBaMEM5X1JkLXBpRFBYS2pWWGJQTkUwNHktS1BBWDVwdmdxVUhHVUQ4X1k1UG0ycVBUQnVBbTJxN2hkRzlVeWpaOEVCcmZyQXI1aVNOYnhEOG41RWhtVGpheEE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796027520,
-  "forras": "Portfolio.hu",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Donald Trump elárulta: két új chipet dobhat piacra az Nvidia",
-  "link": "https://www.portfolio.hu/befektetes/20261130/donald-trump-elarulta-ket-uj-chipet-dobhat-piacra-az-nvidia-880056",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796027419,
-  "forras": "Investing.com",
-  "temak": [
-   "Jegybank/kamat"
-  ],
-  "cim": "Inflation dips in key German states in November, pointing to national fall",
-  "link": "https://www.investing.com/news/economy-news/inflation-dips-in-key-german-states-in-november-pointing-to-national-fall-5055197",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796027402,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Broadcom Stock Is Down 30% and Is a Beneficiary of Nvidia's Fall. Here's What I'm Doing With the Stock. - The Motley Fool",
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZlJ3NzBMQ0o0UExlU01QdGp3R2FjZXRDRk9SWnZqUWpqSXRndzNoeDVHNkc2eTM2OHY3MHQ1SlpjVldpQ1JTSmVZSlI5Z0tacEQzUGdsTWtaQnpHYU80Q2w0WGN6RjVjWDE0VUU0NWZDVURWWlBCUnk0WFNUMWxvekxQSnZKY0txd0ZiWnB6X21Kam11Tk1MNllVTXdSejA0bXU4dWxVMUsxTk5wNEd2VGdhZmpnSmRIWkZHOTNDWFZ6RktKdm1mbkRIQVZXZXBjY2ZCOE41UDZ6ZjQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796027315,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Claro Advisors Inc. Purchases 2,434 Shares of Apple Inc. $AAPL - MarketBeat",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMVBfOFZmVHprQmZZSVFHbElfVUtPekNQQTdMdnQ2dTBWU1FJTUY5QlB3eDR2STRHTkYtWXFnem14bUJzeGZLM1VkS0VPZzN3Ql8yQmVlN2Z4ckhJZzNPWGRZbzFxSTlNcVZrR3FkbHJYUWVFdGZLS0RGQXNITzZMQkNTMHdFOU5VcmpBM2RLMW8zdmNWaTlPbW9CUGNYYWdhTmRHc1JtOXdfSGxFMGlkd3lrMHFDZDJ5UWM4?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796027315,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Brady Family Wealth LLC Sells 4,433 Shares of Apple Inc. $AAPL - MarketBeat",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdkNpWElLT29OSlp1QnRuZkhYbUtXUVRhOG5Bd0pDMmlVajkxeENFOURZSUhlSlp1TGRjcE9vUHN3TEVacWdMVWN5S2psUGJqOVI4Zm5mck85QmItOUN0MUVONG5mRG51TDFJX3VSWEdpS0pHUGUwZjA2ckhhWnFhMUVHYWJKS1FzdXplLW93OWc3bGNpQXp4U04wXzk4ZTJIVS1DNkZjdHl4aGQxWWQ2SDBOcDZabmJMb1pwSw?oc=5",
   "surgos": false,
   "eredeti": ""
  }
