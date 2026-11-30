@@ -1,5 +1,27 @@
 [
  {
+  "ido": 1796056857,
+  "forras": "Bloomberg",
+  "temak": [
+   "Jegybank/kamat"
+  ],
+  "cim": "Fed Chair Warsh Keeps Sending Mixed Messages, Piegza Says",
+  "link": "https://www.bloomberg.com/news/videos/2026-11-30/warsh-keeps-sending-mixed-messages-piegza-says-video",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796056590,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Tesla Shares Rise on Report SpaceX Takeover Is Drawing Near - Bloomberg",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcVBCc2V5SU5sMTdPX1g2UlBzcHlRd1hWSVUtZUNjUi1xcHZKUHFFNjVyUHI4MzlFeGVhQmg1MHBpSVk5c0VnekxuTzdoLXNQdkxteWpaT2t2WW9mbWR1ZzRjd2VyblRISTEyQ2dxMVl6eXRXOGhteDA0cU9YLUxHU1E2Vkg5M21oVm94SkxEd1hyTEFaMldGT19qSzZDdGd6NnlRbTNJR1ZtWGVnb01r?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796056501,
   "forras": "S&P 500 / Nasdaq (Google News)",
   "temak": [
@@ -207,6 +229,17 @@
   ],
   "cim": "Nvidia Stock Is Getting Crushed. These 2 Numbers Say the Business Is Fine. - The Motley Fool",
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcnVESVViMlprbk9MakNwSjRMUFpOc2plSWlGM0E1OFpGZDgzRk9RZk5UOUQ0Rk1WUlZKazZlWjNXNTZZY0ZFMWZvNXdvc0hUSDNFZXJfRDNVWkEyRzRzWlBSUzhkX1VKQ1ZRNmE2V3hnbEppcGsyNmQ3VVA4dkx3aGoxMXl6c1ZGR3lFZzNuT011Sk9kYWM2dG5NSlY4TzhuaDF5czJpYlFsU0g0X3dLbDBnQ3haQQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796054668,
+  "forras": "Negyedéves jelentések (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Marvell’s Next Earnings Report Has One Big Question - Finimize",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQUM3RXlpN0V0Y1U1cW5CSVZhemxVOWFvclN3dEFmME00bWRZM3A4WHdkb1Jla2I3X0FPMllONXFhY3ZJX3dZZ2JqLWN3S0R4X3lCaFZJd09oTzllVjBXTmNXZlAyMkhtUGxrc1A4VFNWcnRmQmpKYTB5cWhPNHE1LXJyNnR4UQ?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -878,41 +911,6 @@
   ],
   "cim": "ASML Into 2027: A 20x P/E With Customers Lined Up For 2030 (NASDAQ:ASML) - Seeking Alpha",
   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRktWWWt3M1p5SUc4Qm5ET3BjU1hWeXY3aXZoY1JLTGZ0cmZMY04yaGpmMTJLNjEzTk1vRTFoQWoyRi1pOWh1ZmE4TkJ3aUpYZ1VMM19YbjhIYlYxYm1mWWhWOVl1UUJfQjlTT0R0aUN2eHIyekRKRkxYQWFPRkZYcXNhZnRpdHFfWjZyb25LQk92NlhySDc1ZUFmU3VVdw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796051674,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Why is Micron Technology stock up 6.4% today? - Traders Union",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObVdxT2VqR1BDSU15c29ETG1zcm5QWGtoOWVYbmhHMlJrQlhIYkwwNEVSLS1oN1habi1pZnNWeGZTTjVyanFvMkdEWlFvNXVhSjhucTdtT1c2bkM0RHRrN1J0VVlCNExBaURmQjltV2JXS1ZTTi1xdFM2SmR3eWZwU2hCMEhFUmQ0ZlBWNA?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796051662,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "VOTE: Do you think Israel will honor President Trump's request to not bomb Iran? - WKRC",
-  "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPRko5VklnSnBscUZnWnRZLUxKbUIycEdPak5ZVk1JVmNrQjJaaWxZNmpxT3hoY3NhRTVwWUVvcWxCTW1qa25EMkFvVVpwTVUyZlRRd3JIcGxBWUJxT0t4cE50UWlqNFFxcWNYTE1SQWpGam8wQ2hNbkFzOGYxU2Z1ZmczUGlZdk0ta1BWTngxQkJvcUdpZmNzYmRUUnlGZXoyZ2pBWmtPOS1McmdBQWlMRWhNaWNtaGlEVDBfdE1NbnFZbVAxS1VVX3Q3LUNsQ2JrdnVEN19CTnd5U2h0aUpDaGxVSjdNU0tzcktvZmFFVFhhT2gxekRXWnhWeHhxUDJvcU9OdXdxWjFsSmFQcjN4VWlJb2ZTc1pvaFhJQmhwa1otNEpfNEpJajE2Y0YyMWZDbVpkdG5TZw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796051638,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "Micron stock upgraded to Buy after 40% drop; AI demand expected to support memory market despite earnings misses. - Pluang",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVjNJX3l5YWhTaHRPVTU3MmxhUm1HMDF6NXhuMWEyMVVWM3ZlMmJfVVN5TFNoalR3ZHVERTZ3YVhyY0czZkc5R3dlOVNXeHh2MURhSm5jc3ZpVldKVWNZRmJWN3dNQjFtUHBuOG1NRmFTeWpVdTQ2czVIcWxldlpuWHhSa082UXBPUDhqQlZZTHB2TXNtZXJR?oc=5",
   "surgos": false,
   "eredeti": ""
  }
