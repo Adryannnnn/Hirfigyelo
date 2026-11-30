@@ -1,5 +1,61 @@
 [
  {
+  "ido": 1796062954,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "Anthropic Rallies 12%, Alphabet Jumps 6% as AI Rebound Rolls On: Stock Market Today - Benzinga",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcUlyM2VYTGRFaUdyeXVWNDltb19JSG9wVjg5bGxPamVQRmoxWWpFeFRrU0E4cE1PUmZUT0gxeXhNR0NzWXlITTI2dW9WbEJZNEV1UWFnVDhyV2l5NU9zMlRXVFRJaTNRSmtuQWxfRndWa1lSV2JKM0psd0s5ZkF3a2p5bVpjaTVMQm5KZzVRRC1kSjlQamMwUEVhYWlSX3VjY1VxUmI3MmpaeUJ4NmlGS2E0TnlSU3AwMDdv?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796062860,
+  "forras": "Wall Street Journal",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Opinion | Trump Republicans and the Kingship Problem - WSJ",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaE42Y3hKY3hMczQ1RkJQZ200dVFIajhQT3ZGelJHeWh2QlpOcjdmdzZDcVctOFJPVXJLTTN5bm1UN2w0aWk0YkFkNFVETWU0OHZ3aGNjTE1GdnMzMVFaNFJybUE2ejA2VWszYjlXeXUtbkxOSU5lR0xBVGtBV0lkUUJPSlR1Zw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796062860,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Forex"
+  ],
+  "cim": "Előadó-művészeti érdekvédelmi szervezetek Tarr Zoltánnak: a szektor válságban van, idén megoldást kell találni a 3 milliárd forintos keret felhasználására",
+  "link": "https://www.portfolio.hu/gazdasag/20261130/eloado-muveszeti-erdekvedelmi-szervezetek-tarr-zoltannak-a-szektor-valsagban-van-iden-megoldast-kell-talalni-a-3-milliard-forintos-keret-felhasznalasara-880256",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796062442,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Alphabet Stock Rallies 6%: What's Driving the Gains? - Benzinga",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYTVYSUFuS0FyNHhVd3RtMUJoMEFLUl84dE5VT09WUXBWLWg2RU94bGdzS21qR2d0bFlRY3pwODVVM0tHVVJSRnhpSk9OdjFXa29ubEFMRE1yMTZJRlFmbzRxc1lNMjRRNEFKYmZ5MHhYOVdXbm5IVEx1c3ZOLXVGWXp0Ui1LQkZYTXgxOWpYZF9PcjZPM3NsRWJjcm1BeTlKLVVya2tPS1huaG56MHc?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796062069,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Which ETFs Give You NVIDIA Without Tying You To Just One Stock? - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ1o3NjdHQkhqTFhPY3JzWkJKeEliMUZpUEVrd1Vza0RZb0J3dnNFOUZmV2YxVjBwbklmLW5EZXpnVjhHLXVpYTNBZ0tTTmZzQjJ4ZzkybTB0dlNxcmdtS2tkSDdEaVlrTmlXVTRlU0wyaFlOYWNrZFV4VjAzaTJpQ0NIZ3JFdTRSNmtiWTRneWVZalZlZ2tYcXVvTQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796061900,
   "forras": "MarketWatch",
   "temak": [
@@ -839,6 +895,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796056800,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Stock Market Today: Stock Market News And Analysis - Investor's Business Daily",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zdGl1MmxTM2JJa2pLNlFSWVhuZUd1ekRIeVpDcGVqckVJcloxaWlnRHJ3b0hqb291NXk4dlo0SmRQNlhDaGpubDh6ZWNTUHZiYVhjOVJINUxSYXE0NHRiNVE2OW51R2h4N1daaXRIdzVBR1UxT0g4?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796056590,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -846,73 +913,6 @@
   ],
   "cim": "Tesla Shares Rise on Report SpaceX Takeover Is Drawing Near - Bloomberg",
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcVBCc2V5SU5sMTdPX1g2UlBzcHlRd1hWSVUtZUNjUi1xcHZKUHFFNjVyUHI4MzlFeGVhQmg1MHBpSVk5c0VnekxuTzdoLXNQdkxteWpaT2t2WW9mbWR1ZzRjd2VyblRISTEyQ2dxMVl6eXRXOGhteDA0cU9YLUxHU1E2Vkg5M21oVm94SkxEd1hyTEFaMldGT19qSzZDdGd6NnlRbTNJR1ZtWGVnb01r?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796056501,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Applied Materials: AI Selloff Has Created Great Buying Opportunity (NASDAQ:AMAT) - Seeking Alpha",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdHp1eE5nRUgzemtEWnBRYmp5dEY1bnhDR1Rnc2Zzdlhjcjl6dGJjeUo0SS1ZVmxRSFFLWFVjaGVRdTZoWFlFUUVCZ1dQT0Z6WTNCSWFVaFlrdXBrUTJONVo3Z1lCVEI0Qlkwd3lVcWtMcDZaSDQwR19UREFpYkZ3dDZEQUFVemFSUE9uOEZUXzhCSVN5Z2xqdkxuajkxOS1yVDROOXAxTXRUQXNYbGowTjR3?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796056500,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Amazon Shares Climb as Cyber Monday Spending Hits Record and AI Chip Sales Take Shape - BigGo Finance",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vMDJQeFhLWGpsX1pSQTc4OC01QVA0SW9WUEZDTmxXQkNlZjhhWHc1SXF2TFhHMU84UmdjZFFIa3RsMl9FdjlSYnh6TlpRY2ZvSXJISm9yNEhJWk4xQUZ5ODBvNUl1LTNEcWxBa0d3ZW90OUJBeWc?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796056490,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump says pardon is ‘always an option’ for Nvidia CEO before He testifies - Dagens.com",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMURJTkNUOUYwQzZyUjd3TnoxUE5TVGktMVl1c01iend5cE5VVnN6bU42dEhGUV9hNkFrXy1NRFB0UzNja3FkamxtQmI5Wmx0M3FUZjc1NlJmWFBISEVvMXlESVdUUk9oRHE5UGNDbHM3UUZSWUt4U05SUUUwYzhUdVdHWVBfQkZGb3ZpTzFibVVrQnUzaGZ4U0dVVGlfeUNiaGlod3doWQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796056471,
-  "forras": "Wall Street Journal",
-  "temak": [
-   "Világgazdaság"
-  ],
-  "cim": "Crude Futures Settle Higher on Shipping Risks - WSJ",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcE45SFk3XzE3OG1rQzJOektTUlp0QUR3dmJFVkpveGpDWEFERU91T0VUYWR5SURhRnRRUzBZX3RUc21nbGx4Wk1OUV9aZ3NzZUgzUEhybFJBYVo3RExlSDFIT25pdDBjUzZVZW1qUzUyWTZNU3JqWHI0TVZGWnlpVEphdVU5UFhvMUtOSjZQdnZmWnFObEJ0NnZUdTFERm1KcjJYcl9oSkdVTE10eGc?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796056440,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Walmart Moves Toward Its Best Quarter Ever - 24/7 Wall St.",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM2J2Nm9rakJ2MHEyZWxqek1nc19QMVlQakdnSDBha3dRZmdoSF9Eci1XTTcyXy1zZXdkd01Kck8tTU9OZW5reERPclE5eU9zZkNZZEdqWUVFcUlxT2NaN2Z2TzVTU3MyNlhfVmpMYnVrc0xlZlppbmcwQVRYbHlfcWtQa01OQllidXlkYWN0MA?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796056294,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Board of Peace Officials Are Briefing Trump and UN on Gaza Developments - ASHARQ AL-AWSAT English",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRzJtT21QSzhvV0o2OVlYVDdnbDJkejZNLUhsTzZMcnI4NEJUcXlMUkpwSUFpTkx1ejB5QzR2SE1BTmllM2ZPSFk3d29TZG5DX0Z0OEtkYzh0YkpfRFBaVjQtSnhkejlUWG1SSVFad00xS1BDcURVWHhxcURHdnFLUHRJV3FkWE1xTkdTeHV4WkpzNlRUN2d3Tk1ONi05d2NrWWYtajJKdG9EUXBnSGVGbQ?oc=5",
   "surgos": false,
   "eredeti": ""
  }
