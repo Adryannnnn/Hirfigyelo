@@ -1,5 +1,64 @@
 [
  {
+  "ido": 1796068680,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Forex",
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "Küszöbön áll a Musk-birodalom nagy egyesülése, emelkedik a Tesla árfolyama",
+  "link": "https://www.portfolio.hu/befektetes/20261130/kuszobon-all-a-musk-birodalom-nagy-egyesulese-emelkedik-a-tesla-arfolyama-880274",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796068380,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Micron Rallied While Nvidia Barely Moved. Here's How Much of SOXX Is Riding on the Memory-Chip Rebound - 24/7 Wall St.",
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTkVfcE16aDU1X1Jfa2IybjB6azhPN0dwU1gwZml3bU9DNmRubjdFemRCdkxrLTI5c1BtVTc3ZFdtc3BsTzdzQmdUd3Q0dGdDYjBWcFNJc3FHN2V1NzR4Z3JGR3BQT3ZfWjl6bUdfdXRocHlrc1phM2NQVEYzUEI5bFZRdk9GeURCMFN1TDI1YmZ2YUlKcjhUTlhHRUJQczlUbGVYdVpoX3VwYkhGNjBYNjJmZk1tYXZFeDlVbEhnSGZ1RDljTWl4TXVyWXZib3VMVGgzSlh4T1d6dzVrd09XREJB?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796068020,
+  "forras": "MarketWatch",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "A SpaceX-Tesla merger would finally give Musk the control he seeks",
+  "link": "https://www.marketwatch.com/story/a-spacex-tesla-merger-would-finally-give-musk-the-control-he-seeks-596cffa6?mod=mw_rss_topstories",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796067840,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Knicks Reportedly Make Final Decision on Donald Trump’s White House Visit - EssentiallySports",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObWV2MEh2UkxTUEVQc0NyZmtUZEFvUm5tWU5Ya2lhOWRNNUJfb0NJT2thNTlMeURVdktwdUhfSlBBbU5PemJ2c25wdDBZbFp2elZhX0RQeEdTRHd2Mmg2Vmx4UkZNdmdwMUxncHBudGstc2JfSTFXM1ZQSDZac052cEZIYUJaSU1fRTZ4ZVNlSG1wbFJ1SndPVkt4ckZsVEtTd3Q3S2tOZzFQSmdEenBqWDhxNURsc3o2ZmxfVTc0bW52RXkzNTNmeWxSZjB3ZlU?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796067720,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "President Trump comments on Nvidia, Russia, ICE | Videos | 2news.com - KTVN",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbXZYcC05XzBpZGRLQlE4R3Y5Z1MtTXo0aUl5aXQ1R0hkckFNZHVONHpFVU1XNGZuQVFBbEMyYkV6elQ1SkhiZUZRUEgtbEFKWjNWUXdScEFBbzktNWxPS0ltQWhUZlJhX2s4Xy1GRGdoQm54NURfUjNUT1RObjVOWWtLUHZIbUNRYjVfMGoxbXZOeFM5UE9KQWZfcUdIQWMyTFVMeEw5S3pTUTkzZzhBQy0xcEhjeDctVGhxZDdn?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796067651,
   "forras": "Trump – beszéd (Google News)",
   "temak": [
@@ -8,6 +67,17 @@
   ],
   "cim": "Trump says two new Nvidia chips will make Blackwell obsolete - JournalArta",
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeGQ2aEdMUm85bWFwUzZhbjlKOVZfUzVyWGlZU3lIN0tFU2FCdmhZdWpmeXRSdXIzQ2xzbHBiSXRDa0N6c21EM3JFVDhVeTUxSlhjamR0Yk1DcG51VkZKOXZKd1dONXp3cllfcVN3NmRZZzZUQmFQdTZTQ0NRcU1SaHJLd1pScDNpX05leDJISnhJYXRROFZfbXZScEU2ajktbmc?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796067623,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "NextNav (NASDAQ:NN) and Cloudflare (NYSE:NET) Rally in a Broad Advance for Security, Network and Spectrum Stocks - kalkine.ca",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcHdWbDlJYTBaS0I5dnlvcjhPN0stYlg2Sjc4UVcyYjFHTHdRYV9GYnVkXzQ4SWhHNW5FOXFjQW9kdkp5eHYtd3pWZk0wbVdtcEhoX3RLZjhtelhfUXRSYlBBZmVhTE1fRVJqLWxwM2FYQWEwbXd5S1hxRmlYU2ZFTGY2YW5GdjdiUmJqTlNlcjdCOUJEZVZ2WndzRHA1OVhCWDdUQXozWjNXSjRsT1NCc21YSlE2Rjc3cVFNRFJYekVEWXFVall3Q29qZEZ4UEJVOGFiRkQ3NkJsUQ?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -133,6 +203,17 @@
   ],
   "cim": "Palantir Technologies Stock: Is It a Buy at Less Than $175? - The Motley Fool",
   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUGd3X3NzRmNRNkg2c1JQU2NXbGVOQzYtTFg4Q1pjRVFHUF9WZHNPWVVFdE5OOFpuLUNiS2FfRWhwTWZYU0lpaW5hRzBBbGNoOW1OUUFzaDZTVmlPUzFKLVJSSEs2ZlBTaHItYmVyeUQ5dWl6M2RuYkI2TXVoUmFvdnJnalBLQ3Rpa0tJVkJyWkpSN2s0WjRsdHhudkNqZy1M?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796065800,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "What Should NVIDIA Corporation Investors Know After 4.34% Stock Drop? The Law Offices of Frank R. Cruz Outlines Securities Fraud Class Action Lead Plaintiff Deadline - Morningstar",
+  "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQbUcwMnpjUFRzalFzamQ2b0dsNGNYOEZuZGh2NlJkVUVwRExTSExVT2h5cldlWExuc3I5cU5uZDd2QjI3RjBIbVBKVHlGVDlpLUE4bndTWUI2U0NMOWcwM0hqV3FsdUd4amhBNFQ4aUQzVWJUN1ZDSG1NdmtsVXEyeFZSYmJQa05Edkh5NzFWNVhnSGpoNzZsY2E0WXhlOHNqRzkwMHdFd1ZUVTFUdTlFQ2FXVnFrYWRhWmdocjlUbk8zN0ZHSkZaN2FxWHpfdkw2STl3c1BteHBLZ0c2a3pkUzZXS3dSbFZSdmJyRWdIdExma1VQX0Y5ZW0zYnVEYzZwdmkwVEhZeGszSURBdVRybm9zRDJpRHRybk1JM2ZfZ1dIaG5ISmVHOGZzZGhtYzFPa1ZfQkl2YWdXSEVlUnRlY1NnMXY?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -338,6 +419,17 @@
   ],
   "cim": "Benjamin Netanyahu criticizes Trump's delay in Iran strike decision as decision not to - The Jerusalem Post",
   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DdGxSTE1pRnV1RDNjSUwxNVZ0a3pfcFM3YkxZRXZMdmFDNWF4dE1YZ1pnaGJuMlMxby15NDZPNi1uNEx4S2l4TUFSVlY5VkhTVmhTNDQ5cF93bFk2X2l0d0ZSV0Q1bWhpbnBlYmpB?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796063952,
+  "forras": "Trump – beszéd (magyarul)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Donald Trump adventi dekorációja nem mindennapi látványt nyújt: így néz ki a Fehér Ház - Blikk",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTDUySFJldk8tanYxYTViaEdtSDVtUFRKbE44b3d4TFY3NjA5NnRqZHlVR0Q2S01NT29jNzhhdExlRHVBRm9MUWZwTGR3TkdEb0FDSVpZSUo2ekR3MXZleVlCTnF2bUdwVnR0TGZQbVBVeVdfSzdjVUtOVUJLWkJuMkpvb2RiU1oxQUpDRDRxSXNtcnp3OWRUZldiUGI4dlVTRXhoMzZNVkZCWURqUnYwT2xHMnY5MGt0cnhZ?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -796,6 +888,18 @@
   "eredeti": ""
  },
  {
+  "ido": 1796060406,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "Micron Technology Stocks Jump 6.21% as Memory Rally Builds Before December 17 Report - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94cWsyX1BaN1JJc3BNR3RmaC1vYjJzVlNUMHJsVVFZdk5OSVF6ZFc2Mi1sWXhfZk1EaS1Bd2c2NU92bjNjemM3T1RVd21GN1UxdndWSzZ4cXUwa2hBdjAzZVFrTTdKUDc2aUE?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796060316,
   "forras": "S&P 500 / Nasdaq (Google News)",
   "temak": [
@@ -803,110 +907,6 @@
   ],
   "cim": "Nasdaq Leads as Tech Stocks Fuel Monday Rally - Finviz",
   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa09EWUdvM0ZqbWVwcmE5NDRsMllQZ0hoZ3JfeE4ybWU0MVF1eHVUTG5iM3ZXT3BfdzBQeUxzWmV4Qjc5WEY0TFliTVdwSXlNMV9TTng4bzdWdGFNR29PUmxJY1M0aVFfdE9oMVRfeVZtT3MzcGxPcUhwZmstemlqdHRn?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796060208,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "AI trade’s wild November ride batters Nasdaq - KELO-AM",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBPMlNzQnI3M1M5SFItdDFRaXlIWEJuaW8tX254V1AwSGhSV0ZDLTY4OW11QUI1U3hMY0UzWU5GdzZnRjh0ZjJ1VW5IZTd2RVA2X1JCNXh0SkhGaVlaRE50RHFxdDJSQlRoVnhJbV9BYVk1TVY5TzZCRUVGQlU?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796060126,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "Broadcom (NASDAQ:AVGO) Stock Jumps Nearly 5% as Morgan Stanley Picks It Over Nvidia - Stocks Down Under",
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBacVBCWGZyVmpwUEdTelBzckl3QU1ELVZTc29PbTlaWm1DSWYxWDZHWHI5enpoQ09PQVJVc01pbHF0SU9aczFQVUdaRFNta2tESTZYWjV3Q1FqeFNnS3ZINGdPd1dLUTVwalBEVnJ2Z1dpSXU2OE5sSlpvRQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796060113,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Trump shares WSJ report on Iran's economic crisis and internal divisions - Iran International",
-  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBILVdKcVdfSUJyR1BGcEhOX3Jvbi0xT2R6dVdRUVNZdFU4UXNwVWJVNS1ZM1JTeEtHR3VhZDFCdm15TkQzaEhSWVVIYW8?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796059980,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "Palantir Stock Has 40% Upside Potential, According to Wall Street - 24/7 Wall St.",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSGN2VzdaMnNKSjgtVUFWNkM0R3VrUHF4OFFGSWFPX1VfcDhsaWU3S3I0ZS1vdlQ2OGdlYVpTQkJmdkd3R04wOUctOTZXQ1lXVjQ0cTZxaTR6SVMtcVg2Zk1YelpZZldMeWNVc1c4ZFd5S1hsRjUxRE9IUWNPbzloYzZnTEVTN1ExQ3NtLU5IUlRoZzllcWdtRVNhV29kZUtfcDU2UHRpc3dLa1k?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796059921,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Jensen Huang Returns to Nvidia. Here’s 1 Stock Bound to Benefit (Hint: It’s Not Nvidia). - The Motley Fool",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSnNDeWhob2JfZks0Q3AyNDhtU21WdVFjNjdUek51SlBCNlVWS1MzcFhBWWNWZDRoSFg0SDF4UnJHTFJhV01ORVdzaHhPdDNJSjY3NnRtUlFORlBiNzA2UFItM0tpTnZzRTgzWTdOZHNnelNqT3YxcDN2RURBanluSlZ0aWp3RXlwbk81ZWQzMmJQa2tzRHVvd0FEWm9vNXgzNWw0UkV3?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796059500,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Israel approves ‘pilot’ peacekeepers in Gaza, a key step in Trump plan after growing U.S. pressure - NBC News",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYS0taEF1ZDRvU2FmZ1h5UXM0MnF5SWpQQ2xrUFYxYWU2c2JlbWo4WUFWTm5xT0tFek9SQ3ZFYUxBbmg3a0NtQWZRVFAtcUFNTElVcVdSUHY1SzhQdzNfdHgwY2N6LW9odVJYdm8tY2pVMEtSaWQ5UHBlMDN4VFJEdUQtb2t5VHhZOEgweVdHcXpKN1hEXzBLWlVEUjQ1dHZLTUtpankydkhCYlJYRkdtMmU0b0VteTA?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796059411,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "An analyst recommended buying Tesla stock due to its likely merger with SpaceX - Oninvest",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcjZEakFtUUt2TlI3bkNXaDZlRXRSalBRb0Rkem1yUGNPdDJ0RV9PQm5yNkdTdXBkdFppVDgxWmRIeE9LOV9VUVVUWC1ES1Fobk5wWnBlOTcwNHVXbHBKYkhPM041eU5kNGlSaFZzSGt3TnA5Si15T2FuaXBvNU5fbVNPd3loUnBuai11UXQwMF9LcUx4QkQtV2k5Z20yQUNuUGRoc0Q4Y2RNbVdFZnkw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796059385,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Micron’s CEO Security Bill Just Jumped 2,000%. Here’s What It Really Means for MU Stock. - Barchart.com",
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTDdMazY4bk5HYWRBZGRZOW5GRzBsNFl3QU1Ma2JQMmYzcWxOMk10Y2dWNW13N0FkV2RWM0dGZUxaeTQxWXlybm5MRlNfbUlnTEZjWFZrS09CczduaFBpdEpSeEFpdWlpNTlzdnBzaEttcmJXRVhzNnpKeFkzVTVZZ08welExWkw2OEdFS3ZRRnFDX0ViaUo0Rm5la2pkbkd5dUlzMkRqa0gxTkJBc3RUQ1hkNlJXRUVtSGVmU3gyUUJyU3VZeVE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796059332,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Josh Shapiro slams Biden, Trump for failing to put the brakes on Netanyahu - The Pittsburgh Jewish Chronicle",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWTJHdVREN0xNYUdiSlptblJ5RXFwTmdCbTZMdkNhTDRTbUd5OGMzTV9Ba0tpU3lEd2hvVG9YMm1fajJ1WXZVUkRpT0U4SmV2ZzRham5CbVVRa3d6UTdRdm9fbVpBUkJpSHNMVjRjT29vSmotMU11RVRPNllPaWQ0Z0lLYWpIUUgzR1FBSGdfb3BXYTh4eTNEbG05eGJ0aUQwQk5zeV9aS19KOVE5ZG5uMkVPRlVyN1k?oc=5",
   "surgos": false,
   "eredeti": ""
  }
