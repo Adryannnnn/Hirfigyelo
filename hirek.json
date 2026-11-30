@@ -1,5 +1,62 @@
 [
  {
+  "ido": 1796065080,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Forex",
+   "Jegybank/kamat"
+  ],
+  "cim": "Elindult a dollár, mégis erősödik a forint",
+  "link": "https://www.portfolio.hu/deviza/20261130/elindult-a-dollar-megis-erosodik-a-forint-880028",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796064617,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump’s January 6 Pardons Became a Political Liability - National Review",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV0hwSXdxTlNZWE1yYmtBRVhRZjlVOWFHYUktSUw4R1lVZ3JHWkZCaUp2eFQ2OC1rMWdBMUNkeUhMR2VGQkVIX3VOY21kTW1EYUotVGVwRVR1ZF9iSWxqQUtpTGxwR1dhYy1JS3lZYk9ZOG0tSERaZllJZ2gydnoybnJMUHEtbTRHaV9VenJ6TDUzaDFOVG1DZ014TE5ZOE1XdjJHQ3pGY1FJYXJk?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796064525,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "SK Hynix Jumps 9%, Micron Surges 8% as Memory Rally Extends Ahead of Jensen Huang’s Congress Hearings; SanDisk Climbs 5% - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT0xPSVpwbXo1eGw1WlIzcWwxNkR3UDF4d05QQmJOMm9VeHdsNGtYSjJnWHRKY081NjBvejk4SnJvcUhRNVNJTC00aDIxUDRlNExCWS1PYU03aklLcUs5RkhCeEJOZE1HeU9qVy00RmJ4cExhUU96ZFlqUi1adEdGNTB3YWdLRUJfVm15Mkt6MU5Fdw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796064441,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Shareholders Sue Over Zuckerberg’s Plan to Protect His Control. Meta’s Muse Faces a Privacy Scare. What It Means for META Stock. - Barchart.com",
+  "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPekttYjNzMzZvdzdBY193YVVscHktS1F3VW43MFN3ZGRiXzVVZDJDRklLSmQ2OW5wTll5Wlk3cDl4RTFQWC01djBOMWczOExtc1gxbmcxSVMyV1dFVU0wNnI2bjNKS3dwaXpYYUhBY3hDbFZxUEE1SUdBcUxmYWlpN181SVR1THRGNkVIbEZybjE0TTVsMHZBeDFfVnZUaWdYU01zV2FzcXhuQzQxQnZ4ZmVmNzV4LWo1VWxXck5jVzVBUnZHUWVtMTQ1djdpcG1DNmg0dkVOLXpUYmlVY2lialVzWjM2TkZjaHkxZ0R5enFubGZSb0JVOGFWRQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796064212,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Trump to meet Board of Peace on Gaza plan - Daily Sun",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLURhOTlGekJDYzBCQ29JVlJnS0RJeHJjLXp0OEVSVzdWNTkwdG5UbGIwRjNPdC1CeFpVUDlRSno0SDlObnBxNUt0QmdWTkkxOVhOMVcxdjFoM2EyNXJ1V1IzcS1GcnFMZUt4aUdSLUk5ZUt3RWtrMXRIbGhXVldLWUhiT2dxR28?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796064061,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -30,6 +87,17 @@
   ],
   "cim": "Benjamin Netanyahu criticizes Trump's delay in Iran strike decision as decision not to - The Jerusalem Post",
   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DdGxSTE1pRnV1RDNjSUwxNVZ0a3pfcFM3YkxZRXZMdmFDNWF4dE1YZ1pnaGJuMlMxby15NDZPNi1uNEx4S2l4TUFSVlY5VkhTVmhTNDQ5cF93bFk2X2l0d0ZSV0Q1bWhpbnBlYmpB?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796063867,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Nvidia board reportedly puts major changes on hold as GPU rental rates fall. Stock price below MA target. - investingLive",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWER5LWdxSHZsYWJSZFBOQmlEX3RSekV0dTdtb2VuTVJjNGphbVJfalJwaFVBUE1GVVRWdWZlZlNNSEpXTnZuUVNrMGdva1hNTVhhVWwxZXNjUFBqNkNVUmN5cF9yTFZSWG4xUS14dzN4Rk1RRGM5b2ludHktVVRnOGpQcE4zM2dlM0Z1WUxBX2tJTEtsclBpYVlvZVYzcFRuVnNFWHRyRk9pZm5LZkRiR1B0WkhWNUdQbE9WZHJqM1JfdWRsTEFfOXlDYzdLR2djU0xr?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -68,6 +136,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796063580,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Amazon Is in Talks to Let Meta's AI Shop Its Site, and Walmart Already Said Yes. What It Means for Both Stocks - 24/7 Wall St.",
+  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWkJYdHFCcW90VEQxMTh1N3RTb09OOW44RmsxRHhDb0xBVWdscGtWNFFTMEJuY2JLYWhlNnZYWVFDdTF2clhqclZRMHRETk5wRllMbElialpkZTR4Umt1eUxsUldKQ1ZuT24ybTh2VUZ6dEZlRk9DTnMxbV9Gem9FNk9KSzNOWGVRbC1jWjdPVld0OHQ3TkY1b29SYzkyZGdjME1mQ3QtSy1YX1lfSTlwYzVKcFRXWHlpY2x0b2RvSXNNbDVBVzYwYXZlZXVxb3JRYk9KRW5GR0h1Zmlkd0tITDNtMkhhdw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796063383,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -86,6 +165,29 @@
   ],
   "cim": "POET Stock Surges with Nasdaq on AI Stock Rally - Benzinga",
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM3ZjSGZFOFNhakViM0xCOXNXZFJyb09uamo1VHhoQmtHODhEbnZaZU53LVhRRHo3MU5JemdBWFRNcVUxdHpVaFhVYkhNYmhkeGthS1JSSGtmWGd0bXduX1NmT3Z6a0tCNG9TNFZUT1V6TEk4ZGdtY09naWVaYlZsZGxPMjY2RjI4UUFoR2p1RlE4eUdFZ1ZmUktkTjdSN19fUV9KS1hobldPMU9W?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796063289,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Nvidia CEO faces congressional grilling on China spying, Megaspeed, Trump ties - Ars Technica",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUE1zTHU1VHowQnZ4bWg4YU1qeEVzUnFoNEVPRE5GZnVvQ182bXJGVzFKeDFpQ0F2U3VtWjlYYnZjc2JFTzRGRHBlNG9mMTdIc1FZZmsyRkg5M01QYmNoTGx1aER1YUVQTmVSRzR1U1RLTW9rMVZZcmw1cHY2Sk1ucUxVSHRtOXlzcjlBTUpMLTZkWVhfLW03NWFXVVFXLWVwM2NISFpRdFV4bVM0dzJOSEZ1d25seWxLRnVsUUZn?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796063286,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcGdKaDhXcENXUUVoT20yT05OZmhreVlkcTFqSFpzeFRpenI2WkFzaGIzYXZIVUw5SUptemFlOVU3ZVYxYm10eXpVbTE1ZW9Cb1hVMGh6M21tLUItVlliSnNKRThOdi16RE1tSE94RF9IWkhhc29uVjhEd0ROVnJUMEdPVElYa3hsYmxzYVhKSVpTSllQTmNlaHBUQmR5M3JsSjBFWVNjcTllcGJlQk9XSDhyLTV0eTlmZ2VSbF9XWEFCRVdwWnpNUEp3b3IxTVFzRXd6NVRhTTBNaWJWd2cwdHJEX0V2cU1GUnc?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -339,6 +441,18 @@
   "eredeti": ""
  },
  {
+  "ido": 1796060926,
+  "forras": "Investing.com",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "Tesla-SpaceX merger: Key synergies, opportunities and risks for investors",
+  "link": "https://www.investing.com/news/stock-market-news/teslaspacex-merger-key-synergies-opportunities-and-risks-for-investors-5056575",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796060882,
   "forras": "Blue chip 2 (Google News)",
   "temak": [
@@ -524,6 +638,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796059032,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "German American Bancorp: An Upgrade Could Be Close (NASDAQ:GABC) - Seeking Alpha",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLWdNMF9uWkFYekw3SGVTNWNjQ0RWSTBReUdWV0FPMmV3RXJfWW5UYWVITTNJNGpDNWxHdVliaExhTTFab1RrMGxKRERqNUFsb0thRjdoLVFIY09tQXF6SHBpV0RtVkVSdkhqZXM4VnhuQmNIY05kV3NIV3pMOV9uU0JoZ19CMVgwSENZZnQxTmhhNmtUYUR4Wm94UkhDSTQ4THFaZDlZN0VQS2hqekE?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796059006,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -601,6 +726,17 @@
   ],
   "cim": "Bitcoin misses tech rally as Anthropic reclaims $100",
   "link": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796058748,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "GRAPHIC-AI trade's wild November ride batters Nasdaq - Devdiscourse",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcVM0WldtaUZqTmpYa2Q1b0R0eUJHeVlVdHBUMndub3UwV0pmRmdOdE1WVUNnT1JKSnRVX2djQmRjd2JsTkpSblVSWWRSMkZUQ1hQZzZTblM2UmRBQ0xUYkFFVGpFaFY4X2xVSUJ1djB5bS1NOS1CdnJ5QzFwOW1TZ0tSSFhyTnJUZmFIWkU4X3doYVdlZDVMWXFkOTcxQ1RaeDcwZlpjc0NXekFHNmR30gG0AUFVX3lxTE14NnJkRDBLTGFIZjJJUGprbjh3T1pyYThYSUdoZTNtUXlWZW1ZeW1qSVJ1Q3U1eFdTOUNXV1FZU2d1Zzl1b1dTNE1UWGxON1lqWW5YZ25zd1Z4V3hxMVhEY3piWXJiTjBIWW9RU0V1ZXJYQnhGQUY3allnSzlLMWRMYzZsc29OWXJEbUtHWlFXMzBGSE1hMTQ3cTlicUNWWWNOcF9JaE1INWZJdEwwOTctV2Jhaw?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -772,144 +908,6 @@
   ],
   "cim": "Anthropic, Tesla shares rise as tech stocks continue strong comeback - New York Post",
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWGJjTHR0U2dOLUxOcmdHcWFFcm5pVEc2X29fc0NIazJmVGlQWlE3cGV4NncxejZ6Z0JJMkVSSHpVYzNLSjk2TDQtN05tV3g4R1FJbUNYVk9ucmUzd1VFd2ZINi14a2U0YkFIci0xMWdYZUZvNjlNaE5yS3RhR1NQWG9KSU9JTnNpT0ZRb2w4OUpJY2cwVmwwdmtHVU9vM1pKRENXT3FKZW1nUmc?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796057745,
-  "forras": "Trump – beszéd (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": ", Trump tells Israel to hold off on attacking Iran until new government formed - NewsCord",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vZVRQYXpnZk5jNkVZaVN5NmdjMXFIaGFHSlRlcGllYjdER2ppQWZRc0JDQk1mU1ZUSWlfWk5SeTNwV0hRYnllODNJZXhubWtuem9Qd0ZGWXRLRWFSZHNEdDNsV1lpR2RNY2tremxmOVN4elZrdTRWUUZ6MTJpVUU?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796057708,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump",
-   "Világgazdaság"
-  ],
-  "cim": "The Trump administration’s new tariffs. - Tangle News",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QTDZWVERrQWY5RkhpcGhoQWlIV1BqT3JZeHAxNV93MzEtU05EclZYQ09KdTFJblBlbzlLaUZrTlY2MENkWDlMeG0zeEpOZXdJRU5Mb2tvQzFiazYtSDJ3MGFJRXNtTEtZLW9B?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796057700,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "S&P 500 Buyers at the 2022 Bottom Are Sitting on 116% Gains - BigGo Finance",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xdHNyVG5zVkFqMEFMZ1pUSE04RVh6ZFBPcUNOd0FMS2FUeDFWb2h2UUI2R1lMTVMwV1ltTzhWNEhjNzZzeDFYUENrZ1JJZ3FYcjZPOExZbHlleHZDSFFrS3FvWWxtSHdrbXJQWXVUSVN4Rnl4WFE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796057657,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump Orders Contractors to Notify White House of Congress Requests - Legis1",
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1nYjR6TWNQaUFWT1FVRS1oamJnYXpWdHlNaW9wNzhlcEtHTDJRSElFX2Y3eFRFdndicWt2WWhiZWVJcjlwS1BNaExzRDREc0hNZENGQ3JjbVh4cUpELWYxdy14THBtTzNSMEhTc1IzTnlTMjliNUg3Xw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796057645,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Kripto",
-   "Tőzsde"
-  ],
-  "cim": "Tom Lee predicts 2027 S&P 500 rally as Bitmine nears 5% Ethereum holdings amid AI encryption concerns - Pluang",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0lkelNvSDlUUEZCOUEtOTNOSmw5REtlVVFINnBZRmdpbmJQdWp2azNBNWdhNGhRR0dDY3g5Q1dYYndCNGplWVhqQzJ1U0hhYzlSMm1aaWdUbTNfeTZIQUJRUjVSODluMWNkU2JuLUduT1Y4UkZINTRaTDhWVEFOb1BsQmR6V3otMHpFMVI2QkVDcE5aNWxZWUVPVk11cmFTc0RDaFRxbDNHWXM?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796057609,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Why Is Google Stock Up Today? Alphabet Jumps 5.4% as Musk Says Google Wants More SpaceX Compute - Around Prague",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMS1Cc0ZqRHAzOUhabjZ6QkpXNmloZ3JvT25zTVJpOVFQcVhETnFPX1RMZlREYkxVY3FFa3kyZXdBai1YdnpiaFpwcGxwWlpKSjE5dnlnSGNjV0ZDeFF2bFdoX1F5TEVPdnpYMy1HNFY2X21LczdLNlo3Z3o0VDJVVTF5ckQtcUNQMENaZWlHaVdlbGxLUkxiakRVRU9EeGFnck9RMTR5OWlGNHE4N1ltX2oxSQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796057580,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "INTC SHAREHOLDER NOTICE: Intel Corporation Investors with Substantial Losses Have Opportunity to Lead the Intel Class Action Lawsuit - PR Newswire",
-  "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOdVF5SEdMNk40WnJveVVoTWFNQUNUcGZiN1B0RnUtTWFVR253WXg5SE9DeDRoNF84U05kVkxMMkUzbU55X29Xb21ZelJ3RHlnTVB5M25aSmxpYUxteWhOWkV3U013QW9fcG5xQU5yejgwMDVHNlllTDRkVWVCZTM0aFJDU1JQc2tBSmR1ZUxpa0hTajZ2SUZtRjhydHV6clFzRWUzc2tGa2FhX1VqdkwtaHBnNDNvWFhXR3A3Y2FSU2E1b1VMRThTMGRkNEpqd25rTkdsSUhTQjR6RVVrcU5QTk5KWEwtbGhSVXBKZHZpbkR6V1ZoajZveHJLZ1FYZ2wzNXpIdFlhUXIzVXBhZEhlaW0xR1hxQQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796057558,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "JPMorgan Chase & Co. Issues Positive Forecast for Ulta Beauty (NASDAQ:ULTA) Stock Price - MarketBeat",
-  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYnVaamJ1MzNhX0ExWEZtSHd1YXV2SVZuMk03WVpqNWtRendBUzY3ODdyWHBENDY4VWVsZEVwUWt6clAzcmdkVlQ2V0tUTXBTV2FSWW9fMmFFcVJRRnR1UmM3aG1peFU0ZkIxQ2FsdWkyeWlIT2hFQmdoUTVOemhLcXY3aGlUZWlpWGJFcFZpaGwtNTNXT3BEMHBfY3pVbl9ETkJodTZEWDR2dE5pdEhoa2RaelI4ZUg3S1hjbl81bmhVNXZRd3hyQVZkYjdfZ1AtNnJISVN2dzRmaXZX?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796057557,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "JPMorgan Chase & Co. Issues Pessimistic Forecast for Afya (NASDAQ:AFYA) Stock Price - MarketBeat",
-  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSFZERFVmcDlSYUwxb2Nqc1Q5SEM0MEZ4M0tOU3AtZWpBUS1rY2ZHLWZLZ3dnVmZmMi1SMmlrOG1ZSC1BSUtNRldfQ0RGc3p2LU9kcDFRaVJBdXlMM0F1bkYwdDctem92QU02UnFhb0lrTzlVc1Q4eVNtdVNiNXhBT3lJaWZSRWgtTWVxQkowVGRZcHlQdEh2Z1phTXQ2Yy1zY1RRU21YNWo2OFkyUEVsdTlXTC1QMGthUjF4OG1jNGZIUUdpcGt4d29KdHJWQ0VzWWtxR0VQUQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796057557,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Mid-America Apartment Communities (NYSE:MAA) Stock Price Target Lowered at JPMorgan Chase & Co. - MarketBeat",
-  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQc1BMMDAxWVpmS094WVkwTlFUWjdORWZobjBJS05UNUc3SVd5eXZsUnNoWGhOeERkSHIzMk5jWEwtNTA1ZHdDbUk1NmxlbEpsdzdmT25kdVk0QkF0azJ1bS1Ocm9CNHp0X3BCZ3BSNFJxS1RyT0x1UkhCTkhXcHRlNHJBVm8wNlVPMlc0S3JENVlRTElSUE02RDREOHNiTTM2YWxiNlhzTkRwTy0tYTlDNlQ5bGlXcEY1SXpHbVltVDkydndvTkR0ZE5FOXlLUUx3OWVSQTdoWjNTcDltd3ZZcmRpMWI4aHc?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796057557,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Camden Property Trust (NYSE:CPT) Stock Gets Price Target Cut from JPMorgan Chase & Co. - MarketBeat",
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMVZKdjJRLXFFV0xMcVU3Vmh5TzJGdWJwS204bC1xRGhkd3RZRWZiajFtNHcyVDFubm1oSjdNMzZIa0tqZ1N3cDFPVER0b3dzQ3kzR1ozTDZmYTNqVUQyaExPN3ZrTXQ3MHdHMjF0MzlLLV9EdEdHU3NNMUMwU2xZR1puNlgwU3drN3owYXdlQlYyYUpKX2pnMU9VYVJHQktsT292SU9GOG8zZnlwMWU0YXBxcFlpVXAwVXVTeGVXR3QzMjhLclhzb2o1ODRfUDlHNmhWSGs3RFZwNUU?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796057557,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "JPMorgan Chase & Co. Issues Pessimistic Forecast for Kratos Defense & Security Solutions (NASDAQ:KTOS) Stock Price - MarketBeat",
-  "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZWp6dWdtSWFFV3ZwWjR6Qktnc1JzODM2MjJVMVlRdlZmZVRmMXNNRXRKOWdiblM4WXFRMWsyM2ZZNzRIZTRJeFo3WEJKMWFDUkY5VmJrMnpxUzFwbW9JMTZTWkxHS0JaRGdIZXlGd0JNZmpFTUNRYy00cnpBUmlnWDNCNmVFZzlobEpueFpMRTNzZURtdUJ6dHQ4ZlpZbmR2anZkOEZsOC0xVk1FN2tXOHNiY2pyYXd5Y1Q1M3ZLVmlZNzE5RTFUVnVYSnViT1pxVEhHdW9HQTBTZ2dvc3RxQmlWVjBTSE8wVlBKTThEVlFoUDJiOE1NdTBfU1dMQQ?oc=5",
   "surgos": false,
   "eredeti": ""
  }
