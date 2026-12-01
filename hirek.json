@@ -1,5 +1,71 @@
 [
  {
+  "ido": 1796150606,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "S&P 500 E-Mini Rally Faces a Key Test at 7,436 as Profit-Taking Looms - Investing.com",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ0ZuNUd1cU9ianJUUVlMbUtKUUdzSlEySG85MFVBRUhuWXJkWFlBOThjSkRCVk9KU3JJMXNGNDJoSFVaZGtPd3JrYWZNTUtWS3dZRnY4bmZha1FScEpnQ3lUeUpvQXlYX25wWW96TFZxNkl1c1k3QW96T1ZDZTJjbGllRFk2VzctU00xOFVNcDJYM1h1elJ1aWFWeV82Mjd1RmpwaEZpT3NmczZ3TlQ4?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796150479,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Cerebras Stock Surges on Nvidia Deal. Is It Too Late to Buy the Stock? - The Motley Fool",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTzVTYlRKbi0tTVFUTl9YMWd2ODY2MmtpakdnamF3RkgzZkxyYkJ3UnpUOVZvVUZiRXlKd0d2SU1pb0Y1TTc0MTdaVHd5YzFncTZiWHFod2ZrSEZtODF0b0FCQnF6OEg2dnA4aHo1eU1SaEU5eWZ4alVNR3QyRFhVUmJFV0N1X1Z5a2FMZWh0UEZRSzkxeUE3aTNsR3VSaWE2bkZfSkhXVkxzRllLVG9vUQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796150140,
+  "forras": "Negyedéves jelentések (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Cango Q3 2026 Deep Dive: EPS Beats Estimates, Revenue Down 88% - AlphaStreet",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeVNrOXJ0cVJLcE5VMmppb3kzR2pQTmx2bGtOMkRuVW5Wb3Y1VHNKX3dSS3lPVGlKcXItekZuNlRQYjhVWUxob1hHR3ZQSFhSY2MtcmVUSjZxbjFORzIwUmhOVjZFdXRnOVZ1NWtjT3lGbjZvdGZTUDItV2ZXN2tCS3dZdjBIVVNBUHN4cUVBYnhVaTjSAZMBQVVfeXFMTnlTazlydHFSS3BOVTJqaW95M0dqUE5sdmxrTjJEblVuVm92NVRzSl93Ukt5T1RpSnFyLXpGbjZUUGI4VVlMaG9YR0d2UEhYUmNjLXJlVEo2cW4xTkcyMFJoTlY2RXV0ZzlWdTVrY095Rm42b3RmU1AyLVdmVzdrQkt3WXYwSFVTQVBzeHFFQWJ4VWk4?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796150100,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "AMD Shares Jump 8% After Waymo Taps Its Chips for Robotaxi Compute - BigGo Finance",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Xc3V5ZFM3eXcxdnZzaExsNTJ1bVJQRnpSc3poUWFUbXM1WVdDVTQ2Y3NDRjVMUXJzT05OS2JwcTRfRTlFY1o4OUFYUml4MFM1RndXSDloWFRFcHY0UHlTS3FiUzZWSUVQOHNBMGFSSnZtRThMcWc?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796149842,
+  "forras": "Bloomberg Politika",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump Says Nvidia's Huang Should Be Allowed to Get Back to Business",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-01/trump-says-huang-gave-very-truthful-statement-video",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796149823,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "The Knicks’ Decision To Decline Trump Is Political Because Sports Have Always Been Political - NewsOne",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JcmlpTE54SThQR2d6UGRGN014YlVvRTl2MWNTNzlXRDNCZkhyV1FRRG5XOHplYWRreXVCbVJaWklLUDhjS1hLbDA3b3NsaGtST1ZMZ0FvbFFYS01VcTlVa0hYU3dhRE5LTmhwWU9DemJKVzhnelpN?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796149789,
   "forras": "Trump – beszéd (Google News)",
   "temak": [
@@ -8,6 +74,17 @@
   ],
   "cim": "Trump says US not seeking Iran deal, cites unmet obligations - scanx.trade",
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdm12OTBFcVFSWWJ4Q1p6V3BOemZyNllMSjZJc2JSU05ZWDZqT3M4QjRSRm15NVlRNmgyTGcxeEVibDF6MmpJM0hYUk85aTVqdThvUGJncmxuSk5ZUmpFakFGWXI3QmVNU0M3LXU1VnRoUGlBRmxpbTVmRjhuQl8tNjA3cXFWcld5RTNVNjBvVmxVNkVKeXlILXVXdWJmNzczTFRoRmsxR21EM0lJajA3SGJRNA?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796149773,
+  "forras": "CNN",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump was gifted a Persian rug with his face on it - CNN",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40akEwdmZ3c2pTMVhtZlprd1NjNnhNQXNuWmxLc2tZODlLTWNZV1o3VmIyY3FLNGlIOHBrTkFsQldhYnNJU2wtek5ZYXBvdERhWGZNTWxwbVd4SllzRXZadkZ1TEpTdVJLYnczYTF6VQ?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -34,6 +111,39 @@
   "eredeti": ""
  },
  {
+  "ido": 1796149500,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Cerebras Stock Gives Back Gains as Amazon's Trainium3SR Takes Aim at Its Core Inference Tech - BigGo Finance",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Fb3NOZExrRFUyd1VFN1pZYlJBSy1URV9vRmRjNEItR2J5QjdTazRBQXZEZV9hdlctbGx5N3NSWlVONmE1aUZBbDMzR0pHeEFSM3huWWc0NUtoWEw3OTRLQ0p1bFpad1VGZFRpUmRfbW1TSWZ3OVE?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796149500,
+  "forras": "Trump – beszéd (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump meeting drowned out by construction noise after he complained 'none of it is finished' - Irish Star",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYU1IMDBWR1FxWWFiZmZXUHdGdE1oQkFQb1Z5dVNWNER3aWtibTEyc3dKX0UwY1BKaUdDcEl1Q2tsYjhRNkYxc1NvZ0hoR3VSWm9vNUo4bmVndHZNZ2hDZFZTREtURUpJUVBkUTBSaU92aDRqUm0ySnN1ZFVZUjRZd2V2aWN3bDVYS2w0MXVoS2vSAZYBQVVfeXFMTmpBZ0Nldkx4aVFMcHB0TDlVME5Rd0J2dXd5dllIMDZmaXFpd1BxdEdOVFVRdVIxR19SOXhEckNWVzFoSl9nT25EWjFzUE9FUkZuX3Qtb0FjTXM2ZnFmb2RkNFJoZFJMRWJwYXNaSWl0cnlmUWY5bFJPWVJTcFZDZkZfNWlJcnJZeHRDMUFrWG1qbThxRjh3?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796149428,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Micron Stocks Gain 2.14% as $35 Billion Buyback Window Nears - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTjBGVnJaLXBBR3dyYlFCMXd4d2RkOWNVNGhNZmt4SXJjeC1wVUZNN0FpbHMzUXNwazFfY1hLWjZrWklrMmdsbDQzTUFPZjluWi1ONWFnbXA3ODNUUGdXXzBlZmhaTlVBRmZZUHA0cElCRlp3VU05UHFCLVVMNE5sck1NTzVwOHFEQVNBRHpCcVgxWWRyNVJWZWVqbTdVdTNBbklJV2p3Z0RkdlQxZzc5Z1FLX0VvcGJEdXc?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796149406,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -52,6 +162,29 @@
   ],
   "cim": "ASML vs. Taiwan Semiconductor: Which Chip Stock Is a Better Buy for 2027? - The Motley Fool",
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbEZqcTU5T1FXR2VSTE1kMG41bVI5dkVZNk1GTHR6c3NDdVdVdjUwR2NJcUZlY25fLVRkUXd2MGpBSWNJdkUtdlp1QW82ejl3Rm1xMEFBdzVyMXNDN05EZFB1QW5uMzFZd1V0VUl4TEhQb3RHZFBpZE9XZnFjbE9YSUpvZHpqdjE2RTVrNVhrZ3NQUVg2eWhCODhsVWRyY1JPT3dNQWRiWC1KaTVOUVNYWmNCQlU2R1RwWS1yc2dOdks?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796149151,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Why Trump is frustrated by the Gaza ‘ceasefire’ - The Spectator",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sTC0tM25RQlktN0FsLV9mSFBudG9mdXdCcmEwdXJqM1ZGUmhmV3RTY3FyaklIekU0Z0Nhem52VDFseGgwZ1FtVVk4T0kxOUZHUjVtNHJHQUNYMWNTUDFrOEhBNkFINi00d0xaMVJGSlRSUk5GNS1vN2IwcTZFZw?oc=5",
+  "surgos": true,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796149085,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "AMD Stock Soars After Waymo Chooses Advanced Micro’s Processors To Power Robotaxi Fleet - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWGVTZThaVEdHXzN5MnRiT2dRNmJSb1F3V1lCTkotUDVYZDRGN0pxOHdKaHNQRHdfd0NEWWVrTDNrNkxDa1RSdWQ1T193ckFaazJPYkR5VFphZF8zbjdVRXZidUVqaWczN0VMc3FJdDBIWnhlcl8tRUs4WVFhbFMzOGZhendXeWNuc3h1TXV1Q0F3RGRRdExBZkpR?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -169,6 +302,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796148389,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "What Could Send Alphabet Stock Higher? - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX1g4VjlvbnJ5WHhwYVQ1RTNVWnhWRWJDM3pZWDd2LUhacmsxeGxlc3lNOURhcWRqMnpMamFQQlUtR3lVOGJZUVU2WU9PdnV0RFktNEU0amV3SlJoVi1oOWR0NDdwYVpFNkowWEQteDhodjJnUk1aZmNlS1FFWWpRNWFWT2hsYTJteWktQXFyRUVuMExNSS1WektfdTNYdw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796148335,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -211,6 +355,17 @@
   ],
   "cim": "FULL SPEECH: Chuck Schumer's Message To Trump After Senate Win; Then Points At Van Hollen - The Times of India",
   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYm5BSDBseTBEcnh4bF9SUktrV09OTERLa0treGtPY2h2ZHNlakZpREV3dWlMM3lDMmxYLUFOMGIyVF9PMWozVGdPZS1sQjVvdTZLTmdjRE5kZkpkS3BUMG9IM2R4ZlZDUWo1NXFUdjJacHlCNEVmeUtUZVpRT0paNDQya0p0THhkTkVwdDR6SkRIVTlZbm5RWWd6bFBYNjdjRWJGQXcybDJUQ0J6dGVFV3FaRXZGbjRwYkFNc1U1OE5mMG1oMEdvTTZSanVWU1JIV2pYSFZmQzMzNTNmTnhvZGNHVWExZ1B5VXFaZ0pLOHo3YzF0cElLSUZBWdIBgAJBVV95cUxOSDRSdENjTlVEZkwyTDB6akVLZ1NyclhCcnI4eG90M2VkYklIYXBTU2dqQlJLMmVpSmhseTdQTHlQNnFacVBCalNHbGhDYUtBWnIxMzdPVUdjdm01LThicl9oN0dURXhpaDdCZFMzUHZSZ0ZkQW9ndVZZU0JLYmQ4dUZNREw1N01yU0M0QklTajhjX2dNNzlYejAwRDBXSnEyRTd1LXd5T2lVU1FXQmJjZmpzMWlfeTY1UVU1d3pia2Zua01SYThxLW5MajRZdVV1RTZ3YlpkX1pSMk4yRUxacTdmTTZBdlNubG82bEx3N0tBNFB2YS1XQ1VPaTNCQXRX?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796148114,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump signs declaration on the end of the Azerbaijan–Armenia conflict - TodayPress.tv",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMmNQYTNtUzdQcXJkVDRhZGlRbG92d0ZIWktXV2VxenJ4N0ZrLWpLdTZUTkJYSHBGX1VQVDIzTm9ObTNKMjNVcjlweWFlU1M5OHN4R0tPdEpHWjRsMkQ4b3BIVVF5MXBkOGhzQ3Ixd2VNd05iNmd2Xy1iLWVid0t5MUw2WGdrSUVOLV9xUDVkM2MxRzRZRUt2b2NZamdqQjRl?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -374,6 +529,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796146766,
+  "forras": "Trump – beszéd (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump defends Nvidia CEO Jensen Huang over Megaspeed executive remarks - Lokmat Times",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNODVDMF9YNXFTeUZOQUJ5cFRJajlSc1E1WjJaZF9IMEprNU1ueHBRNkxKbDJqc2tqcXhoY3JtTjBaZTRkNVY1MzlFbXhOWTRsVHhKaWNXM0tTRzI5LU1mb19ENGZUdTV2Ynl1cXFNX0VSQW9VbkNLS0I4S0NDYkhWWXBTUDEtUnpZdEVWY3IwNm9QWVhrS3NUTnNNOHVBQlE4OXNnLUotalpNUkJrdldnbVJweFF5SGJVUnhJcHRwTdIBxAFBVV95cUxON1VSRFo1M1k3OHlQNG9ESmxneXhsNTlZbkxqSmk1N3dxY25peVhJUlhWdFllWWVJVTNRYzUwSTgzbnRuNnlCVUZGUGtjV3l2TXUyUUVoMF81OVZhMGttVUhIclJCdjcxd1lJOF9QaFFFZTA1bkVYVnNNRndlZVQwdVlkRkhOWXlPUnBpRkxvdWNpN085WEFHX1hUX1R3enE1VDFuWkVpTTBnQjA5RDJVNmdpd0M5YzZYWDl1LUN5aW9UM0Jn?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796146750,
   "forras": "Trump – beszéd (Google News)",
   "temak": [
@@ -419,6 +585,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796146538,
+  "forras": "Trump – beszéd (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump picks ex-Texas rep who likened Obama to Hitler as U.S. attorney - Chron",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUE9EdjRYUllPMHdHbmd5N2NKd3Z6djBDX0d1NDlRR1Q4dGEwZzNuRlk4SVBMclFNVFhSa2E3NGlXeG5rcW9jZDgwckM1VkJaV3hhUjVEeGtjU05SdUJHelh3Y1l4WjczLVc1NGh3aGZ6MXRIbmZMZWg5TWlaN0JWOGpsQ2RtTnJsZ1NESVdR?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796146503,
   "forras": "Trump – döntések (Google News)",
   "temak": [
@@ -438,6 +615,17 @@
   ],
   "cim": "Here’s How Much Marvell Stock Is Expected to Move After Earnings - Investopedia",
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlRIZVh3NHM0ZEozNmpLeEJhWVl0N0VpR0NoY210VFVYa045cmxJMjU3UEQxR2tRb0Z4Y0lEZTlCV2lveDVKQXRvS3pYTW0wbzhYOThFRG1aUjR4NW5OM2pPV0s2REcwRjBCVGcwZHFFZnZlZFpaRHc2MnZkaHBkMnB0VUhyWU50Nnlac0llZzRFeVlxS3J2b2gtWTB0bGxveGs0QnZFcjg?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796146465,
+  "forras": "Bloomberg",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "BofA’s Subramanian Sets Street-Low 2027 S&P 500 Target of 7,800",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-01/bofa-s-subramanian-sets-street-low-2027-s-p-500-target-of-7-800",
   "surgos": false,
   "eredeti": ""
  },
@@ -568,6 +756,18 @@
   "eredeti": ""
  },
  {
+  "ido": 1796145575,
+  "forras": "Investing.com",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Trump says US is not looking for an agreement with Iran",
+  "link": "https://www.investing.com/news/commodities-news/trump-says-us-is-not-looking-for-an-agreement-with-iran-5059376",
+  "surgos": true,
+  "eredeti": ""
+ },
+ {
   "ido": 1796145533,
   "forras": "Bloomberg",
   "temak": [
@@ -636,6 +836,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796145393,
+  "forras": "Trump – beszéd (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump Takes Reporter Questions While Hosting Azerbaijan's Aliyev at the White House (Video) - South Florida Reporter",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRXRVeUZVMjNVUnlxMU8wREhUQnJUX1U3RlhqNDJKV283aThhZUpzS3d3TW5oNWFmdVhfZE96MUowYTVyR1U2VWpvMDlmRGU4QVhKTUNhWGVYbjlNVFp3aGxwU0p6Vk10TExOYUp3WFFGWDF6ZHR1SzNRdGM5NFRLalc2ZDFSYm16bjJQTGtIWXh6b2hyYW5IT2l6cDBYX2h3TGtmWXVVcmI3ZXNqS1FkN2dGRGdyQ0IwZzM4VGtwTQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796145343,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -690,221 +901,6 @@
   ],
   "cim": "RAW: DC: TRUMP: WANT LONG-TERM SOLUTION IN IRAN - Local 3 News",
   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQM1NOb3dyOWVfbmtuLTZQdGxjQ1A4WXc1NE42eWZqZ0VaYWJNeDNNci12bXNDRWNCRGdLMTZuTnJtLTBKSm1uOEhhb2FmM0VLOU4wNVZLSjIxLXFsN2VsLXNpX0tvMWktU0JtUlM4elFoZHpMWkxjcWJfMldhejNaMXRsejYzV2Y2Yk56SGdFSThlWFo3TEhGVmEyUzhLVFRkZTFzVm8xc2hTTHNBZDZuVDczOFZXUDNjWnY3UnpiQU95TnJmVE4tMHRYeG9JVVI1NGs0?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796145186,
-  "forras": "Investing.com",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Google allocating chips to be at AI frontier \"forever,\" infrastructure chief says",
-  "link": "https://www.investing.com/news/stock-market-news/google-allocating-chips-to-be-ai-frontier-forever-infrastructure-chief-says-5059339",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796145168,
-  "forras": "Investing.com",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "RGC Resources earnings missed by $0.58, revenue fell short of estimates",
-  "link": "https://www.investing.com/news/earnings/rgc-resources-earnings-missed-by-058-revenue-fell-short-of-estimates-5059364",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796145064,
-  "forras": "Trump – beszéd (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump Calls Jensen Huang’s Remarks On Suspected Chinese Spy A ‘Big Statement’ - Newsweek",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZXMzc0Z3TF9TQ1NJVFJiLWx4d0g1N2gwazRQYmNiQ2lDQXJ5NmJ2VUJnRFk2NHU3RjlxN0JubDM3MER4ZFhMbC1fLVowbGNOcmZmcjVCSEtXME5yVmlzWlR3c0xxc081czNmQmZzNjlHUlh5LUlraUlUdU1PNm5OX2pud0MyaE9sWFlFMUVjRUFnN2czRWZpNVJhdi1NWndMbG90SU5iMmZzQQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796145062,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Nvidia vs AMD: What's the Better Chip Stock to Buy Before the End of 2026? - The Motley Fool",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZWcxVUVIbjB1NXZTZy1oNEVpTnhHNkZjQmJteDhXb1JUaGtEZ3VwTC1BemNmX2FqeVV0OWoyR25uWVBGbVEteXJKNjRyTHFpZXlvM0ZfZXYwR0lEUFpQeTh1aGJ5ZHBPRTQyUHdtSGRuQ1M3TklTMVRXN05NdHQ1V254eVFCWmFTY0hIMjZGUjVCRFV2TjZ2Y1VfYWxRaE5xZi13aE1qclUzbnBvNzctbWV1aFRRQQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796145051,
-  "forras": "Bloomberg",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Russian Diesel Cargo Is Speeding Away From US After Aborting New York Journey",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-01/russian-diesel-cargo-is-speeding-away-from-us-after-aborting-new-york-journey",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796144956,
-  "forras": "Cointelegraph",
-  "temak": [
-   "Kripto",
-   "Tőzsde"
-  ],
-  "cim": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
-  "link": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796144945,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Did The Market Read Micron Stock Right? - Trefis",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUmFSbEUxMnlfM3dfc2NqRXFueHBJam9BMWg0ZThHWjRGbUlUSUlhSWk2ZER2cTAyNzg4dEFGd1NwMGNkVDE4UjBhSFBCeHNSOC1LSndsZW1iXzNqVVRZcUt2ajA4WUJtdmkxM0JZcm1vZTdLUXlzYXpsTVFfR3N5RVRMY3MtT045QXptVUpvYVpBeWVPR0hIV0kwVHRUZw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796144940,
-  "forras": "Trump – beszéd (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "“Much better not to interfere”: Macron sends Trump a pointed message as far-right gains ground in France - primetimer.com",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONjBaNkM3aG9zWHpQeFRpc2x3cFJWdTF4WmpKSERIX1oyZm16bjJwbHFmaDc2eUJMeVVJWG1vRmRpeExQeC1MUFJrTGZOX0g5dXlnd0VEanlQcGx6UG90ZW5MWm94ckIwWHBDTjlnVUpqQXFFM1FKWFc3R0FWeG53blJyazRYcGZNMy04VWZkNjRkZTFYNEtOOEFHN3FlQlR1QXdpa2tWeVY2bVc3QWJlT1IyWkVySko3V2NnZWpERFZwTUNybnk3WmJ0aXpZNnd1THdJ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796144882,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Sandisk vs. Micron: Which Artificial Intelligence (AI) Memory Stock Would I Buy for 2027? - The Motley Fool",
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc1R2VE5sZGQ2ZzJod1R5ZnJvcXc1TENSRFlDZ0txb1lpTi13VkZSdWFPMktuMVZwXzNmYUdQaVpSYzFaaHR0OXVXMVl4X1FWUVhjZ21FWGljX2NIaU0yVnpRVmtMa1FCalVKbkhadU9ZLUVJOF82dHBpUVEzV2ZkdjhHSWZZUzlQNUJUS3E2RlNSS1ZxYkx0SUtfazB1UTBUaUdZNzFYcWtvQXBQZmNoZHBWQ0NEOWhvMDB6dGNtbjFkYjExNEE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796144640,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "If Palantir Maintains Its Growth, Here’s What Its Stock Could Be Worth in 2030 - 24/7 Wall St.",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLXM5VWFKODhKMUM2b3Q4YUdWeHpLeGlhY050R19lQ3lzMXhiQjJwenNBV1Z6WHRCUXktcElpa1BXM2kzR2l0cWowT2VSVGNMaEhJR19MVVRtU3Rqbks4MzhXNkltay1adzh1bzItNGdQZWVwUmVpUTlmY2N6Y1FaT1JRbmdGelZvVUVfNl9lMGFra29RZ2RLWHJpUWZGOVlFU0hpeTAxbjBENXZGTE5TQXBtb3doY1ZwbTl6UA?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796144640,
-  "forras": "Magyar cégek (Google News)",
-  "temak": [
-   "Forex",
-   "Tőzsde"
-  ],
-  "cim": "Nagyot ment a magyar tőzsde: egy kisebb részvény árfolyama közel 30 százalékot ugrott - Pénzcentrum",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbG5wNmR4ZXVFN3RhQm1UeEZwMDMyNG5PWGdRck9qRTZ2ak85TjA5U1NTdDRXQWhCR0dpeENLeEtmb1NJZGRIQVpFdnZmdEtaV3gycmktRERFTkRRWUZfNTk4c3BtQXR3UElLLTVuR2JCWnllYUVVVFhsLWhEYjliZGFCZlQ3SFJIZWtkRktuUWRJMEozV05BY001U0loeXpwVzlqSXpnQnVjMXAtWndQWUVJemxvNjJ5Q1JJenc1NnlCa0RISDY5RWppc0l3NG5RUXl3?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796144634,
-  "forras": "Bloomberg Politika",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Trump Touts Deals With Energy-Rich Azerbaijan in Critical Region",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-01/trump-touts-deals-with-energy-rich-azerbaijan-in-critical-region",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796144580,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Tesla Is Still Down 6% This Year, but Cathie Wood Is Defending It. Can TSLA Stock Hit $500 by 2027? - 24/7 Wall St.",
-  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOXzFxa1pXTlo0ZG5RUmpJWlh4ODV6TGdYaE5HQkFVWU41UDZUcUdlT2g4NjZtaGY0UFhOM1l3YXJmRFBKejRJdDF4djM2UUxPdElMU2dhaHlGVWtaZUlCRTJMNlh6SEpoQjY2aGxaODBlSDdaaHRRVHJtTjhHYkFmRVpqd2hGSVF2akpBS2Z5VlVSMFJtQmR6N0Y4Q2o4RzA1aW5sb3haRXYydzZIZzBUU0VobG5fNzdXdHFHel9wS2Y2UE4wOTl1am9XN1ZQRHpaY1J6bC1CVDJDUUg5?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796144580,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Lululemon Was the S&P 500’s Worst Stock Monday. Buy the Dip Before Dec. 8 Earnings? - 24/7 Wall St.",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOG5LUUJoMXdmekctX25YTDczbWJ4cjNlZDE5SmZ3eHh5d2RsQ09lcHpHOG9PRmFKQTlpUFc5aDNqT285VEhpZlBuTm1NOV9US3g1SFhCUXZ4WGhDNHNKN0I5Z1NvRlREQWdQR2JTbHZCTWg4MmxpSTRRWi11Ty1KRjJIeDl1UVVLY2NXUHQxaWlDZXQ5cThJVFFXbGlQaWtWZFVSa1RCcjdMN2VGYzNNbDc3d1ZXZUVkaUNyZUNlaw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796144560,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Stock Market Today: S&P 500 SPX Retakes 7,356, Nasdaq IXIC and Dow DJI Firm on NVDA Rally, 7,500 in Sight - TradingNEWS",
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNejRTVXBRVFJtdHhPQ0dIVXdxbE8xWFJIalczYkZKZVBNbkhVanU4VkNBV0ktQ3RJemEyYlR1YjRvNDl6WWdRemhBM0lTN3RjZEdBR1g1UlI3dzRXNlktQTM3cEpKcmx3bHdIQ3hEMnQ5V2pIMWZfUDFmMVhNN0Q1UEhUV1RackNUT05BeUdkdUtJdVQ5U25JRnhqY3U5bUEwRFNuVXF0Zk9wUGdqYm5aNkNKM2xPVElxYWRreU9JNUFEU0pZMjhuSjBscFBwV0Y2Tm1Db2NB?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796144400,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Trump: 'Iran is in very bad shape right now' - NBC4 WCMH-TV",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQM1dMX19fWEhaZG1vREVWV3RNWGowZkJsMkZERHU4YnQ1V0ZucWdDT1JQcE9ISnB5dFZlOWxHWENKODg2TlJza1B6VEozWGxEVnVmUnRZTzFzb0N5SGxzRVgtLTByV0toWUl5OFNxRVBtdzk5OWRaY05FNUoyMHdINVZtdDAzQQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796144400,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Trump: 'Iran is in very bad shape right now' - Yahoo",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rOE4yMHh6VmFhcEV2dHc4LTFQN0l1UUNOTTBaUjR4d0FPRFlJWHFmTXNBU2ltYlZtMl94amI5NW5ENHZWLTdoZTYyNnoyYXFDVi1jT1ZqSVNwNW5aZnVmd3FfQ1RiS2EzQ09lT1J5dU9YenYza2o2d25QT295ek0?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796144400,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "Intel Corporation (NASDAQ: INTC) Investors: Bronstein, Gewirtz & Grossman Files Class Action Lawsuit – Lead Plaintiff Deadline January 12, 2027 - WBOC TV",
-  "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQMlRpbll1S000NkowV3NYbVluUjZMQ0hPYmEzelJpdFl0Sk1WaGU5a29oTTJINWxLOWR3Ulh2LS1xSnc5U0pPLTZ3aEZESTd6S3dLVGtIVC1RUmpsWW1Ib3NFVFZKeUJlM1JpdGt2RHBsQm5Ic1k3WFpha0hkRF9MV2YwU0RaSmpqOWxOMnFKQlV4cXU0Vm5oVEhpSEF4UHNNN0RnQk1rQVkyUTNyaHRyaFFGWkI2T0ZwYXpoY1VsWkhWRUlzTzIxSVkzekdTX29kS19zQUZjT3hWbEpxRTFkcHF2dVRNLUxkZDc2N1NHak9OZURkNWwtcXNMXzFpaFB4WjdsVVIyLTg5Y1hHdmdrTm1RYVc1bWp2MmNQSWdkaWdDRnU5OHh3SVFvZEctdjA4MjVGVWpMcmt0RUp2NTB6dg?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796144400,
-  "forras": "Portfolio.hu",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "3 részvényt mutatunk, amik decemberben nagyot robbanhatnak a tőzsdén!",
-  "link": "https://www.portfolio.hu/befektetes/20261201/3-reszvenyt-mutatunk-amik-decemberben-nagyot-robbanhatnak-a-tozsden-880020",
   "surgos": false,
   "eredeti": ""
  }
