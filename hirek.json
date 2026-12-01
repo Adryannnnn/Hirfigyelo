@@ -35,6 +35,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796102344,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Wall Street rises as AI stocks rebound after November selloff - JournalArta",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSThmQkE1RUZMbnhPOWJxVVZwSzZSM2ZOcFFIU3hfTlhMUEFoX2pZSzhhTGxxWkNtQm9PMU8xcEtKZmlPX3V0WlE1R0daaklpOVFscENzQmpWa1pLTl9kdzFubWVzRE9YYjBaaXJ1bEsyVE9FZERXclE2NEo4LTlmTEhnRjRFRVpXV2JtY0VwWnZsbm1IQ2dPSHVvZC1HS3VjMnd6RG9Sckc3WUE2bFpyT3BHSQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796101696,
   "forras": "Trump – döntések (Google News)",
   "temak": [
@@ -161,6 +172,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796100357,
+  "forras": "Investing.com",
+  "temak": [
+   "Jegybank/kamat"
+  ],
+  "cim": "UK shop price inflation rises to 2.2% in November, BRC says",
+  "link": "https://www.investing.com/news/economic-indicators/uk-shop-price-inflation-rises-to-22-in-november-brc-says-5057474",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796099905,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -169,6 +191,28 @@
   ],
   "cim": "Tesla Investors May Not Get the SpaceX Merger Windfall They Expect, Warns Gary Black: ‘Massive Dilution’ - Benzinga",
   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNYVpja1MtZmdlWFpUWFo3Z2NPVHZtbzhFMHczQjZrUnYyTVROWDdYYVlJbV9OWW1JMjJhcmllOHlrRnZYZ1pCZmRvZE9SbWgyNmlVZHpNMVc0UjVBUmZlRjhubTA0VDJFVWtpalNJV0J4SkU5TkJIQW5Gb3VOcjhGMHBQQTJ1ajdOZmdrRlRMTGVzUkNRYktOLU10ckNHTmdaeWhNRmF3TVpaMEZIQUswRUdJWHIwZ1RYNm5iRDFkeFV2WEdRMmVfaVVoVUlPVkpqcjhOQ0JXUFBxVUtIQ2t5Rlp4Yk5QelVi?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796099789,
+  "forras": "Investing.com",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "MEGA Lifesciences 9M26 slides: earnings jump 30%, 2030 targets reaffirmed",
+  "link": "https://www.investing.com/news/company-news/mega-lifesciences-9m26-slides-earnings-jump-30-2030-targets-reaffirmed-93CH-5057468",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796099781,
+  "forras": "Investing.com",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Morning Bid: Santa rally coming to town?",
+  "link": "https://www.investing.com/news/economy-news/morning-bid-santa-rally-coming-to-town-5057467",
   "surgos": false,
   "eredeti": ""
  },
@@ -308,6 +352,19 @@
   ],
   "cim": "Nvidia Stock (NVDA) Rises 1.4% as Chip Stocks Rally (Nov 30) - Gotrade",
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ueGpsQ2czMG1tQUh5cW5FMXI3cVJjdXRGVnc5SzFBWnpkd083M21GQ2N2Vy1yNi1nV3hBX2lkaDR1WVVkaEUwNW8tNU16LXluTHhzQVJTaVpZZjJ5a0pXSi0zZFBsZngxTTdEN1E2VjVwLXJUOFNNR0xDOFZsd1U?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796098609,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump",
+   "Világgazdaság"
+  ],
+  "cim": "China and other partners hit back at Trump’s new tariff plans - 朝日新聞",
+  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NRVg3STdkTHM1QXpzUzFHZVozb29CVzUzeTZ3R193YjVTeVBiajFPbTFkdXdlLS1xekdVOGVkMG1BMkhHalQtSXlZRkNuVHdHa2VhcHM5dGVLbnJPOGc?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -852,64 +909,6 @@
   ],
   "cim": "December Seasonality: DAX Tops S&P 500, Nasdaq Lags, Health Care Is the Fittest - FOREX.com",
   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPakJ1aElBSVlmcUZJUTFKN1hPQ2tyUDZhaHdJU2hOYV9rTEQ3aGQ1a2NPdWF4aDVyNGk2azNDRDBGZ1lYeG5XeUdpYU5NZ29fYXZHZk5Za0c2aUtzXzJDNU5DMmNnR2Rxckp1b045OFdyTDZPLXJMN2xQdmF5clVZU0h1ZUJBWVQ5LTJFLURDazlrbXg5Ym80UzNIc0NYNWMyd2pvNlNlZzlITUQycXB3NnRwc1NIX3g5SU9tUVV5ZGVIa3BuNzI4VTRWWFFSUG_SAc8BQVVfeXFMT2pCdWhJQUlZZnFGSVExSjdYT0NrclA2YWh3SVNoTmFfa0xEN2hkNWtjT3VheGg1cjRpNmszQ0QwRmdZWHhuV3lHaWFOTWdvX2F2R2ZOWWtHNmlLc18yQzVOQzJjZ0dkcXJKdW9OOThXckw2Ty1yTDdsUHZheXJVWVNIdWVCQVlUOS0yRS1EQ2s5a214OWJvNFMzSHNDWDVjMndqbzZTZWc5SE1EMnFwdzZ0cHNTSF94OUlPbVFVeWRlSGtwbjcyOFU0VlhRUlBv?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796090580,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Asian Stocks Poised to Gain as Tech Rally Builds: Markets Wrap - Bloomberg.com",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNclNneTJUR195RHB5VlFsWE5VSklHR0p0RU5CWS1OQU8xTTRuNi11Q2RKbW1EZkJpUDJ2QVlxODdQZWJVRHcxVEVPQmRGTTZEV3VPM3RaajNmNEpOS1FiZF9tVW9qTTA3SkZlZFVPT2JrQ3A1RXQzd3Axc0hsUTM3VXcwOEFIeXlmQU5yZHlqbGRtckFz?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796090554,
-  "forras": "Trump – beszéd (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Trump Rejects Netanyahu’s Bid for Green Light on New Iran Strikes – Axios - Palestine Chronicle",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT2tOLXZteXEyaFh5RWVPMU1Zb1MxWm1hbGRBVWw5MVJ6NEd0bk1CbFpRZ3pGMDRuSUI1UjRwT192QUxaQjhGVkdCX1FZUWNUVjY5eHZfQkJxX1ZIUjFQSXo2M1NqeldiTG05TEdWVXhidC1yUTN2TGdfVnhwX1NDYVhnRzk1bHplN3JPcTJEUEJWSjkxa19ka2IwSlhmMUxuLTJ5dzIwQzdmQQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796090460,
-  "forras": "Wall Street Journal",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Rubio Navigates Nvidia Scandal as Both China Hawk and Trump Loyalist - WSJ",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY0JHSG44b0tBOGxCWldJelBhc0s0TFV4VHZxOTBHekZ2bHBzWHNGbFZEaHFNU054LW1LY3cya1hSNTdHYklGby01SE5kQTVKTFJzYnhGcDN1eWFzTXhucjJnaTY1Y1ZrdUtNdE1RWi1LOExzcUxoQzZvNUFaNzBORWxhYmlqQ0JDaW14NGpiQ0w4V080WWx3cWo0eGVpc016em1ZUEw5MXZic1N0SE4zYUNBZw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796090103,
-  "forras": "BBC Business",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "US issues rare warning over risks of doing business in China",
-  "link": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796089830,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "ASML Jul 2027 1230.000 call (ASML270716C01230000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BamdDYUs1N0JFYXcySkExTnJZWTZvS1BSR05lMzI4eVkwSmprcHgxWGZORFhVUTdIbUZqcTJXdVZJZ2kyN0lHd3NOcHpJSFJUSERkVFZQUVhsRHpSRGFxUlBWU2Q2V09RSUwzWlp3?oc=5",
   "surgos": false,
   "eredeti": ""
  }
