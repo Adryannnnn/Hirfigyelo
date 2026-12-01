@@ -1,5 +1,52 @@
 [
  {
+  "ido": 1796168288,
+  "forras": "Bloomberg",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Superstar Investor Warren Buffett Dies Aged 96",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-01/superstar-investor-warren-buffett-dies-aged-96-video",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796168201,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump",
+   "Világgazdaság"
+  ],
+  "cim": "Trump permanently lifts 30-year US sanctions on Azerbaijan - TRT World",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BZFhiMUxlcHhlZnVSR3VURGw1RG1pcXRnakd3QU5yTjE4eTFGVHRqT05nWUZncEJlSGdiSWhhSm5jNVlLRlRYRUdGQ3FmZzNtLUlndnN4Z0w?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796168086,
+  "forras": "Bloomberg",
+  "temak": [
+   "Trump",
+   "Kripto",
+   "Tőzsde"
+  ],
+  "cim": "The Trump Family’s Crypto Empire Just Took a $650 Million Hit",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-01/the-trump-family-s-crypto-empire-just-took-a-650-million-hit",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796168051,
+  "forras": "Bloomberg",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "VIX Extends Decline as Dip Buyers Flood Back Into US Stocks",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-01/vix-extends-decline-as-dip-buyers-flood-back-into-us-stocks",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796167931,
   "forras": "Trump – döntések (Google News)",
   "temak": [
@@ -7,6 +54,17 @@
   ],
   "cim": "Donald Trump's Pardon Power Rivals A King's - okmagazine.com",
   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdk5jSGdWaHN1U25qMzA2RGhBM3p2VUtQWks4MkF2ZGtzSF90cTAwUUtZMUFmRzRnbUk0dE1CMkt5QWJCUDFXNlp5QmwzY2YtV25xVmpfZk9tcDgySGNqRmo5VmZLc0lRTFNSbmx6OGV1bVByWVNEUXpVb3d2cUt2bFBxUWVmV1Y2VHVWaklpd19rYXAxTjh0cnoyc09UUlJMNm13clNTYkhlY1FEaVFhbUY4WjVzaFRXdDJXYVBzNkd3cXFFYXdv?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796167860,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Berkshire Builds Its Portfolio Around Four Major Stock Holdings - Demokratis.co.id",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfWVRIanZCdy12cllzMHVrNVpydkhHeTA1VS12V3J1aUk2d21LeXJ3TEFVM2NPYjFwemJtUWdYMnBkb2lDVkN6TUMyNUJqVmRZTTY5LXdIb1EybUNWdjRwdDlvam1oSmlwWHo1SmpxbVQ?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -644,6 +702,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796162580,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China - MarketWatch",
+  "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOdHZ5MG1fWGszcmtBWUNxNEFCRVJlaGZHWlF5SDduOEFfQktxRGlGTHd4LUtUT2NnRkh0b09tN2xPMURfQUUtd2RRV3laN3pqREpuZkZOaElOV256aFE1RWR2ZkZ6ZEpLT1JKZkNuR21DcXdTS2NleHlRMDdEQThpWXZvZUkxc0M2bGVfVVExOTFPTWRRTGliVjdnVV9OSXlwbFpvTGlxTjZCXzc4UVlVSkt2cFAwTGpwRHVqUlgyOWN6cVliVDRuS0ZIWlBaZ0t2M0RtaFprRElYcDlwUFA2NzdoV3NYcWdXemlXZ0U5ei1FZGphLU5Wd1UxcUdfcG5xLUlNVnlzVzFabVRVX3RFcF82X2lpcDZ2X0txRW9QVGMtQkpm?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796162491,
   "forras": "Blue chip 2 (Google News)",
   "temak": [
@@ -830,73 +899,6 @@
   ],
   "cim": "[New York Stocks] Nasdaq Closes Up 1.31% on AI Rally; U.S. 10-Year Yield Hits 5% - 아시아경제",
   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FTDlqMU5ZeVIteU1nbDhfb0Z3LXRaQXVhdzU0QlJuUXY2blNSWHZjNmxlQXZ0Z1E1ZGhhSUJxMFNxeGJ2RUVVWVFJd1gtaENEb1JkdnZuWWJySHpUdHNsb3ZySXM?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796161633,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump",
-   "Világgazdaság"
-  ],
-  "cim": "A guide to major U.S. sanctions imposed during Trump’s second term - NBC News",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWWQta2toTUllZEdlQnYzaXlSSjcya09aN3lnYVpEUFJBd1JGVkgxcTA0VDhrSGY3MW95NVNNUEpVTENvbHJob3FLVm8xS1Q1WFFZci1UTzlLWFhmZlFneGM1UF9vc2lUQ1B2dEl3OWEtcW5kSVRFOUhKT0p5R3F6UDkyUlpGaVZFaElaWE5PdmE1ZGozREVZSVlzbXJmOTJp?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796161620,
-  "forras": "MarketWatch",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings",
-  "link": "https://www.marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948?mod=mw_rss_topstories",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796161610,
-  "forras": "Investing.com",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Earnings call transcript: nCino tops revenue forecast in Q3 2026 as shares fall",
-  "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-ncino-tops-revenue-forecast-in-q3-2026-as-shares-fall-93CH-5059941",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796161592,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Amazon AWS CEO on AI chips: 'We can't keep them on the shelf' - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbV80Qzg2TkJOa2RDaGliNlNlUUJ2RmR5RktHM1lVQ3JIVmNhamN3R1g5S3NuWG1yb0xxblJscjFZbnF1Vm9RU290UnNIMHc4U1ZOLUI5T2QtekcxM1B2MnVadzY5QVdMeWxycHNUQTZmWXQ4V3JDUy0yZWxIZ1NJZmxrRVN0ai1YdTlVOVFfRmRyUENWR284MGFERVpqWUZJY2dlVEtTUGNKbWZjUWxEVTlLdTFpVUtZ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796161525,
-  "forras": "Bloomberg",
-  "temak": [
-   "Jegybank/kamat"
-  ],
-  "cim": "Traders Place Big Options Bet on Fed Cuts as Soon as Late 2027",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-01/traders-place-big-options-bet-on-fed-cuts-as-soon-as-late-2027",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796161502,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Oracle (ORCL) Stock Dips While Market Gains: Key Facts - Yahoo! Finance Canada",
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYWZPSDJyVE9ScnV6UFJEUjFPV2VJY0dTZ1lBMkx1Qi1sQ0xJaTlPaWhoV2hNUlhVQ2xQeWw5aUZRSWd3c203Zy1JSkhIWXlsM2U1N29tX2FXQU5MTlNlMEw5SmN0NkwtRTJSWklrczlfQkhVdzFfQzVjbk9rMWVOU01CSQ?oc=5",
   "surgos": false,
   "eredeti": ""
  }
