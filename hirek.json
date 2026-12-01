@@ -1,5 +1,53 @@
 [
  {
+  "ido": 1796110056,
+  "forras": "BBC Business",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+  "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796109780,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Stocks are bouncing after a recent rout. Some investors already see a Santa rally ahead. - Business Insider",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUWpJY2pXWUVPVW9KY1kxb0J2NTcyQnVnU1pwb2VRX0RQMG5QOE1XaC01eU5KNjNCMUNqRzd4V0FidXY3VEc2LVcxenNDWWE2b0RrYThUQW50TnJqdXFmdjEyUm5lVGhWcDBzS1lQUnRUTHhLb1laQ3BoMFM4VzhiU2hmeGFyZ0Nhd2Q3NFUtTmZTRURFSVVOY25mZkluU2RUUkoyWEZyeWg?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796109720,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Forex",
+   "Jegybank/kamat"
+  ],
+  "cim": "20 havi csúcson a dollár, mégis kapaszkodik a forint",
+  "link": "https://www.portfolio.hu/deviza/20261201/20-havi-csucson-a-dollar-megis-kapaszkodik-a-forint-880304",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796109208,
+  "forras": "Bloomberg Politika",
+  "temak": [
+   "Trump – háború",
+   "Trump",
+   "Blue chip"
+  ],
+  "cim": "Huang to Answer Questions on Ties to Alleged Spy, Trump",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-01/huang-to-answer-questions-on-ties-to-alleged-spy-trump-video",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796109061,
   "forras": "Trump – beszéd (Google News)",
   "temak": [
@@ -19,6 +67,17 @@
   ],
   "cim": "At White House's request, Trump and Eisenkot hold first call - Israel Hayom",
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUx2emZneEFaTFVwWmxOb0dXWlJWRTNCNGdlYnkwOXM0cG1CU3RlR0hoalhoamlyd21iVVdQQXdTQlYxYjY5R2pWZy1oMV9sbXVRMFh5U2FYS0drakNqWDNBaVN0d0pGUXcwSm1TX1FwNkFIT05oSmcxdnY4eTFoamxZU0xobXdVbHd3bXhKaWZURzQ5aGNxeGJNcnFsZ2s?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796108563,
+  "forras": "Bloomberg",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "AI Rally Gets Going Again, Wall Street Sees More Room to Run",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-01/insight-with-haslinda-amin-12-1-2026-video",
   "surgos": false,
   "eredeti": ""
  },
@@ -262,6 +321,18 @@
   ],
   "cim": "Dangote Weighs US Cross-Listing of Refinery After IPO",
   "link": "https://www.bloomberg.com/news/articles/2026-12-01/dangote-weighs-us-cross-listing-of-refinery-business-after-ipo",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796106434,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Israel's Eisenkot speaks with Trump as coalition talks gain steam - Merced Sun-Star",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ0ZLV29NcTFGbmJhZHFCOEoyMHRTT1BTQURfOFVORWY5TTdwdmxKQmFVSF9YLVEzOEN2SU9XekNnaERLUGpTZm9oa0hUWVFxOHE0MFlZMDlzMzE4clNuR1dlY2NrN3I1NzVoaGdleE1ycHJCYlVfVGN3UzRlYnI4dg?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -769,6 +840,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796099745,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Melania Trump Unveils Hologram Christmas Tree at White House - Demokratis.co.id",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Id0VCaExiRnlvVmgyZ244Ri04VnBkUHk1ejlUUWZoa1hXMUZzYWVFTFltMk5TMVIydHBoclFnRTAzcGFKblJicjk4Z2x6OHA3d2MyTUdMejVkbXI4V2M4N1l6d3Q1cFNrMzRrN3N5VEZZRUU?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796099543,
   "forras": "Negyedéves jelentések (Google News)",
   "temak": [
@@ -835,87 +917,6 @@
   ],
   "cim": "Earnings call transcript: MEGA rises after Q3 2026 profit growth and growth plan",
   "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-mega-rises-after-q3-2026-profit-growth-and-growth-plan-93CH-5057457",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796099153,
-  "forras": "Bloomberg",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Chinese Property Stocks Soar as Traders Eye Fresh Stimulus",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-property-stocks-soar-as-traders-eye-fresh-stimulus",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796099046,
-  "forras": "CoinDesk",
-  "temak": [
-   "Trump",
-   "Kripto"
-  ],
-  "cim": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
-  "link": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796098961,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Amazon shares tips to prevent package theft during holiday shopping season - cbs19.tv",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWlBSWVRLYi1Rc0l3Vml0M2FxekRRU2ptdjVqMklkMVBhZWlnZTdNejh1UndrSUQ3Nnl4NkJoWWNYdVRvby1WcnNnRVE1c09pdHVMYVBXM1lOX3VacE9KOVBESmxiVWFjODNsN2ppaWJodFZxZWxyMjNLVmNaWGRBak5UdndDNTlMWUc2Q0o0aDBmMjhoTS1MeEJNTVN0LWNJQ0NiQWo5UQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796098844,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump",
-   "Kripto"
-  ],
-  "cim": "Anthony Scaramucci Predicts Trump Will ‘Preemptively’ Pardon Nvidia CEO Jensen Huang: Are Crypto Bettors - Benzinga",
-  "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNWldNX0o4Nm5YV2pUcU1zbGtWNEZCbjM0bC0zTUk3clM1bUUyZ21nVjVRZExHQ1o4d0FjUlRqMHQybmJybF9CRkw4WGRITEVQWVJXYklOSzVBeWRhQ3FuaHMyTVAwUlNBLS0xWldrMkFoYXdDdGgtQXNtamlBYk1LQkVOQ3Vvc2JGbFIweDB4blpQbXZMdl9pNDJ1VHNJcnpTTHJiWmpFbmlublZaQ1JzczVEelJaa3ZkWTZUY0tsdzh3SEw2anpzMUZreHV2cVBiYUthOUNud3Zva1RlQVdoeGpIS3ZPOWFrYUx4Y0t3OUlvQWloNDFmV0FpZm8ta25vbjN1QVdlM2xEZw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796098800,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Trump",
-   "Kripto"
-  ],
-  "cim": "Anthony Scaramucci Predicts Trump Will ‘Preemptively’ Pardon Nvidia CEO Jensen Huang: Are Crypto Bettors Buying It? - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTFh6WVFCanZsQUI4bnJuaEdmaWtUS0sxREhQNWI3bnlIaURkeXF3UU1NZ205eGFFNFFiT2ZDNnRZYkJGNUJKUDUwRnUzbm9BSG5jVlVWSFpHMkR0cXJJSGJ4MmNpRGhyNmhVRnNFbEJLTU5pSHJqSEZXWFg1N2JsUFJYV015YVR1YWNzeERrYmJPWUFRNFBzTW9nTVdsZGtkazd3NFE3cFYtVXZzNDJQSw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796098680,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Broadcom Stock (AVGO) Rises 3.8% on Morgan Stanley Note (Nov 30) - Gotrade",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeUFQMW1VZW0zNmdXZkhSYWVWeXRpZWJNOEdUVERSRmZlbVd6eFhGclZ0YUtSc0hFSlBpa08zRXkyTUpVVGJvUUJIdFBIZ1dSN1JkVmo5anNLQ2wwdnRVNEx4QlNmYWMyb0FVUXotOVhicDN0ejBFWkhQYnpnSXpFcGJR?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796098620,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "Nvidia Stock (NVDA) Rises 1.4% as Chip Stocks Rally (Nov 30) - Gotrade",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ueGpsQ2czMG1tQUh5cW5FMXI3cVJjdXRGVnc5SzFBWnpkd083M21GQ2N2Vy1yNi1nV3hBX2lkaDR1WVVkaEUwNW8tNU16LXluTHhzQVJTaVpZZjJ5a0pXSi0zZFBsZngxTTdEN1E2VjVwLXJUOFNNR0xDOFZsd1U?oc=5",
   "surgos": false,
   "eredeti": ""
  }
