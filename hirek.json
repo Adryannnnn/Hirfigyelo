@@ -1,5 +1,51 @@
 [
  {
+  "ido": 1796110950,
+  "forras": "Bloomberg",
+  "temak": [
+   "Jegybank/kamat"
+  ],
+  "cim": "UK House Prices Hit by High Energy Costs and Interest Rates",
+  "link": "https://www.bloomberg.com/news/newsletters/2026-12-01/uk-house-prices-hit-by-high-energy-costs-and-interest-rates",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796110740,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Tőzsde",
+   "Jegybank/kamat"
+  ],
+  "cim": "Mi várható ma a tőzsdéken?",
+  "link": "https://www.portfolio.hu/uzlet/20261201/mi-varhato-ma-a-tozsdeken-880314",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796110365,
+  "forras": "Bloomberg Politika",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Israel Eisenkot Has First Call With Trump as Deadline to Unseat Netanyahu Nears",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-01/israel-eisenkot-has-first-call-with-trump-as-deadline-to-unseat-netanyahu-nears",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796110200,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Világgazdaság"
+  ],
+  "cim": "Nagy meglepetés a magyar GDP-növekedésben!",
+  "link": "https://www.portfolio.hu/gazdasag/20261201/nagy-meglepetes-a-magyar-gdp-novekedesben-880308",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796110056,
   "forras": "BBC Business",
   "temak": [
@@ -8,6 +54,41 @@
   ],
   "cim": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
   "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796110051,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Israel’s Eisenkot speaks to Trump as Netanyahu fights to stay in power - South China Morning Post",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaXRORGFxTlJpaXh4RFcyQlJuUWhKZEpTaTJ6Q3Q2dGZDLTBzWXI1Z0kwZU16WmxMYnV3VkFqUHRMallWNHdMc2pFbkZvVEVNYW94Umoyb3BZTDNtVUtfVzc2RU91cWplS3c5dUs0ckJITXBSY0pFU2lfRnAza2k0Z3lHSjkxVkcxWjZHR2cwZ0tMTVhMNEowUVJWUUdTY2VJa2xnNW5tc1laMVQwQVgxUFJUMEE2NHFf0gG4AUFVX3lxTE5XTzRTMVRmcHEtU3hpVHlRaThXSnFyN2pVWHU1UUY5RVZFUFIwZXpfV1Q4dGtKZTNkS0FieEFSTU50R05QZTJlLUpPZmt2aVFmLU83OTZfZGVJbFIwcWxGLWlNRlVRUkp0N3hkTTllM0xXb3FoaDU5aERKcHhEaDJ1cTZfOENfM0g1OXNmbTZ5WHJISnQxckRoZ1NvUjZ6TDRxVXE5RWF3dms5cnQ2VTV1M2RxRVFfczQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796109966,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Donald Trump’s Iran War Is Delivering An Unwelcome Surprise To Christmas Shoppers - HuffPost",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTVo1OFkzMUZoZ0V3YU1fT3ZSQnJ5LUJQak05V19VcWFZTWt6QjFfM3FDTFVvYUVpcE9tTVhOWVZkQnJyUWdSbk5IOVJCZ1VoZFNqRnVnUElBa1NmSG41QURCeGRxNndXOHVxTlpvRnByTWc5MU1sOWpFSk1obHRBb3FwMURqRzgzLUUzaTBjRUJfU3hTYTFKRm5oMNIBoAFBVV95cUxONldpYUVYdHd3MnBaSFRFa2lRaG5UTVBiYktKelpQNjVPYmhhZUdlTlZ4UmtqOG5kZlRCNnp0LUdybzIyeG81Vy1TV0ZLOWVRcFdkRU50UXI2VnRxR3NQdGxtNEF6bjVpSkU1cjdSN21NN3lieEZFTXVTVHd5TjVwWDlpdkdadk9hRE92VjBpTEhJSXJPNWpOaXAwb3k4TmJY?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796109960,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Taiwan Stocks Rebound 420 Points to Reclaim 41,540 as TSMC Slumps in Late Trading; Nine PCB Shares Hit Limit-Up - BigGo Finance",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXZkdyemp2TUJRZGpxaXFoNGlhTHdRYmZqSERJQW15OVZwbFVjOGxHbnFnelN0b3ZWaEVEYUR5aVE1WHcxNWJlQ3dQNDU3SmYzQkI0aXozRElGVjFNZDZFWjFCTnVKclY2aHRKc1JPcXhVbTNUVHc?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -35,6 +116,29 @@
   "eredeti": ""
  },
  {
+  "ido": 1796109482,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Warren Buffett’s Successor, Greg Abel, Has 37% of Berkshire Hathaway’s $304 Billion Portfolio Invested in These 2 Artificial Intelligence (AI) Stocks - The Motley Fool",
+  "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxObE5FMVI1YjBhOUI1RmRGMGdwWERQbUJtMjRjMHRiSEM4OG8zTnpfa1RYdGs1Um53Vk1xLUVLVnd5Z3puTUFnTjFfdVY0T3Z5S0o5SGJrSE1nUDB0eDlZSzBLM183OXF0Y2dlWkx6REwtMWk2Z2dDMG9Bd2xRd09RRF8xREJQZU1ReG5TX2VDT2RtWFMwbmlKT1JpZnI2T0xCYV9wV2xCVkRUR1ZJUURFTlNKTDRRMVJsSG5McWVkN0tmZ0E0T0tMRHJlS2xOU1h3TnVhRmpvVnptUU5VWXFzU2NTYlFNY3VJeGI4RXBTcmlNMDg3Z3Z4djBhQTJqa203X1ZTOXM4bkdyVzVMLWdqWFdBNDZCbXF5?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796109420,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "GOOGL: Alphabet Stock Soars 7.4% as Wall Street Bets the AI Selloff Is Over - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLTdHeGhJRHhyS3AxYUw3X2EtQWFfdUw3Sm9zMkJvZXkwMnU5Rl94SDd6TGFxSE0wNWVzMmVkelBZR21FMWsySmlPX2xDNWI5VUUtMGQxVW1QZS15S2J0MC1FcWsxb0xlN2tlbDZSYTlON1l6MHhJZjhOSnV1dnJCcHJ2dFVXRkVBdXNGekNEMWJQZkJ5VVVnTGFVWTF6UmNzckJRSmZrb1B2RkxzRENGVTFKNHZKMUhFTmhBVTl5T1MwYXEwR2NUdm80TkkyLV82?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796109208,
   "forras": "Bloomberg Politika",
   "temak": [
@@ -55,6 +159,17 @@
   ],
   "cim": "Fallon Mocks Trump’s Thanksgiving Speech: I Have a Feeling Santa’s Leaving Another Cognitive Test Under the Tree - Howl.Link",
   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE90cThDeWlwOWI2ZFBMYzhsX1Z3Sk1QU21qQXBZalgyYVJ2bEZSU1ppaHY0TG9TSDBPak1Z?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796108760,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "IXIC: Nasdaq Gains 1.4% as AI Stocks Rally, but November Ends in the Red - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQVl0RlRrRWVKWFk3aHltdlF3M0lsZXRaRzROTUtKRGVUWHItTk1wMDBOekF2NGl3dldmMWxtWU9oamdoa09wLVd4X2hGcFFvcW5MYlRzYTZRYVB3ZktPaTNtLUpDTUZlWG44aU05ZjROUEVjc2hBTkFIWFFpaW5LYTl4VU9QV05CaW8zTGE0MGRqa3g2VmtOZ2RSVkNoem5jekt3Ql9qMjFMcXUtTG1aNnRMUjJVSEVnMzlYUFRzVkJzMVowNzRDclU1QQ?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -314,6 +429,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796106672,
+  "forras": "Investing.com",
+  "temak": [
+   "Világgazdaság"
+  ],
+  "cim": "Pennon first-half revenue rises 8.5% on higher water tariffs",
+  "link": "https://www.investing.com/news/earnings/pennon-firsthalf-revenue-rises-85-on-higher-water-tariffs-5057597",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796106662,
   "forras": "Bloomberg",
   "temak": [
@@ -391,6 +517,18 @@
   ],
   "cim": "Trump Admin Warns US Companies China Could Seize Assets, Retaliate Over American Laws as Nvidia’s Jensen - Benzinga",
   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPZkxJTVlNcHhEX1VURXRLZDBhOFNYMnRzLWhEQ0lQaE5NT0FQUnpOMTloaE01WGF2UVVqekZ0aFVlYzJLODJRUnVraUJGdDluSHRNMVdwRTFMVUxuUUJOS1dDbWJncWd3ckNhZjBLM3dTVTJPR05LVGJMZ1pJdExrOWh4Ym9RQ2F1dEdJWWpwanVvUnNGZmM5RzgzeV9CbWsxc3E5aUNPV3hpRkptWlRWY09CbGxPT1J0S0RrSFI4NWlvV3ZuZlh4aHlNM0JWRzJrNXRLdmM3US15U1VQRThSeE5GRG1uTFAteDJ2TEdMNEYyd1FZV19YU3FMWVpKZ0twWnZsa2d6VkY?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796106000,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Trump Admin Warns US Companies China Could Seize Assets, Retaliate Over American Laws as Nvidia’s Jensen Huang Faces Congress - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQbTNkeWpVMUF5QkVJR3ZrRWZlaGJRZmpFeExxVzVmV2kyVHZQSjNIamlkMHpTTGtNcTZac21FSUhYWXg1bERuUXNnaWpORG9rTTVtR21rcTdOMWVPUUFadENmem5oeEFnZkY2Y3NPRzIydlJRQXB0eVVGNUtocVFYQ3FTb2R1Q2VxSzhEYXpnbWJTQnA1VUptYWw2VGVQTmhCRC00VVFUVFJ1OTl5LV96SHdhc0dXaG42WXhKa0lsclV1aVhXRHFiVHNpRHJYQU1NVk9xa2M4ODBqUEVtV1EyTGh4blJ6RFowUGFiUmxUaE41eHdaUGkwSnN4Z3VxZ1ByTUZxQnBKZ1Q4NUxPZ2U3Nw?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -749,6 +887,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796101052,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "ASML Jul 2027 1270.000 put (ASML270716P01270000) Interactive Stock Chart - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tcW9PMERmTjRmYWVReVo3TWM2RWVUak9hVHI1NDQ3UHFYTU5wRzF6bGtlNVlKSXB4UDRGTkN5RFk5cm1qX1ljT0RTRHRJMlR6b044dlNGR1RGQ3d3X092RndaVG1RZlN6OEE?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796100863,
   "forras": "Bloomberg",
   "temak": [
@@ -767,156 +916,6 @@
   ],
   "cim": "Report: Knicks won’t visit White House to celebrate championship - CNN",
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQelRQRFFOckk0d19iS09PMzk3SmpmSWp3bGdqUUxXR2pMcDF2S3UyQUZfeExyYlBsNXQ5WVJWVXpVcWloMFZNLUg1aGhjSGJZbUp4MnJDUXEyeVVsRGFtaWgzU0h1SkhINXZXQjI3Zl84Wm1qV3E2X1dsX2ljcXZuQlhHcXc5M2Y2RkF1cUs5RXBGcWtSTVpEQlFoM2V5STVJNTkzbjBTdGtHQQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796100660,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Trump says Iran may have used Musk's Starlink in war: Here's what we know - CBS News",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTkNhUG0xN2VVY21raXVyQlRtRnRFWHd3bmgwVEtwMk5jU2hNWlg3aUFVQ3NlcnhWS0RvVnRGb05BZ0M0ZDE3cjQ5c2t0aFVqS0JrUzhFczNSa1Nxbjl2cGZ6bEd5bHV3TVJfb0t6clNXamh2XzQ0RlI5NGdyemw2TXJDR3VyZ3RzWk1rUmt4djFrN1YyRVFhUU1MNHJpdlE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796100421,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Foreign Media Eyes Kim Jong-un's China Visit: Could It Lead to Trump Talks? - news.sbs.co.kr",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qNVI1cDlObDg1eDNlUS0zOW4yUGtYTTRyV1ZkTDV0b1plNFQ5OFpEa3lmYWlybVprbVNiUDdGV3pRS0FFMXhTUnZuRl9sWW91dDNuLVoxYmJBaExPMlpmT3BMd0FFcTgxLVhWZU9B?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796100357,
-  "forras": "Investing.com",
-  "temak": [
-   "Jegybank/kamat"
-  ],
-  "cim": "UK shop price inflation rises to 2.2% in November, BRC says",
-  "link": "https://www.investing.com/news/economic-indicators/uk-shop-price-inflation-rises-to-22-in-november-brc-says-5057474",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796099905,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "Tesla Investors May Not Get the SpaceX Merger Windfall They Expect, Warns Gary Black: ‘Massive Dilution’ - Benzinga",
-  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNYVpja1MtZmdlWFpUWFo3Z2NPVHZtbzhFMHczQjZrUnYyTVROWDdYYVlJbV9OWW1JMjJhcmllOHlrRnZYZ1pCZmRvZE9SbWgyNmlVZHpNMVc0UjVBUmZlRjhubTA0VDJFVWtpalNJV0J4SkU5TkJIQW5Gb3VOcjhGMHBQQTJ1ajdOZmdrRlRMTGVzUkNRYktOLU10ckNHTmdaeWhNRmF3TVpaMEZIQUswRUdJWHIwZ1RYNm5iRDFkeFV2WEdRMmVfaVVoVUlPVkpqcjhOQ0JXUFBxVUtIQ2t5Rlp4Yk5QelVi?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796099789,
-  "forras": "Investing.com",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "MEGA Lifesciences 9M26 slides: earnings jump 30%, 2030 targets reaffirmed",
-  "link": "https://www.investing.com/news/company-news/mega-lifesciences-9m26-slides-earnings-jump-30-2030-targets-reaffirmed-93CH-5057468",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796099781,
-  "forras": "Investing.com",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Morning Bid: Santa rally coming to town?",
-  "link": "https://www.investing.com/news/economy-news/morning-bid-santa-rally-coming-to-town-5057467",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796099745,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Melania Trump Unveils Hologram Christmas Tree at White House - Demokratis.co.id",
-  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Id0VCaExiRnlvVmgyZ244Ri04VnBkUHk1ejlUUWZoa1hXMUZzYWVFTFltMk5TMVIydHBoclFnRTAzcGFKblJicjk4Z2x6OHA3d2MyTUdMejVkbXI4V2M4N1l6d3Q1cFNrMzRrN3N5VEZZRUU?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796099543,
-  "forras": "Negyedéves jelentések (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Világgazdaság"
-  ],
-  "cim": "India's GDP Growth Hits 7.9% in Q2 FY27, Beats Estimates - NewsBricks",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc3B0OEt3amVDam40aG9LOGxTWE5XXy11RG1nYk9qQ0FtUnlHQzRSNWF2aFBoVzJ6UUtTUjl4RVlQVDJrUEhzMTVvQkhRNG5LVVJQd3dYS3p3LVNsczdZYVRfZDFwcXpENXVmV1BPbGIwWjVVSWdBc3FYTjZkY2VGRnBEUGlyMFNs?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796099485,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump",
-   "Blue chip"
-  ],
-  "cim": "Trump's Warning To US Firms In China Amid Scrutiny Over Nvidia Chip Exports - NDTV",
-  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVVBKVGRiQm9odm5wV3ZqVERIVS1nQ296d0JfVjRkdTlkaHl5OU1VWHdMNmx6MkZ1MGNEbXcyYkhuOF9PMkYyck9QWFcybThFakoxMWhaTlY5Uk9hbXFXbDRvU1pBWk1rcEM5VXVVUHRZYjhrUHdjM2hFM1lUN1Y4b01nSU95dW1OSWtnNXVsQ054X215aWxvakFXclE2VVI5V3kxN0NsOWtZSkhoelg2bHpwVllZUUtTcEppNUJOM3EzNDNYT0RpTGhEbFA1cnFHdkZ5VGNPWjBnQm54Z2RJY3ZLONIB6wFBVV95cUxNemZPLXBJMEZjbGYtTmVBNHFya25IQ001VElQa3Y0c2w3cy1FdGlPZmRSY1JhaG5jMFdFQ1NjeWNnaFhiWGZkdHgxYTJacS11QWtyd1NsZ21xdXNJRnF4NlRfRGFvS2Vfb2YtUld6dmFNTnd3ekNOaUR6Z3pTZ3FURGdET25RTXZ3VHpEQm9uUUhoNmhLX25kMlVVdWNMNmlHV0xTMFZvV0hZSWlRd2RiVUlKM05zOEZCcW1HUGRoRFg0S0hUYmlCMktFZ0xzOFl3QlVBS0lLN0VLNnpRd18zX2tGNkdNSkFxNGxv?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796099455,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump",
-   "Tőzsde"
-  ],
-  "cim": "Chuck Schumer Says Trump Pushed Nvidia CEO Return for Own Gain - NVIDIA (NASDAQ:NVDA) - Benzinga",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTlVmeG5GOFdocVMxWEFPS1NNd1U3bVM5UDVBQXRDYnlKNzFuVkgxT2E2Wkh3Z010T3owRXdHLXZpUmdLOW1Pb241OXY2cWNXUHVlaXlTMEYtQl9ZNU5NV3BCNDBqby00SjZTZnVDWHdncHBIanVCU0x2RXJGZ1A0dE9wSmlFLVRoRFdsZ0I1YkRPM2NfeVVLWXdReXVBcVVPbXQtOWNSRVhjRHN3YlFyNVZJZHFnUmgxN2swaUdIWWZ4R2Qx?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796099435,
-  "forras": "Cointelegraph",
-  "temak": [
-   "Kripto"
-  ],
-  "cim": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
-  "link": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796099404,
-  "forras": "Investing.com",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Australia stocks higher at close of trade; S&P/ASX 200 up 0.78%",
-  "link": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-078-5057458",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796099276,
-  "forras": "Investing.com",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Earnings call transcript: MEGA rises after Q3 2026 profit growth and growth plan",
-  "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-mega-rises-after-q3-2026-profit-growth-and-growth-plan-93CH-5057457",
   "surgos": false,
   "eredeti": ""
  }
