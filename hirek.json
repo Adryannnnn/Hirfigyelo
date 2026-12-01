@@ -1,5 +1,51 @@
 [
  {
+  "ido": 1796120460,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Jegybank/kamat"
+  ],
+  "cim": "Meglepte a befektetőket a friss adat, nagyot lassult az áremelkedés az euróövezetben",
+  "link": "https://www.portfolio.hu/gazdasag/20261201/meglepte-a-befektetoket-a-friss-adat-nagyot-lassult-az-aremelkedes-az-euroovezetben-880408",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796120403,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Who decides America’s China policy? Trump wants a deal; Congress has other plans. - ThinkChina",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcjlQM0syTzYzU0RiV3FScnd1cDd2cnVsOTFpME1qdzlyVkdhWVBFc2NtdEE2NkRqR0NFZkoxaEpET0dwWTh5a2xNMDBJUjBfbEdHbFJ6X0hNSXRrWERXdDVqNkN5cXM5OEFDakJUVEd4RklWMU1zcWtBTlRpY1F1VHZvTVZUa0VIX0tJaDYyYm82NXBudmlzUm9pVHItb3VlNkx0VUNxbURtbVhrTFVB?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796120400,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "President Trump warns Israel to hold off on new strikes against Iran - VOV World",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcWdmU0l4ZkFxT0ZvNG83cTZMYUxQSVd4a0FybUoyRDJCc1ZCcnk5OVdJLVctS3h6c0xMaGtRN2d2NkxUV3ZQazlfakhRcUxRNkswZWhtOWY2S3BQSU1ma1FhYjVUVTV4NnZkRWJETmtXVW1tdzhsOGYzN2lhSEp3TmR2QXdfd2JlRl9Ca3dwZ1RNWURwQUQ2NEVfVkhleFFPeGd5eGVQOUR5QQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796120102,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Own Nvidia by Dec. 2 to Qualify for Its Dec. 23 Dividend. Here's How Many Shares You'd Need for $1,000 in Yearly Dividends. - The Motley Fool",
+  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPakZKWDFnRkIwdVZFUnNfYk1xUzdaQmhhcjJoWGx6d0k3ZVhyZk42WXE1TmRZMUFUUFRjdzlSWWR6NHJ6NHUtS1loeHVBU2hTYlBsTHVXV3NDYkpMa2I1MG9icWFjeHdzYTc3RVpCelVNWFdZNFlDbWdhRUxuSnpSUGg4RzB1MTQ5cko1OFFUYU1VU0JKaW4xRTFBSUlMSVBEQzcyMDB1RUVNUW1URE5zU0IxT3VMM0RHMG1ZOEpKZ0ZULVBxZFNmT3hVWkY4RmxSTXpHRjhCY0JiYWVrRnNtZDM2c01hazlhYV9PdHpCb2tMbEVOOWw0?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796119850,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -23,6 +69,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796119580,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Palantir bears are winning in 2026. One Wall Street analyst isn't buying it - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRTl2cTZsLVlwa21JczUtSVAtV2NmRFRwMFJiY2hGWGE5OGZud2F1UE8waGJ3RkZlWXgwWVBqR3JUX0NkSFVwWDl3eW5LQXZHZktvLTRIWVNObkUzSnBqODhEanZXblh5VUxGM1JNaHRuM1RXTEVEUmttZE1YT3hOOW1ISEV2eXlTeG12UERMLWZWVk9qYlpWVUd4eUdONW9BZXI5QXFTczFIWl9VRG1qM2NwdWJNRXZReHMwZ0dUODdWajloWGJmNVNwa3pHNFBqSllv?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796119560,
   "forras": "Blue chip 2 (Google News)",
   "temak": [
@@ -31,6 +88,17 @@
   ],
   "cim": "Oracle Shares Down 40% This Year as Dec. 14 Earnings Test Debt-Laden Turnaround - BigGo Finance",
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5NFRiQ2huQkVUU0ZjaFhGUnJyNXFlYTFNRDlYMlQ3ZU02RWlUbUZlbDBzbnptdW0xY1hmRXVYMndacm9CQ2wzMVNVbGhlRU9iRkJ3VGo1QkpCN1hYN0ZnbHJsTC0wY3Jxc3o2dkxvckJlSGdCekE?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796119442,
+  "forras": "Bloomberg",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Memory Selloff Gives Investors a Shot at Market’s High Flyers",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-01/memory-selloff-gives-investors-a-shot-at-market-s-high-flyers",
   "surgos": false,
   "eredeti": ""
  },
@@ -76,6 +144,18 @@
   ],
   "cim": "Dangote Refinery to Pay $1.5 Billion in Special Dividends on IPO",
   "link": "https://www.bloomberg.com/news/articles/2026-12-01/dangote-refinery-to-pay-1-5-billion-in-special-dividends-on-ipo",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796118977,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Trump discusses Gaza plan as Israel approves peacekeeper deployment - Operativ Məlumat Mərkəzi",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMnVhWHNaMHJGd0dHeGxhYjNmOFk2R2p4d051ZXpWczlvWXBFa1VwUlRQVEkxOERzLTVpcG5HWWJ2Nl8wRVFWRFpCdnZJS2QtX09VekFKTnltc3J2TzRrS3N3VHNTaE9sbHhKMUxTajNSODNueXBfNjA2SEo3d2l4eURucldBMG9vZzh2UzlJYUFSZlRndFQ3LW5xZUxyTUhwUmZhQ1FB?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -180,6 +260,18 @@
   ],
   "cim": "Ross Gerber Sees No Windfall From Tesla-SpaceX Merger, Expects SPCX Shares to Decline: ‘Tesla 420 Is Coming’ - Benzinga",
   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWG1NdV81ZnRFOXFUU2hHeGl5LXh1b2FqeW12azBVZWd4d3JRTldSNDhMdUxsd09BbklBLXZXVzFGb0tjV2RwbFlyZHFvaWlzR29MUnYwVHgyV2RQRm1VNnkyTGhGTnk5RVVyZ1VhQ182RThwby1Qd3RJY3ROX1lQQkNNTVkydnlVZEpHYkVyS1ZZRm5zaGlaTEVqckhUUzgxVlhjQ3BGdVZTVVRMSUJvQVVzcjdqWVJHUWhfTDFmM2tJNk05aWp1eVRSOTZhY3cxbG93YlB6b21oUkVHV0dPVGFMeGEtRWRUMWZR?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796117820,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Trump holds first call with Israel's Eisenkot as Netanyahu faces possible ouster - The Times of India",
+  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRVlRNzBWVzVEUjBjWFNBSW9LZ0VpUDZVX25hQW84dEc1d0UxeHUzV29hdEV2WHBNRzhsU3VrcEthZFlmSHd2UDh2a2VfTUlYNFFpV0N3ekVhd0FQZXhpNDRDbC1Nd3d0aGZkLVY5UFBFdV9zZDYwVGNlMzZZVHB0Y0g4Y1hJdXQ5dHF6ZV9IMUxjT3VCZW5SS2dtZ0NVcDJBX3NyY29wV3JTWnFKcEJTemxOaW9LVWQyaGJ6YnBwcXZ6LVJrTTJ1M085eF9sbnFYd3ROTzNQRUNKNDBReEdoVHpyYXJIRkdsOHg2emM0ZFrSAfYBQVVfeXFMUHVPMTU4R2JwMk5SQlBoNVl0RHFYYWQ1S0F6akJuTHdEcC1RZTI1UXBybWtsXzJjM3drY3k4Ny1HcjJyN3dfY2JRTkxxcmpJVmVNZmpjSGZibm84bkw4VGJlbVZyV3gweDVrUTkyX1k4YTRzN0dqY0J4NGRBWUg4WjVidVVhclhiVEFWWHRQbURSOUFSc0xFbnBZQXVYUUNFR1AzU3ZzY3pIMjJDWFk1dTBOX3pZNmJTRjZCb3pzRUMzSldTaDNSQ0ZrOEJNeXR4MkE5THkyVUZZaVA3MXZMdzlUWmZOX0lZY3RtZXRmb0F2MmEtQzNB?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -366,6 +458,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796116344,
+  "forras": "Investing.com",
+  "temak": [
+   "Jegybank/kamat"
+  ],
+  "cim": "Euro zone inflation eases but December rate hike still likely",
+  "link": "https://www.investing.com/news/economy-news/euro-zone-inflation-eases-but-december-rate-hike-still-likely-5057846",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796116286,
   "forras": "S&P 500 / Nasdaq (Google News)",
   "temak": [
@@ -373,6 +476,17 @@
   ],
   "cim": "Wall Street, European Markets Rise As AI Names Drive Rally - MarketForces Africa",
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZVo2NERJWVY5bC1qVFh3VzZnVDhmV3JnSEVMRXdlXzhvQkM0SllqNE1SVmtOZmx0LUxEYnVwTlRtblV1YXIwcjE4WVAwQWplRTlXckZJbllHZk1aZHA0Y3dlV0tON2M0c2ZCRGl1RUoxdW13WVFZTlhteVdWandlYkFNVUZrZkVNOWh5bQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796116089,
+  "forras": "Investing.com",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "J.P. Morgan starts bullish Savills coverage on Eastdil earnings potential",
+  "link": "https://www.investing.com/news/stock-market-news/jp-morgan-starts-bullish-savills-coverage-on-eastdil-earnings-potential-5057845",
   "surgos": false,
   "eredeti": ""
  },
@@ -634,6 +748,18 @@
   "eredeti": ""
  },
  {
+  "ido": 1796113976,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump",
+   "Világgazdaság"
+  ],
+  "cim": "Given No Choice by Trump – Canada Embraces Asia to Save Auto Heartland Squeezed by U.S. Tariffs - EnergyNow.com",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbnVaMlhXOGpTUFFhTzI0a0U2a3Z4ajJ4VVRFamJyVU9DRldSZkhXWFBTN0c5NWp5RkRnNVJsY0k3XzN4MnlYaXJaaDZ6WUtlSGJPaGpHUTU2SHMxX1VlOWNWMk1yWFd0UUdfWGlBS0xIS3AtMWlRLV96eGJDNkRGZ2JOS2U0QWZCbzEyUTBaM2x0NWF2QkYwbGhmRU56V2s?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796113920,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -777,133 +903,6 @@
   ],
   "cim": "Kiszivárgott a jegybank következő lépése, tovább emelkedik a kamatszint Japánban is",
   "link": "https://www.portfolio.hu/gazdasag/20261201/kiszivargott-a-jegybank-kovetkezo-lepese-tovabb-emelkedik-a-kamatszint-japanban-is-880354",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796113140,
-  "forras": "Portfolio.hu",
-  "temak": [
-   "Tőzsde",
-   "Jegybank/kamat"
-  ],
-  "cim": "Felfelé vették az irányt a tőzsdék",
-  "link": "https://www.portfolio.hu/uzlet/20261201/felfele-vettek-az-iranyt-a-tozsdek-880314",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796112957,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Trump’s war on EU sustainability rules creates problems for companies - Sustainable Views",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNUVVdFp1cXB3SXlsV2k3bGJDX3ZZaWRLNVY2ZU1CcVBVWXh1MlRId3dHcjBnVk5pSnQ0c0x6NEJpVURld2RBdm5NVzgyQ09sMFB6QjFyakdtRzAyendmWEc0VW5WX1JRMDNOa1puNWNtRFRBMUwyR0ZNOWtyNzk2dzJaRjBCR204THB5NEhLQTIwMENUd1haaVFsYTBGeEZmRU5FaktJeWp4clJMY1VkUg?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796112754,
-  "forras": "Wall Street Journal",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Dollar Steady After Sharp Rally on AI Rebound - WSJ",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUkpQRTBIRFJQN0Mtb1FFVWNBOVNHZEpzczRUc2duWEFMS0VhZTBkZFdvUlhSZGhhY2tSSmpUelNyUmZReUwyckl3Q2x3UzRuVFBMZmxwT0VSTkJrNWhlZlVYR1VFdS1OM0tHUUM0d2lOTDNIRzk2a01QOTNzMmdLX0tEOC1NMTlPYkFkUXl3V0VlX0FoU0huVVFDMDcxQQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796112551,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Market Quick Take - Alphabet lifts the Nasdaq as Kospi extends its rally - 1 December 2026 - Saxo",
-  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWDF6dDlac3hsRFFkTF9SeWJVMXRtNHRtNWZKZFRDR3hhajlpaGxYc1JFLXpCa0RtN0dWMnRCREE2bm1CM3FxMk1wOE1kMzdzeUdZeXBDdmIwY3VjR0l1TGtQMWxKMW1HLWJGbUYzLW5vUGh5SGVZQ2ZyYUZmQ2duRjUzZnA3T2V4Q0RqRngwZU9yM2dGOWxka2d4ajNZQmp6WjBtSWhOT0x0NklSMGxIUWltZU9vVGlVV1pqOURhTWhnWXFlTW5qNk90WEN0eElpOGlaVFlfbWVXX2tC?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796112492,
-  "forras": "Negyedéves jelentések (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Paragon Banking FY profit misses estimates; IGF acquisition announced By Investing.com - Investing.com Nigeria",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRFdKWGsyWThuem9ZLWItN25LYS02ajcyaENDYjRISTc4eWZzNU1WYXVXbzhmRzkwNE1SN0E2OU5FRXNTdV93c1o0MkVLRG1BMWxPU2puMnJxcFMtTmRCVHIxTE9XQzVwS0tPZ3VMX1ZaMkZfbUtfYTVoTGc1SzhKRVZXbEpUX3U0Z0hRVVF2am1SbThSUS1BdnQ0RFNYeGtlS1lUN1prbzhKa2QxbFhmWkhmaGdJUFB3eVRxSVRGV2JITnpfekdDUQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796112490,
-  "forras": "Negyedéves jelentések (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "How Investors Are Reacting To Fox-Wizel (TASE:FOX) Strong Earnings Report - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVElYZ05BWG5nQTFveFpGbHFCcEJQd0JIT21ZTUNLSzExQk1iMk5SSHhHdjZtZTB4OXlkeTh2ek5mOVM0ck1RT3o0NWxfMXZnUGJ3RDZpLXUwNDFBWDhNWjA1Y2hmX2JrakpST1IxWlJkNUZmVzB4aFdzNWl6LXN2SzFYODY1Yjl5b3k4WUpfR1NldDJYZDI3TGNsamdHVnc?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796112488,
-  "forras": "Investing.com",
-  "temak": [
-   "Világgazdaság"
-  ],
-  "cim": "Italy’s Q3 GDP grows 0.1% quarterly, revised up",
-  "link": "https://www.investing.com/news/economic-indicators/italys-q3-gdp-grows-01-quarterly-revised-up-93CH-5057741",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796112464,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Eisenkot talks with Trump, discusses Iran, Hamas, Abraham Accords, bilateral relations - Yahoo",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX3BLcHctcl9Ma3EyLUJKTFZlN2xFNUFWQlF5UW5sQW5LTVVEZDlYbG82aXh1SHRZZUVEcmcwempOQmN2ekFxMDE4TzZmbVE2Q0lKcVVVc0c0R2tkMzdFX1ByRFBWX1FWbEJZX3h1YWZGOVRKUXc3TWdjTlBPZjNRZTZ3U3dEWHdueVRkY2x5VTd0QkUzSE1RRkZXYw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796112463,
-  "forras": "Investing.com",
-  "temak": [
-   "Tőzsde",
-   "Jegybank/kamat"
-  ],
-  "cim": "German bunds steady ahead of CPI; Spanish bonds ride election relief rally",
-  "link": "https://www.investing.com/news/forex-news/german-bunds-steady-ahead-of-cpi-spanish-bonds-ride-election-relief-rally-5057566",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796112396,
-  "forras": "Investing.com",
-  "temak": [
-   "Jegybank/kamat"
-  ],
-  "cim": "ECB’s Lagarde set to lead WEF after rule change at Friday meeting, Bloomberg News reports",
-  "link": "https://www.investing.com/news/economy-news/ecbs-lagarde-set-to-lead-wef-after-rule-change-at-friday-meeting-bloomberg-news-reports-5057739",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796112378,
-  "forras": "Bloomberg",
-  "temak": [
-   "Forex",
-   "Jegybank/kamat",
-   "Blue chip"
-  ],
-  "cim": "Goldman Says Euro to Fall on Hawkish Fed, France Risks",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-01/goldman-says-euro-to-fall-on-hawkish-fed-france-risks-video",
   "surgos": false,
   "eredeti": ""
  }
