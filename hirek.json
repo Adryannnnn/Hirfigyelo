@@ -1,5 +1,63 @@
 [
  {
+  "ido": 1796130311,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "S&P 500 faces a mixed December as November selloff clouds outlook (SP500:) - Seeking Alpha",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQy15RjUzNmtqT2lZeFg0eHh3cExSWFJrREV3RDFwWmZIOWVYd0hIRFVJeXBzNUs2XzhRRGp3QWpKOHd1ZWhuSmRwV0FPSmxCczBESVVxbFcwSk8tM3dlaHNEdTJpQmt3bm5XOXZNWF94cGFjTkcyZlQzVnBzWVduTjRvZ3B4b0JTek04eGhiRXhGN3RIMklRTWJjN19USHd3WGVaSw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796130281,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Stock futures rise after the S&P 500 posts a 3.1% loss for November - Quartz",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjUktfMmc2anpJWmtqR2pkRW4yRWNWOEVFV0N4eFFDbGhDVmxucWZQNVhWb204bTFRRGlvYVp6OGZwNmFmNEhMcTJDMUVoNmlsZ04yRWhXTmZLY0p1aVBmNVlPYlEzLTNpbkkxRVZR?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796130078,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Netflix: Do Not Fixate On The Low ‘Engagement’ Growth (NASDAQ:NFLX) - Seeking Alpha",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWUF4c1h4a2NoY1lEUmljZjZEYmlwTUJXZUYwdFFRR3JjckJoMURwZExMQU5iNTlrNW5ERHRDME5HUEJNWklPVnp5Ni1UOW05TlpYeXN2TTJ2ZzlJTHNUUHoycndJS3pISDE3V2xKR2ZaZzNMZ2hYRUZKckhVQm1BM2IybVlESkxGSW45a0xNTmdpRldFZVE?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796130013,
+  "forras": "Bloomberg",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Israel's Gadi Eisenkot's First Phone Call With President Trump",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-01/maia-digi-dan-williams-on-eisenkot-trump",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796130000,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Forex",
+   "Tőzsde",
+   "Jegybank/kamat"
+  ],
+  "cim": "Beszakadtak az AI-részvények, rögtön lecsaptak a lehetőségre a magyar profik",
+  "link": "https://www.portfolio.hu/befektetes/20261201/beszakadtak-az-ai-reszvenyek-rogton-lecsaptak-a-lehetosegre-a-magyar-profik-880456",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796130000,
   "forras": "CoinDesk",
   "temak": [
@@ -40,6 +98,18 @@
   ],
   "cim": "Micron Stock Surges Again Tuesday: What's Going On? - Benzinga",
   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSUZqUTd0RnVFZ2JDNkFraXVJMTZvZHdBRHR1ZzhCalVUaEJpZmpudm9vWF9QRElSdDFoSVNNS01UT0I4Rjg5Q015LTdLMDZvTG0xS3NmQVlEZ2xtak1wWkVFeUM5cEM0eHlRbjE0RDN1X0kzSDI3NlAyYXFVMHFBSXc5SmJKeEJlbDh0T2xYYWFaSWZuOXMwTEIyUlN6RUQzUWdv?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796129480,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "Tesla Shareholders Don't Deserve a Takeover Premium From SpaceX, Merger Expert Says - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSXVRNVNUTjJXVGZ3TElvV3ZnNGgwbHp5XzVyYUxOVEN6WGlNN0U3WEVRNUU4VWFqODRqR1dENndpNnExWHR3eHJGNE9NRVhtZFRKVTNGRVBDYmtxQldkbXN1NEduanNaV2pHbVc1b3pzUy1GVDVSWWdhSHJwV2YzMmREYTdBNnI1RDRwNW50Zk1CRTBaMkpKRG8zQ2JQMU9sU1JxX0g1RFE?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -86,6 +156,17 @@
   ],
   "cim": "Cerebras Stock Jumps 22% After Shock Nvidia Announcement - Barron's",
   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Yb1c2VE9VclFYOU00cXdrSHdOeERyY19XUUhFeE51d2RpR3A4S0VPV0swcklhcXB4Q2dtcHVyRXplRHlpbTA5NE9JUlpOckZPWmhRVkd1NWM2R3llNXdnNzBRb25yZ1BXY0ZwQWh0NjhmMHplQ2pDYg?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796128755,
+  "forras": "Bloomberg",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Apollo-Backed Purmo’s Junk Bonds Slump as Weak Homebuilding Hits",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-01/apollo-backed-purmo-s-junk-bonds-slump-as-weak-homebuilding-hits",
   "surgos": false,
   "eredeti": ""
  },
@@ -202,6 +283,17 @@
   ],
   "cim": "S&P 500 Futures Climb in Premarket Trading; Cerebras Systems, Vicor Lead - Barron's",
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSlB5b3JpVmd4S3pXeVh2em8zTzNCU1dGalVJMzd3b25xZU9ab2JRVXp0YV9scm51ZDk4eG5JWDJYTFVzQ3hqcE9zUGVKRmlnZ1JlLU1Yd3ByTGtacGZBS0VkN3puSDdsV2h4ZVV1M3VoMkIzVk5ISjVRdElhdVhhVWlBSUhhQnVMajJndDJ2YkdPWDM4bGNqQjFwMURoZWpFbGNXY0xOV1dfREx0WGxwT0Z3?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796128189,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "CBRS Stock Jumps On Nvidia Deal: Chipmaker Also Unveils SpaceX Space Computer At GTC Washington - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX1UtTzl1M184RDAzZVVWVElFNmhvUXYyN3cyS2dDRVVBaHp2eFR6MVpnYy05VHNFc2RNS0tCNk1PbGxBYnZyZHFDZkpkSUtER0NxV09PdklSVDRZOGJZZUo2WUJHWXM0aEJiYjY5V3Q4V1B0NU1CMGRyWHp1WjA2Y1V3YXdpdHdaTmhwSmZ0M3o0SEVrSDRJ?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -613,6 +705,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796125963,
+  "forras": "Investing.com",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Organon announces intent to redeem multiple senior notes following merger",
+  "link": "https://www.investing.com/news/sec-filings/organon-announces-intent-to-redeem-multiple-senior-notes-following-merger-93CH-5058433",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796125921,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -751,6 +854,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796125382,
+  "forras": "Negyedéves jelentések (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Copart Q1 profit misses estimates as acquisition, operating costs weigh - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZUF3SXVWUTBVejhKQ3NEeUU0cndsMzhIY21XZ3p6SEQwVG9nOVZ2ZWdLbDVoRERwNGprNWRtQ3RobURpa18yMEVLR25lMXI1aXRRQWdyb1F0NEgxSG5PSDRYVmEzVWp2UldNNW9TQV9hOTdTSXlZdHdHWm1tbzg5dGN6amdqT3F3Qi1iY3RiMVFiejlaZGNQTktISkpzTG5RSm5VZVYtZVo5UUU3R253WE1mNi12RjE5a2N0WG5ReGdWZ0tDR0s4VXlwcnpRQzRMZjFSem1MUQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796125380,
   "forras": "Portfolio.hu",
   "temak": [
@@ -792,116 +906,6 @@
   ],
   "cim": "Innovator Capital Management LLC Acquires New Shares in Intel Corporation $INTC - MarketBeat",
   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWXphNHVEQnBXSzV5RlNtVlJxNFBSTzFZaG1FREo2aVFtSDhQMExGSkNQMWpyS1VzWWtRRC1jV1NDMG9VU3BDOXU0b0tNRTBZXy0tZlF4eVZoOVUzSm0xbmZDRXZCcDRlV2xoeTlJN0NkOXVyTTlMWldSd29OeHFYV1JzUzFpQi11XzV6OWt3aUJnRjR1cDRXaXJRa3lXR01jZmVick9rM2hhWndvNnFjQXJYMGZUT3VCZi1KSlFvNzJNV3FudjRmSlB5Wmd3aUZrczFlNlZB?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796125122,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "153,827 Shares in JPMorgan Chase & Co. $JPM Acquired by Innovator Capital Management LLC - MarketBeat",
-  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTWVmSUJfS0EyQ3lBczc0N1hHZXF2MmtKaWUyczk1VThJUlZSQzlhQUdiaWhvSFFzektQeEVuMkF4aWtJUlNzbGlUTGdiOC0zMG5VUFZZbWp3c29JelZzRTBiTU5XR2JUSW1PS1dMZHMxME5SSGpBSlBmN2dfNjZEYTJSSWRUblRaWWFLbXMyWUNJaW9WYWpJa1FzUUF3V2I2Ti1FbDRHbGtkeDB4WEl5X1NMeVcxRE5jN3dFSmNjaTlfc2wzREdDdWkzYnpKOG1TaE1ZdlBZQ3o3M1pu?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796125064,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "ASML Stock Quote Price and Forecast - CNN",
-  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qNThlRFUxU1lXM3hiUTdwc0M5T2t0cElFUkR1YTktNzFJMWRsNGhnMTNpYzJWZ19YS1J4aXJXUmkzNW5BSGRYTlhaVDZKY1o4?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796124960,
-  "forras": "Portfolio.hu",
-  "temak": [
-   "Világgazdaság"
-  ],
-  "cim": "A 4iG-tól érkezik a NAV új informatikai vezetője",
-  "link": "https://www.portfolio.hu/gazdasag/20261201/a-4ig-tol-erkezik-a-nav-uj-informatikai-vezetoje-880448",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796124853,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Why Is NVIDIA Stock Surging Tuesday? - Benzinga",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMWJpSE1YaXhBSG44bXJOUFdxSlp2SlY2VmI5emFlcUR4ZDRHcTlnbzhBTDhxMlVheVRIYTlRY010U2wwYVRmYmZFWUl5Y2UwRk50NzB6VkpCdjNoNWdkak1aLUFaVE5RY1VhU2o3R1c1NWNlUHJ0NmZlbXJjN0xNTWxyYW9BVDhYUVBTdFNPLXRUUQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796124840,
-  "forras": "Wall Street Journal",
-  "temak": [
-   "Jegybank/kamat"
-  ],
-  "cim": "The Fed Could Spoil a Surprisingly Decent Year for Stocks - WSJ",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdzBtZXJ5TlQ3b0JYZlpTcDc4eE5zMHJNOGQ0S2xFSENkQkdnUFFUaGFtZTVoOEdLSWFvNE8yaEpUY2xtcjdiYk5URnFvRndKN1NDVGx1WXlCWjhIdldNZHlUQl84Nm1OeXRxRmYycEdESVNTNHR6S0FuQjU4c19jdzRpY0xPOFVfamFpU01EWUhrR1FJcXNHZXh2YUFKNkZoTGVN?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796124734,
-  "forras": "Investing.com",
-  "temak": [
-   "Világgazdaság"
-  ],
-  "cim": "TSX futures gain as oil, gold prices advance",
-  "link": "https://www.investing.com/news/stock-market-news/tsx-futures-gain-as-oil-gold-prices-advance-5058337",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796124728,
-  "forras": "Trump – beszéd (magyarul)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Hologram fa, narancsőrület, méhkaptár – Melania Trump idén is egyedi karácsonyi díszekbe borította a Fehér Házat - | hvg.hu",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWm5kRmRCYWdfQTYycmtYSXZmem5iaWF4NzZ5ZmtOTXhNb3h1dFc5eVB5NlJzUEhyWE4xbUhUMy04b2FHMksxVE1Lakh2YkZqWFoyYUR0NE9zdFJUX0JFcXRrQURlUVlsUFBIVm85RGVQLV93NU5jc25oN0l5MjJLbFdqLWJnQ19NcnkxMTMtWjBOM0U?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796124685,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "7 Ways Donald Trump and Minnesota Republicans Raised Your Property Taxes - Minnesota DFL",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbm1QRDRPUW1Ib01RM21JSkpwb1FGQnIzVENVRHVSNHV0enF0UFdJSVR2b3VoTElUSy13VmF0elRmOHB0RVB2Q1VlU2JxTjVIWU9MUU5Ec3JINWRHTW8zMEhyVWNoZ2F3eXZabkNFS1Baa1J2SVpWZUttcVBEamZOTTd1azllRkE2TVZUZFZMWUI1Yk0?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796124660,
-  "forras": "Portfolio.hu",
-  "temak": [
-   "Világgazdaság"
-  ],
-  "cim": "Világrekordot dönthet az egykori válságország, irigykedve nézhetik a fejlett országok",
-  "link": "https://www.portfolio.hu/gazdasag/20261201/vilagrekordot-donthet-az-egykori-valsagorszag-irigykedve-nezhetik-a-fejlett-orszagok-880440",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796124637,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Oracle Corporation $ORCL Shares Newly Bought by Innovator Capital Management LLC - MarketBeat",
-  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN0VwdWhaeVhycjlNX3AtdFY3bGhucmJJaktFbWRuMVZ5NmM1NWlYSVM4c3hULXE2d3VXWTc5aVNMYUNkSFN5RWJJeWFBUENzaDBnWkwyV1I2eGJHaVFhQThDcHh6VENSd1hOb3VTaWpsYVhiZFlpQnhFckItU2RwV2QyRWQyUmt4NVhhdEF0Qi0xejVHOWFwMGFuN1h0eUJYZkZHVkVlUEdZUXg4ZmJ5enhrdDZZbVlVbXg0TXFhTWlXYms1a2psY1h5d1ZXV092NkM3UmFOUQ?oc=5",
   "surgos": false,
   "eredeti": ""
  }
