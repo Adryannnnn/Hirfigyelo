@@ -1,5 +1,52 @@
 [
  {
+  "ido": 1796099543,
+  "forras": "Negyedéves jelentések (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Világgazdaság"
+  ],
+  "cim": "India's GDP Growth Hits 7.9% in Q2 FY27, Beats Estimates - NewsBricks",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc3B0OEt3amVDam40aG9LOGxTWE5XXy11RG1nYk9qQ0FtUnlHQzRSNWF2aFBoVzJ6UUtTUjl4RVlQVDJrUEhzMTVvQkhRNG5LVVJQd3dYS3p3LVNsczdZYVRfZDFwcXpENXVmV1BPbGIwWjVVSWdBc3FYTjZkY2VGRnBEUGlyMFNs?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796099485,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump",
+   "Blue chip"
+  ],
+  "cim": "Trump's Warning To US Firms In China Amid Scrutiny Over Nvidia Chip Exports - NDTV",
+  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVVBKVGRiQm9odm5wV3ZqVERIVS1nQ296d0JfVjRkdTlkaHl5OU1VWHdMNmx6MkZ1MGNEbXcyYkhuOF9PMkYyck9QWFcybThFakoxMWhaTlY5Uk9hbXFXbDRvU1pBWk1rcEM5VXVVUHRZYjhrUHdjM2hFM1lUN1Y4b01nSU95dW1OSWtnNXVsQ054X215aWxvakFXclE2VVI5V3kxN0NsOWtZSkhoelg2bHpwVllZUUtTcEppNUJOM3EzNDNYT0RpTGhEbFA1cnFHdkZ5VGNPWjBnQm54Z2RJY3ZLONIB6wFBVV95cUxNemZPLXBJMEZjbGYtTmVBNHFya25IQ001VElQa3Y0c2w3cy1FdGlPZmRSY1JhaG5jMFdFQ1NjeWNnaFhiWGZkdHgxYTJacS11QWtyd1NsZ21xdXNJRnF4NlRfRGFvS2Vfb2YtUld6dmFNTnd3ekNOaUR6Z3pTZ3FURGdET25RTXZ3VHpEQm9uUUhoNmhLX25kMlVVdWNMNmlHV0xTMFZvV0hZSWlRd2RiVUlKM05zOEZCcW1HUGRoRFg0S0hUYmlCMktFZ0xzOFl3QlVBS0lLN0VLNnpRd18zX2tGNkdNSkFxNGxv?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796099435,
+  "forras": "Cointelegraph",
+  "temak": [
+   "Kripto"
+  ],
+  "cim": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
+  "link": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796099153,
+  "forras": "Bloomberg",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Chinese Property Stocks Soar as Traders Eye Fresh Stimulus",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-property-stocks-soar-as-traders-eye-fresh-stimulus",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796099046,
   "forras": "CoinDesk",
   "temak": [
@@ -31,6 +78,18 @@
   ],
   "cim": "Anthony Scaramucci Predicts Trump Will ‘Preemptively’ Pardon Nvidia CEO Jensen Huang: Are Crypto Bettors - Benzinga",
   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNWldNX0o4Nm5YV2pUcU1zbGtWNEZCbjM0bC0zTUk3clM1bUUyZ21nVjVRZExHQ1o4d0FjUlRqMHQybmJybF9CRkw4WGRITEVQWVJXYklOSzVBeWRhQ3FuaHMyTVAwUlNBLS0xWldrMkFoYXdDdGgtQXNtamlBYk1LQkVOQ3Vvc2JGbFIweDB4blpQbXZMdl9pNDJ1VHNJcnpTTHJiWmpFbmlublZaQ1JzczVEelJaa3ZkWTZUY0tsdzh3SEw2anpzMUZreHV2cVBiYUthOUNud3Zva1RlQVdoeGpIS3ZPOWFrYUx4Y0t3OUlvQWloNDFmV0FpZm8ta25vbjN1QVdlM2xEZw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796098800,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Trump",
+   "Kripto"
+  ],
+  "cim": "Anthony Scaramucci Predicts Trump Will ‘Preemptively’ Pardon Nvidia CEO Jensen Huang: Are Crypto Bettors Buying It? - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTFh6WVFCanZsQUI4bnJuaEdmaWtUS0sxREhQNWI3bnlIaURkeXF3UU1NZ205eGFFNFFiT2ZDNnRZYkJGNUJKUDUwRnUzbm9BSG5jVlVWSFpHMkR0cXJJSGJ4MmNpRGhyNmhVRnNFbEJLTU5pSHJqSEZXWFg1N2JsUFJYV015YVR1YWNzeERrYmJPWUFRNFBzTW9nTVdsZGtkazd3NFE3cFYtVXZzNDJQSw?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -116,6 +175,18 @@
   "eredeti": ""
  },
  {
+  "ido": 1796095878,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Kripto",
+   "Tőzsde"
+  ],
+  "cim": "When Will Bitcoin Recover? Tom Lee Says BTC Will Rally With the Nasdaq - CoinMarketCap",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPenJrOGQ5QmZXYjVBQVk2dHRkYTd3ZWJSV1B5UlItUkVPLUZjWk5ZeHJNdEhNWFJzZnd0OWFkNlpKSEVvNnU2QVpQNWFyV05sZ1NMZ0N6RC1NamxiVHlKU0o4b0h2dURwSjhSdW5qMENJdnJQbWhpTGFIZVh2Nnc0RQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796095800,
   "forras": "Trump – döntések (Google News)",
   "temak": [
@@ -168,6 +239,17 @@
   ],
   "cim": "Is Nvidia Stock A Buy Right Now Before Jensen Huang’s Testimony? - Coinpedia",
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeHQtMUJrTmhLZHZaZ2dOWUZLd29JenM3RXN2LUJXcHl4MFRuVjlSbXV5M1VEb3Z1cUM0V0hCQUlGbVVGdjN0RTFXNWhuYS1mVlhCN3Q5QmplNHBWUFEzcEVZc0pHaFdJVVFQOExDVUY4dWpsU0dLeGZjdS1FQ1c3ak1XUzJ5MzdsUXV3VGxUOVZ0QnBoLTFMdDdOeEE3c3RQZUNuWtIBqgFBVV95cUxNWEZMUE5ucnBVc3pfMEZqeVhZVjFuMU9pMllfdmdGd0lSaGdWTTVhSG1FU280eHRaZ3NaZVJjS2ZYdndpSURYMlNNZlFvZzNRLUdEZTA2MjhHaDZzVDMyR3lFSUxtRnVXYUdKZXZfUzNBNXFiTVZPS0NxeFFVRFFKcWVqdWh1MHYxSFBqZkpiQ193U3B6ZXp3ZXZyd2s3UHFIY0tWbFhKVzRzUQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796095153,
+  "forras": "Investing.com",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Air New Zealand targets $600M earnings boost amid fuel cost pressure",
+  "link": "https://www.investing.com/news/stock-market-news/air-new-zealand-targets-600m-earnings-boost-amid-fuel-cost-pressure-93CH-5057425",
   "surgos": false,
   "eredeti": ""
  },
@@ -828,85 +910,6 @@
   ],
   "cim": "Why Stock Futures Are Rising Monday: Asian Chip Rally Lifts Tech Shares - Around Prague",
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZzhMTFRaMVYxTlcybWgxUDM2T1dBV09rcXVMck9sRFFtZm1SWk8xb3RIYU51bjhoT2ZGbkgwTElkRFFpRVU3bTdhRWQ4TnN2NEQ5R2pGdWpSZ21WZVVseW1NOWw4eEluSFBzZjFlY28tVmQteERCSGVTdlE0aGVIaEliV0UyRW9ZbDhuZkhsdXBqVHd4dnlYN2lMSjFvTFpXRUZkQXZvQkw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796085673,
-  "forras": "Bloomberg Politika",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "White House Appoints Brenner as Acting FDA Commissioner",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-01/white-house-appoints-brenner-as-acting-fda-commissioner",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796085600,
-  "forras": "CNN",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Atty: judge orders release of US airman awaiting trial after protesting Trump - CNN",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdFE4UkVPQnNObVF1YWJ0eHRJTmZzQmtZMFNPT3BMQXUzZzNiLXZIdXVPX0NnaEpxYXp1RWdmVFNjWEtNWXhjeENrQmFUNzRrc1h2ZjdRVkRzYTBaZzRXR2wzUjFwdURrMUlQNDFNOHVDZThHa1o2ZEpHSDlQVFRDTjhERkEzVHRCNlVKSU85V05ka3hOSjlna1NNZ3V6dm1mQ1hDeHpaVVFLNVdHVE9mQ05EZ1M1REx1RFp3?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796085475,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Trump urges Israel to delay Iran strikes as Tehran warns of economic retaliation - KOKI FOX 23",
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOd2JINjFMMGtQVFI1ZWNDN0o2QnBGZ1Q4WFhUdkZ2N3lSS055UXRiclctdUpod2VsaFR2Y0VFbFRtdHpkZDdGSnFoTUU5UENadkQwRUxzM1Z6eEdKcmxqdF9KUFhyYVFfa2dkRENOTV9na1FRbkN2UnhuVlJGZHNjQ1lEb25Gbzh3NlJiUlU1N3AtLThZRmNBLWdlMEJfQUxpQmJ6ckQtaWtZWHpYaDZYeW80dDFYbUxfZmdQejNhcGlaaUc2bndZSHR3?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796085420,
-  "forras": "CNN",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Some Democrats embrace ‘Trump Accounts’ as many go unclaimed - CNN",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYy0xeDQ3ZjgwM1owenRsNDNkdVBEeU9fV3RGMjN2NGdkeEdxMFVfTVY3cU1JajNRUTlGdmZUSU5vNkNNbk9rX25kYXl6WktITE83VkxfcnpLazcxMW1rQVkwM05rV0llRVVhb1dVb19YUHpRcGpCdXhCVkpHa3k5ckl4WFZtRGRS?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796085189,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Asia stock market open: Wall Street's tech rally fails to inspire much cheer for now - investingLive",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMHBkQlBsaDdha1FnNEFjRkk0T0llb2p1OEpuNkFmRkRHWjBBaklZZzhwUjJKQkFpTk91clJYNnZLZk9sdnFDQ1JyTkhydFRaWFB1WXN2MGt0ZUxzWV9VbGpNcC1wOG1ZSXYwMkFfQ2ZRbGhtc2Z4aU1ZY1lYeF9ENEdOVTdCeFpva0E1a1JJOHluZVU2ZnZrY2xoZkQ1QloySjhLNlpqZ0dmbkRQTjU2R2pkNkp4Y0dx?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796085147,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Zelenskiy eyes Trump meeting after NATO commander talks - The Canberra Times",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU0JEa19qZkZaNUNjTFlucFBhdVUwWkdtOEVJbU9PY1JfQVl0bnVzQk0tdENIYkJ1clpRb0J1NUFfTmV2VlhyWW1FN0lnWlJSOVNnSlZWelNOSkZfSTJiTFFsTzFDRXZWRmhrRk9XMXlRWG5LRmhmREt4N1dONnNzYjE1Tm1OMDk1TndEVUFGQldQYWxfSzY5NlI0RG50eTBNYmpzb2d3?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796084755,
-  "forras": "Bloomberg",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump’s Keystone XL Oil Pipeline Revival Dream is Up to the US, Canada Says",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-01/trump-s-keystone-xl-oil-pipeline-revival-dream-is-up-to-the-us-canada-says",
   "surgos": false,
   "eredeti": ""
  }
