@@ -1,5 +1,86 @@
 [
  {
+  "ido": 1796123460,
+  "forras": "MarketWatch",
+  "temak": [
+   "Trump",
+   "Tőzsde"
+  ],
+  "cim": "One bank’s ‘outrageous’ 2027 bets include a Trump resignation, the S&P 500 falling into a bear market and a ban on human driving",
+  "link": "https://www.marketwatch.com/story/one-banks-outrageous-2027-bets-include-a-trump-resignation-the-s-p-500-falling-into-a-bear-market-and-a-ban-on-human-driving-0d8f4687?mod=mw_rss_topstories",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796123100,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "Wall Street Futures Edge Up as Nvidia's Huang Faces Capitol Hill Scrutiny, Marvell Earnings Loom - finance.biggo.com",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGcjE5S1ZhNklqbERBV18xTkdEYWRUNlFMYmN6RVFNZ3hVNjJJWGFKZ3ZlZTlyR1VSX1lkX2hRcWxVZUpBTHNGNVZsd1BkeTE0T3N4YWhFUWc5dWtzWEFucW15OTZOeGpyYjZIdnhaTkFaYXkyTlE?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796123071,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Intel Corporation $INTC Stock: Kentucky Retirement Systems Grows Stake - MarketBeat",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSk5oMDZDVFdMbW9DMkxmWGRfbXlSc0VZZklvdU1tTjkxWHI4V0VBSk9XS1JiMFVtRFcyR2pqMzFZNS1QMnQxelU3WGhZaDduM25NUEtsSXVYdG05RS1VV2NwWTFCeFBoaGsxYnBELUdIUFNvTEt0THNCZFRmdndfSElyR1UyTGd6U3JyYmNKczkwaGJ2dkNJVHpZYkhuSHBZUjI2VXptVjVnMlFuYmhJTzNPQWlKOFd4a2J6NzRvYUlaamdXTlBjaA?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796122858,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Watch Trump Administration Warns US Firms Over China Risks - Bloomberg.com",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95ZGtZaTVEZVFVMEt2UUV5Z1AyQ3J5VHZOMVFrdDU4NzE1dTdRdlEwQzFaVU04UzYzZy16bk5hRExZcG9rYWFQZm1zbFVKWXpZbXlkY3FRbnppVWR5YnpITGJ2cjl6dGlXQjY2VG8wMm54ZnNnTjR5cWJqRGJGX2c?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796122802,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Nvidia Stock: Is It a No-Brainer Buy at $150? - The Motley Fool",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUnB2b3VHTE5FZ2d4bS01VG0zaGoxanNhSkdacF9pTmZqNWpNSGNJbEduVUdqTG52WlUyZkZmdFI0MmRIdldKN0xtanh3R2hnbUpOUzZSaGc4WDh3TVJPZ2lieXFKZkZReHZnZV9HUnF3aTUxMWpDaG42Mm02M2xMVHBacnA1TDJtRTlxNUhR?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796122800,
+  "forras": "Bloomberg",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump’s Immigration Crackdown Poised to Shrink US Population for the First Time",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-01/trump-s-immigration-crackdown-poised-to-shrink-us-population-for-the-first-time",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796122800,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Democrats test shutdown leverage in bid to curb Trump’s Iran war - Washington Examiner",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWDZEbXNGX0J3WlVsLV9TVUd4cHZHOUxJSFRldFduTFY3Q3ZnSlNQZXhzcFAxZDF4YTVzcEF0ckhuNkFvSWQ2NzhBaVk5WjRXN0Y1N0FPejlqcDZoM3RrN1VqOEV0MWhHaldKSURlXzU0M0ZRRXBEM0FrZVY0ZExlS05nTXAzYmgyWUcxN19tNjc0bm83aVBsYmVxZ0dFMmRzLTVvZTBYemRGYmhnSWlLNFB3?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796122740,
   "forras": "Portfolio.hu",
   "temak": [
@@ -102,6 +183,19 @@
   "eredeti": ""
  },
  {
+  "ido": 1796121794,
+  "forras": "Bloomberg",
+  "temak": [
+   "Trump – háború",
+   "Trump",
+   "Tőzsde"
+  ],
+  "cim": "Trump Administration Warns US Firms Over China Risks",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-01/the-pulse-12-1-2026-video",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796121739,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -109,6 +203,17 @@
   ],
   "cim": "Nvidia Stock Premarket Today - Coinpedia",
   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tMHlHNkdsYkpoN0RUT0dqaWVkR2xHN3luRVpERzNLQ0JwZ2R3TUVpNk9uRHMtNmNWUVNRRXctUFRTSGtLR2ZrREJpajJIZkF4aXF3ajlvZjRMZnlGa2ZJU2V5ZmRIaFNOal9CUjd4azlKcXVYMEJz0gF8QVVfeXFMT1ExdXJOakNZSC1mcTNzYWc1TC1FaHFNOXV0YkFzSlJIYWxndmJzZWFnTURncXREbTI1aDA2dnNjRENCdHA3OVEyMHZLdFBxTlRTdzdickRsMkdYZ0ZyT2ZkaE9MQTRRZnlEVUVGb1Y5TERlYzNJbHdta1BNbw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796121728,
+  "forras": "CNN",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump speaks to Netanyahu’s rival for first time as Israeli leader is at risk of losing power - CNN",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWXdvZ1VoV056ZTVLbXQ5Z19QRjl6RGh1R1lDbG0zZmFMSkUtd2JUUXVTRVA1X0VvNkstSVpIQlpVeE9yVHhvUnpsWjg3dFdCODY3QnNXRXZfdFVDU0dyM0tQU1Ftdnh3V0Q4c1NiTWRLa0NJdzBzbGMtSHJvYkcwSUVteGI5X3ZqaERnV3BTalU?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -259,6 +364,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796120663,
+  "forras": "Bloomberg",
+  "temak": [
+   "Jegybank/kamat"
+  ],
+  "cim": "Lagarde Set to Take WEF Helm, US Gasoline Drops Below $3.50 Gallon",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-01/the-opening-trade-12-1-2026-video",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796120520,
   "forras": "Trump – háború (Google News)",
   "temak": [
@@ -405,6 +521,17 @@
   ],
   "cim": "Memory Selloff Gives Investors a Shot at Market’s High Flyers",
   "link": "https://www.bloomberg.com/news/articles/2026-12-01/memory-selloff-gives-investors-a-shot-at-market-s-high-flyers",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796119368,
+  "forras": "Investing.com",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "CrowdStrike stock rating reiterated by Evercore ISI after strong earnings",
+  "link": "https://www.investing.com/news/analyst-ratings/crowdstrike-stock-rating-reiterated-by-evercore-isi-after-strong-earnings-93CH-5057958",
   "surgos": false,
   "eredeti": ""
  },
@@ -781,129 +908,6 @@
   ],
   "cim": "Sporttámogatások: részletes választ adott a változásokról Pósfai Gábor",
   "link": "https://www.portfolio.hu/gazdasag/20261201/sporttamogatasok-reszletes-valaszt-adott-a-valtozasokrol-posfai-gabor-880380",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796116573,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump speaks with Israeli opposition leader Gadi Eisenkot, and other Mideast news - WTOP News",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM1FJZXFBQU5vd1FrNVVRNzVaNnd1eG1CblZCaTdkWUFpZWc2ZEJpMVdDdTg2UHE0Um5qYUhWWVp1ZGxZOW1fd2JTZ2Z4czQ4UWZHTDFXS0Jpd2Vicm11bU44TnM3ZFplYmFNaDltSUdRbm5RWWRpdVhibTNwUEIzdURnX04zN0R4Y3R6Q0pSdVl6U25rbkxjbGhVZllEbFIzNVcyYzFmdGczZlQ4RXJ3QkN1MEJZdw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796116502,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Warren Buffett's Berkshire Hathaway Holds These 2 Tech Stocks. Should You Buy Them? - The Motley Fool",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOenotV0NQdGJPN3hxY3hjT1FPb25XVHQ1Um8tXzQ5WjZrdmdPVkFSdWkzdlMxWmVlUFlHWE0wTnVYREd0U0FseWhKVUd2bzc2VWdjNnljQTRqbUJROE83YkU4cGE3RzJETDAxNnEwYU1BYW5CckJBQTU2a2hKa2stTmpDNVZLSFp1aVhlV05oME1wMm44NXRkeFVoY1dQSWRfdGJFSWlCMUcxREI0NnRIVXplcHRmODV6bUhOYURyb20?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796116500,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "AI Stock Rally Fizzles as Nasdaq Futures Erase Gains; 10-Year Treasury Yield Nears 5% - BigGo Finance",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qV3NzQUYySkgwMGFJbDNqSU9iamJJTFBzMnlvelVtV2wyNDd3dkk3Q3EwUzJpQXdpYVBhZ1hPM3dadUgtYTQ3UHJCYjFaajNOUHNUUGxUX0JHMkhkNmFmYlg3U2txWmhjU01ZQW9GV0E0bjhVTWc?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796116500,
-  "forras": "Portfolio.hu",
-  "temak": [
-   "Forex",
-   "Tőzsde"
-  ],
-  "cim": "Így kezdj bele a tőzsdei grafikonelemzésbe! - díjmentes, interaktív előadás",
-  "link": "https://www.portfolio.hu/befektetes/20261201/igy-kezdj-bele-a-tozsdei-grafikonelemzesbe-dijmentes-interaktiv-eloadas-427828",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796116440,
-  "forras": "Portfolio.hu",
-  "temak": [
-   "Jegybank/kamat"
-  ],
-  "cim": "Történelmi lépésre készül Christine Lagarde: új csúcspozícióban folytathatja a korábbi jegybankelnök",
-  "link": "https://www.portfolio.hu/gazdasag/20261201/tortenelmi-lepesre-keszul-christine-lagarde-uj-csucspozicioban-folytathatja-a-korabbi-jegybankelnok-880378",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796116344,
-  "forras": "Investing.com",
-  "temak": [
-   "Jegybank/kamat"
-  ],
-  "cim": "Euro zone inflation eases but December rate hike still likely",
-  "link": "https://www.investing.com/news/economy-news/euro-zone-inflation-eases-but-december-rate-hike-still-likely-5057846",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796116286,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Wall Street, European Markets Rise As AI Names Drive Rally - MarketForces Africa",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZVo2NERJWVY5bC1qVFh3VzZnVDhmV3JnSEVMRXdlXzhvQkM0SllqNE1SVmtOZmx0LUxEYnVwTlRtblV1YXIwcjE4WVAwQWplRTlXckZJbllHZk1aZHA0Y3dlV0tON2M0c2ZCRGl1RUoxdW13WVFZTlhteVdWandlYkFNVUZrZkVNOWh5bQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796116089,
-  "forras": "Investing.com",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "J.P. Morgan starts bullish Savills coverage on Eastdil earnings potential",
-  "link": "https://www.investing.com/news/stock-market-news/jp-morgan-starts-bullish-savills-coverage-on-eastdil-earnings-potential-5057845",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796116020,
-  "forras": "Portfolio.hu",
-  "temak": [
-   "Forex"
-  ],
-  "cim": "Uniós pénzeső: vissza nem térítendő támogatással jöhet a bérlakásprogram",
-  "link": "https://www.portfolio.hu/bank/20261201/unios-penzeso-vissza-nem-teritendo-tamogatassal-johet-a-berlakasprogram-880376",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796115962,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Trump",
-   "Blue chip"
-  ],
-  "cim": "President Donald Trump's Investment Team Dumped Home Depot in September and Purchased Shares of Nvidia on 4 Separate Occasions - The Motley Fool",
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMUxubEtZZUx4YjZYVGFwRmpoTFB3bmVnS3ZEWHRKckZwWnNtczdTa2lmS0h0a3Q4bzN3LWRRajBnTDZCRFhQd0FDRWE5OXpfZGZHeGU5NkZqNFZ3Vk9lTlFuQlVTOW5QYTBCeUN6bTRpWXJUZ0pFMXF4bVZKRUVaWXVpdFAyOW5DNmF0SDRsblNUME1yZ0hPYWtEM2JNOW1DVDh0TTJqak5pZU55enVaR0EybnQ4bExiR1VTSkVkQ1pJeDJySmVhZzJyYmNpNTVwUDcyREd0UjhCUEE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796115848,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Stock futures rise as Wall Street looks to open December on a strong footing (SPX:) - Seeking Alpha",
-  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSmRXbFhOWnZTR0NuMXdMWFdLRkNZeElxQWFJTlhJeV9OdDVFYXhXUERSeXQ1dzVvT3dlVDBabEQxYXU3LXYwN2VPLUpmSjVzYWJoSEVmRk9PT0FRRUJUZEl5ZFAtSVNGVnRKejhSS1Vud253Z1lPdnVyVEQtamxUUHU5ZEVnTlozYmJjTUEzSEJZQmllQTZ5QXdmU1hyTmJmQkdhaFFYaDhYQ2RJTlFEUkk5anZleW1uZmxBV1RILTVoWGp3SXVUcWpzMFNnaFNRa2l5RklrYjJ2dVhEOUpR?oc=5",
   "surgos": false,
   "eredeti": ""
  }
