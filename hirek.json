@@ -1,5 +1,39 @@
 [
  {
+  "ido": 1796094600,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Asian stocks rise on AI trade, bonds hold losses - The Business Times",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdXYxUGdQeGg5enZ0LUczQnhXZ21kS1ZwNm8tZzJZWHpsUDVqSS14Q18xVy02ZGdkRV9xcE5FODJTTVJPMDZmcnYzdjZfUkowZmNXNnY5QTFnQnRQaVpwbUZzUjZIejdjX0VPZDRfNHhhYWo4SVl6b0IweWg5STZUZ1haajlWUGVJZlhSMDlXOGFFLVdnaXBfMXVlU2gzd0c1VG1zaHRJNVdRcS1rckpCNm9MRmIzMk5EMndkOEVnVQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796094420,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Ex-Trump Aide Says Loophole Could Sink Trump’s Ballroom - The Daily Beast",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR3o3bEJpMkpBUDhwM2lfWTFnQVRWZURtNzNOTTI0SmJLOWtfSWxfb2k2ZmxHQXRuTkhkdWptbDNDRXBTRnpxUXVFLXlDajdrQlc3SlJ1Vjh6enlWbHZfbm1fUXBkMXE5M3puVGhFZk1SMFdFOTQyc2VYNmNaSC1HeVU4aXRpeS03T25xVQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796094000,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO - The Motley Fool",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd2RrbS1BdkVqQnA4RjNvdVRNdnRkalBOVkNnSzZGQ3QtMEotOENvOXJDajVEVFlfLUM0SlROaUppTDJVYWRCU0dYTnFmY1ZjaUJ0b3RTejhETXdMMHBCQlZCa05BSjFjVkFlWVBwYmFIZ2lRM0ZxNnpaUU5ndVRjNGhodVdkZExDemg0V213bWJVZDZwMmFfWFdNNVFyaDFabUZMVmJYNTZTeFNHYXl3ZnhaTEtSM0xDZ01odVpkNVY?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796093350,
   "forras": "S&P 500 / Nasdaq (Google News)",
   "temak": [
@@ -119,6 +153,18 @@
   ],
   "cim": "NY Times: Trump family’s ties to Nvidia draw questions and criticism - CNN",
   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82OU50Nkt6SndzYzhwaVZjTjUzd0JxcTlZLWdERzBFMGUydndSWXI2aHVZNWFsSmN3Ml9LYUtlYnlCMkxzcHVmejZ6cDg0akcwQ0FEQXlkclBFc0Racm9mcG9FQS1fbXNVaXZRYmlZLW0?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796090656,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Forex",
+   "Tőzsde"
+  ],
+  "cim": "December Seasonality: DAX Tops S&P 500, Nasdaq Lags, Health Care Is the Fittest - FOREX.com",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPakJ1aElBSVlmcUZJUTFKN1hPQ2tyUDZhaHdJU2hOYV9rTEQ3aGQ1a2NPdWF4aDVyNGk2azNDRDBGZ1lYeG5XeUdpYU5NZ29fYXZHZk5Za0c2aUtzXzJDNU5DMmNnR2Rxckp1b045OFdyTDZPLXJMN2xQdmF5clVZU0h1ZUJBWVQ5LTJFLURDazlrbXg5Ym80UzNIc0NYNWMyd2pvNlNlZzlITUQycXB3NnRwc1NIX3g5SU9tUVV5ZGVIa3BuNzI4VTRWWFFSUG_SAc8BQVVfeXFMT2pCdWhJQUlZZnFGSVExSjdYT0NrclA2YWh3SVNoTmFfa0xEN2hkNWtjT3VheGg1cjRpNmszQ0QwRmdZWHhuV3lHaWFOTWdvX2F2R2ZOWWtHNmlLc18yQzVOQzJjZ0dkcXJKdW9OOThXckw2Ty1yTDdsUHZheXJVWVNIdWVCQVlUOS0yRS1EQ2s5a214OWJvNFMzSHNDWDVjMndqbzZTZWc5SE1EMnFwdzZ0cHNTSF94OUlPbVFVeWRlSGtwbjcyOFU0VlhRUlBv?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -865,54 +911,6 @@
   ],
   "cim": "How Democrats can challenge Trump’s tariff wall - The Australian",
   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNzVqQ0toaXZpRmo3b0lXVnN3V1U5SzBMNGwzNUxWX1VkZ2h5dEo4TTR0VS1sSDR3aEZ6SnU4c0RrRmtrOHpBWEFYRWE0dFl3SHRYUzR4N1ZJME5FVE5uQzlJMTlFR2FNY3Z5OUt6ZVFMUG5scWhwZ2dUd2pvbjlJWFNBbmFIOENsZkpqX25lemZyUUYxejRFUHJqa2lwcXRCVW9rVVFIY0lQVWp4c0F5bDc5ZElQZE1qN0E5R191a1RrbXF3T1IwaV9YSVQ2azJabzVySEc1ZTk2aVU0Umw0TklMdw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796080651,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Trump cautions Israel against new Iran strikes - NewsNation",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONGEtdjFnaDlNM1FidUFOcHEwZU9KQkM0NGEyenhsUi1VdlJtZFQ5VkRuTjVvU2oyTzU0NkJEalRseWpyamVpREFMTDdROW5Sb3JETEl0Y0NkZzlydDctcXYyR1Byc1pmbzJITVNRUVRQZlN5b1NqRGJpTENGYnE2SE92UWVSTmtrTWlJSWM5bC12UkpPcTBLZGtsemMtdjcwUk9KcNIBqgFBVV95cUxOQk9JRlVZU3JFdlBmS2NiWXg5OVV1WklfdXpaRzhxcEZzcENILWkzLTlmekZuUFNDUVZFaVV5dTN5N3pEVV93d2h1T0gtWXFhSlc1eDJtQmx1ZGc1Xy0wNWFNeUF2Vi1KMlRRbXFMLXNxZ0V1ZG9lOUswRTRvQWxZT3FQOXdMcEJQQVdhRnhGVnd1bU5sd3BNZ29LUGhQTjdvNGt6MUo1cmlDZw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796080535,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "The latest from the Board of Peace, Trump's group to oversee ceasefire in Gaza - NPR",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQM1V1TTY1OC1RSm5GTzMzdF9KNm9yb1VxR3NSN0ZlTXpPd1VEZjNEclF6ODZqc1M2NW5QbkVYOXowRkVaVTV1MGhmZndENGxBeTRBdi1vNUZhd0F1dEhTc1o0MXU0SjJrVnNQWTJzT0IzM1JKOWZJcldpWFZ4WUFLRjlpUjA0UzJOZUtPbnVsNDBKYWJaaXJtWTQ3M2ZJdElBSFFaZnFaUm01aEhTNlYwZDFEZl83WlB3aHFEOHhR?oc=5",
-  "surgos": true,
-  "eredeti": ""
- },
- {
-  "ido": 1796080080,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Trump weighs next steps in war with Iran - weareiowa.com",
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMVpRZGQwM3l6Z2F3VWh3N0lrVEw3bE9CX1F0MHg1UkE0T3ROOUFBSFVwdk16Y1hqWE5LQTBrX1E5aDY2N0sxVXlta25ZaThoT0ZGYnc3Z0lmNm52TmJ3czdOZnE0NFY0R0lZbURBRE9ZcXdfcmM4aGN0elpOS05adGRVZ0x4enFzOFF2N1hsdXFvRklkTGJQNnZ2TXpwWmxJS1ZZaVl0ekpjSHdCdUpPM3RhOERpREJEbUx2cVZRdUZjRENWcEE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796080020,
-  "forras": "Wall Street Journal",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Trump Administration Issues Blunt Warning About China Commercial Ties - WSJ",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWE5abTVQRDJUVDFhdTN0blprM1pNWXd0Vlg3X0ZuVDFOdm03ZzUzaDAybHRvVEU0SGlnTWVieXBsZDZiN1dBa0dKOGMxVWZiQnViTHd5eU5xWkM4b1FYRjlhMVRXU2JPT2tuY0F1LTIxS2E5MVhsSWNfLWt2VEI3MVhrNi1TNUxtTEZUdExfeGhJMjhRYVluUUE2Ym9iUFJZTjRnWXdVdGNZWV9sc2Uw?oc=5",
   "surgos": false,
   "eredeti": ""
  }
