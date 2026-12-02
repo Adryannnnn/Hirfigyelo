@@ -1,5 +1,184 @@
 [
  {
+  "ido": 1796247660,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Kilőtt a Snowflake, milliárdos üzletet kötöttek a Microsofttal",
+  "link": "https://www.portfolio.hu/befektetes/20261202/kilott-a-snowflake-milliardos-uzletet-kotottek-a-microsofttal-880906",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796247634,
+  "forras": "Negyedéves jelentések (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Salesforce (CRM) Q3 FY2027 Earnings: Revenue of $11.6B Beats Estimates, GAAP EPS of $2.47 Tops $1.85 Forecast - GuruFocus",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeWdrcTBpQkttVXlIQnJEWjBJMjkwdGVIb0RqZTdFTktjQXk0VUZLYnFoQW1wcHYwalZqbks0TF9xN1ROSTFEcUVVcE5DaE9FeXdDYlE3eGhURlFKQXhXNkdyeWY5RmdmTG5Ya3E2V3Rra0Fmd2dJQU9iVS1mRl9yS2l0Nm1BQ3NLZmFUb0VfQXZyYUx1cU4zMnkzXzE5Y1FPRzJtZng4Y1JCUXpQWDA3MkNfMnBnYm1rWXA3d0JoUUJNNFVoSXJ3RmpYQ1ZMYXhVYnQ4aA?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796247360,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "New York Stocks Close Mixed: Dow Up 0.63% as Semiconductor Selloff Weighs on Nasdaq - finance.biggo.com",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BYVZTTWNQLXlrQTRMOHhFUEFUb3dyRVBQRUU3LWYwMnRXblFiRjh3aExKbkVUSFJnVzN2MWFPUk1QcUFGZGpnbENVX3lKU0xSbkFRYmpiQU1wWUp0cW5zY0duN2huX0dqazVqcVY3MVpERDdaTmc?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796247300,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "Futures: 3 Tech Earnings Movers; Nvidia's Huang Faces Senate Panel - Investor's Business Daily",
+  "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQjVCREhXWW9BT3A2RkVJYnlfLVptSVRMZjVFQlF5a1dVTGp2Vnh4SG81VGN3bGdmVFhWdEc2TDh6djVoOUM4ZFRVMDBscEtidExpT1BNSzJFVGtWQmxDYUFINy1JQl9sVGxLTnUtV2UtcDg4V0Y5S1daSlZWSGp2dUltZzNRR0xBd0M2bEhTdmx0em1YcUVHTFprY1FnaFR0S0tQVl9PS2V1dDd4ZWsyUHpwR01iYnhmcXZNZFBSdm9ObEU1NEJIWGlkQWtaTEZLRTF3UGxzWE80SkVZay1sUmFlMTc2Xzl3Y0NfWHhNOA?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796247287,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "U.S. stocks mixed at close of trade; Dow Jones Industrial Average up 0.63% - Investing.com",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSTNXM0xMZGplZ0hrRTYzTjV3YjN2OElUTGQtTG03WXZGUlJnMkItM1FnTzNVR3RnTlVhbzVEUlJqZ1l2STVrN3NjMDRoV2ZwY3lzX3BDQjRxZmF4ei1GanFrMzdQNFNvRUZMd2FNNFdnV2lsSi1vU1JSeDBFWnFmWTUwblFEVFhqcHZzSjhSZ2xwbzBsOHlOZlp5NUllTXpBYWo3Y185QTJ4UWZGZHl3cHZvZlB5Rng1RVNuX3NQdzNnTzN0?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796247260,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Nasdaq Snaps 3-Day Rally as Nvidia Retreats; Dow Extends Winning Streak - marketscreener.com",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUmtfcmFNLXIyMy1MQXNENjFpZ0ltc2xuMlJfbUl4Ullob3lTQ3Jtd0tlS0g5RlpHOXRUODFndjZ0RThQWWkxVTluTFp1QmtQbmRmbjZUYURtMkxxWlYxdVBaNThaaEdYM3c2eDBEbkRIR3VkSWhrcHF0cGZTUWVKbEdNTkxJdlk5amFNV01EcVJmdVdRRmlvMWFyUHVhTFE2M05DRnhVNlpoWmRQZTJWVTEyMnhMeUlESkJCOUZfSEc?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796247220,
+  "forras": "Cointelegraph",
+  "temak": [
+   "Kripto"
+  ],
+  "cim": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report",
+  "link": "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796247080,
+  "forras": "Negyedéves jelentések (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Five Below (NASDAQ:FIVE) Announces Quarterly Earnings Results, Beats Estimates By $0.35 EPS - MarketBeat",
+  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcDFOc3FFUkxWYlVXODI1eXl0TVJVTjYzdXlQWkpfX3FBV01WRjkzb0RfY0xjM3BacS1OcWJPMENiR0ZCZHcyejRjU1AxdFZzOFdKQUhWdDREc0Vva3VhSkI5VnpJSlhSeWZVdnlQVDdvM3RRb1YtaW1NU2VKLXUyWFN2Mkphb2Zpc0dpZmhIRFg1U1lEU0ZVNUlyODRhS1pOWEpvVkpKb1JkQWNsR2JNSnJQcG1jSHVpUzNqVjdfQmlPdUZVTDduZWVJNnM1Z1FwakJrNnFBU0l5WHQyQkdaU09KUQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796247021,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "Snowflake Stock Soars on Q3 Earnings, New CFO, Microsoft Collaboration - Benzinga",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOGlzZExYdjNfbEkwTkNKU0xTY0o4bzdQM1hqYnhSaEFIMWVGWURhLWQyNnBlY093OEZlaFo1VUcwRGptaDJUZmZabU01TVNiU3gxd3VxU1dUMlhsdmZpSEV6Zkdrb1hZNHh4b1lybm1oUGtVMmNLTE1DVl9yTjhteEhqZkdVUWFNZUxjUDRfd2hOMWpBNVVCTWpnZjdRYmEwQkRqOEVtNE9XX2lrbDJJcG1yZTI0YjllWFdhMFJQUHVkRWM?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796247000,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "U.S. shares mixed at close of trade; Dow Jones Industrial Average up 0.63% - Investing.com UK",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY2M4d0MxcG5tUlZyY3pQTWRxWjNBN2o2bFhtSjlNVzRHejZPcE9rY2k5NllEOEp5V3IxTk4wMnBNdU1SaWptMy1UYTlDWU1LZVcwVDJYLWdSTDBTcHY1TFJrRldyRVVtdWlFOHlLMno4eXBDOHhLeHNrOHRfSzFmTi1FZXU1VFB0dElqMWFUQ1BuVTVzNTJwSG5RbmItcTdIYzFMNVFITFBzblJlZFhfd0dkdU5BbmI5XzNUVDE5dENic28?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796246940,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Hiába a jó gyorsjelentés, beszakadt az amerikai szoftveróriás részvénye",
+  "link": "https://www.portfolio.hu/befektetes/20261202/hiaba-a-jo-gyorsjelentes-beszakadt-az-amerikai-szoftverorias-reszvenye-880904",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796246926,
+  "forras": "Negyedéves jelentések (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Phreesia Posts $129.1 Million Q3 Revenue as GAAP EPS Misses Estimates - www.tokenpost.com",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtdXFlZFpKeVJxSUR6Q1hTNlNfX3VsZFotdFVaejNnNndIQmN3bkZSMERCRWJPXzdUVlBqMDJ3VlVZTkNiLWNBbFRVU1ByYmx2SWVZM2cxWkk?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796246908,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "S&P 500 Futures Hold Near 7,400 as Nvidia Slides and Snowflake Beats Expectations - BBN Times",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMzJyMGNtMmEtQTM2WlpzSG9WbkhYNEJmcEdaQ1lZOVhPQVJoV1kxU05Ja1dCOXkzRHJiQjhfdDRqNWd3TVdSN1p4SFAwZzBjR21hNF9FUk51YVVIYVZkYWpLWXQtbnBSZjd2YWFpT1pPc0NlYWx6YjZhTk4zVUU3S24yQjJkbmlNNzhncmhKRkwzclJZb2d3T3pGcXpRN2ZhUktwU1ZoZ2piNmU0MXpnQ3hB?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796246889,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Social Security Administration Benefit Chart: Trump signs new 62-70 terms - شبكة تواصل الإخبارية",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iSWlGRUlpSjVHYXZFb2xoS2k1dUJiNmdoWUFBdmlUMHZuSFdlQzVyWG9FYkdXZWhCbk9sMmk0OFRLMlhMTDMzbzZFSUdudU5OUlcw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796246784,
+  "forras": "Bloomberg",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Brazil’s Patria Buys UnitedHealth Assets in $1 Billion Deal",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-02/brazil-s-patria-buys-unitedhealth-assets-in-1-billion-deal",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796246605,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check - The Herald Journal",
+  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOQ1JmSVA4ZzdMajJqTkR5azk5OHY2YVpBVUNXaXB2QUJnTEZOdXBGNExCd2ZRS1BwWjhXaGFDY1pmMFJFTV9XM0RZaTQzNXpkd2FmOXhyNHQ3NzlUVlUyTjRuQkx6X1FfX2VLZkpiYlBLaWthYnBtOWV2eDZtWFI1V0ZKTW9jVTBRWWU2Nl9zb1hjaHRJa2p6VDlvSGZlZjZmX1NESzJkRjFNanlwbHZjc0YtTjM2N0YxdEFJc0R5QU5xYWFvYjlPM0x0RFhvM0NjRHFkNUVjUTBrOTc5MFA4MDVXazd1WXNRbHd0SE9KOUtGX0dQUXhB?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796246465,
   "forras": "S&P 500 / Nasdaq (Google News)",
   "temak": [
@@ -8,6 +187,17 @@
   ],
   "cim": "Dow Rises 300 Points, Nasdaq Ends Three-Day Rally; Tech Stocks Under Pressure, Nvidia Falls 3% - TradingKey",
   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSGxSOE9VeHhodlRHbmQ5SVdCSEt4ZWhVS1lMNUJOMHBnZG03MFRkQmxENGQ1eVQ1MmVScmU5T3A1Z3M3NVhEQWpXaUphb3I1TGwwN0cxUUZXWUdUSjd2NUplSkVpY3N0Q1hqZUgzOTFvU0dCa295UTUydmNQeEZXRm15Z2Zma1lGZlBvNmoyT2RVN1N5ckxUY3N0RXVSX09jYXZ6bzFpbW5JblVZSXpQc2pGUmhVSlU2R0YwSDRGQm5HZjVuQkEzYi14QlFtUWc?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796246305,
+  "forras": "Negyedéves jelentések (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Snowflake Posts $0.57 Non-GAAP EPS as Revenue Beats Estimates - www.tokenpost.com",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rSDR2MVhpSlBWclh6QW1KSmE1VkJ6LXZxNEdJYUhlbHNjVy1Rb3UwS0l5V3Z4bzZTdjZZUlo0TXNtU2NWN1FhU0d1aVFYcnBKM0IxRUFkUnM?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -108,6 +298,17 @@
   ],
   "cim": "Trump declares Syria eligible for US military assistance - Türkiye Today",
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMzc3V1BsZWFOaTZDUDB0WGlQZmNKY1RjaTRTcmxvUllsM0ZjSm5KVmwxbHRfVkxlMjM2TjdVYUwtbFJNZW02SnVpUmJRTFVEOE5mY2I0ZW4xSm5yZmVHWUtOUnh1dXB3Z2ZIaTktRTVCZUZUdXdwTnc1eGRJMndCVDhMYzluMFozTWtHSGhOX2ZDYTR3RUtOVHVKbWtNbG5JSVE?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796245736,
+  "forras": "Negyedéves jelentések (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Five Below’s Q3 Non-GAAP EPS Beats Estimates by 34 Cents - www.tokenpost.com",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tdGlvSXdnM3czaWl4T0NkNkdfaVExRGhDMjNDUGt1ZGhQTzZJT0FmYUJBRmdhSURsWnAyX25GOXc2NjNHQ3Q5RXNtZGFoQnk2X0ZBZnl1VlA?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -701,209 +902,6 @@
   ],
   "cim": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
   "link": "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796240940,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Lawmakers question Nvidia CEO on China ties as Trump defends tech leader - KCTV",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONGQ5NE1RNWoxRDNGR1JrNDQtWGxNQ0FVVXM2QlJyS09mX2xSRDNTVjZhYldqTnExdWo3WXJ5UWxGQUlFRGtQZXhCTV9rRHJhcnkzM09VbjJkN0QxNTVrc0RPTDFwLW93b2QyMnpFLTdBY1E0RDBiaVV0VUFJQ3FaNDRWMm5qMmdGYmtpT2hQc1BQOHBEajNZbUZoRm1VbnRYM0t6b0NKYW1xQQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796240881,
-  "forras": "CoinDesk",
-  "temak": [
-   "Kripto"
-  ],
-  "cim": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
-  "link": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796240796,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump Denounces Decision to Remove John Wayne’s Name from Airport Over Racist Comments - شبكة تواصل الإخبارية",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXWFVmMTF5cUhSNWVNeWNRS1BzSllzTmNqLUw5XzZpdkV1SDhEZktGRXBab2h1dnYwOEs2Sk5NbHBnR2h5a19Mc1pCcXlOUFo3UzlB?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796240794,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Kripto"
-  ],
-  "cim": "Warren Buffett’s children could leave Berkshire in governance quagmire - Protos | Informed crypto news",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQUFZY0tEWUptcFdjMnZoWXhkMndKTnJfWHZrQjdOWjVySjZucG0tSS0xZjExVjdDbkc0NTFvUHA5eUNYSlRpYVQ0STluUmgtUjBqQ3RQd29sTUViZnBzZzlJZGY1aTM5Y20zNUF5WTk5NUhsZzMySzI1Wkp4ekhjaHlJQmhBNVQ5ajduT0ZlUlBTbTA?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796240737,
-  "forras": "Bloomberg Politika",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Rep. Hill Wants to Know How Advanced Nvidia AI Chips Got to China",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-02/rep-hill-wants-to-know-how-nvidia-chips-got-to-china-video",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796240547,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "F-35 fighter jets: Donald Trump says this Asian power will ditch its russian missiles so it can buy them from the United States - El Cronista",
-  "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOOGhZNWMtNUJPSkdQWHhSYVktVTZhMFdjVThBeFF0Vk8zTUJnS1BUTnlBUy1jUm0wTTBhSEJFUjBFa2NTZHRxT2ZCT0E0TnJfMzJMaDFIaVFGWGlVbXUxc2cxZUdMTFY4cTVNYkowZmpvVld2b3BCTzlzcDM5Y0hBNi1ETkNjUkFpbHJ0Q0dnRmgycGRvUmdZUXRkR01PY0VydnY5aG5ySG1SdU9uYWppUnJIX01pTTBoclh4RzBvdTNBS1A0QzZDS2VaZVFfYmQ5TnhaWnYyS3oyUk1GTURoc2xpOU1tNUItVENvdmc1d1U4NXM?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796240385,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump",
-   "Világgazdaság"
-  ],
-  "cim": "donald trump canada tariff negotiations eye Dec. 14 deal - JournalArta",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcVJfRWQzQnVCQi1lamJEVjlWejQ2MExpUTU5Y09DRlJnazFqd3hwUDA5UVF0SjFJcGlaYldOdEtCWlFjbWFLcm51X0Y2ZnctNG9VZTdOUjR0aFZtY25HSHdJeFc2OElxb1R2YWQ4Nm9ncGlLaWRpZVNjZGVMUkxLbGF3MEJFaDJFZGN1UFlITVZaSkN4VE5wTUNKQlZ6OERPZmRzaG9n?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796240351,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "Micron: A P/E Of 4x And Strong Guidance Make It A Strong Buy (NASDAQ:MU) - Seeking Alpha",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdDJ5Mlp5clF6X0pNUXp4cE5uOGNWc0xadVlmajA0LTdFNnZMX3lVbXE4MjdNV0JCV05wN01iNnROSEx5aXBrN0RQcnRzRkppU0Q2U3g2V1hRbWl5djM3TTY1WFkzTDFEZXBBaXVjVmQ1RGhldTN1enAzeWhJbGFhbnp5U3dVenZDMTd6U2czMlJlTDRES2pjLUdha0hRR0lE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796240227,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "AMZN Stock Alert: What to Know as Amazon Lays Off Hundreds More Workers - Barchart.com",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZTU4bUlWSzZvRDdxM19UVGU0VnF3WUVUR2I0a3NiNmt6cE5ZaFhlZTBBTmpoSXZhLXZCemFjMWIxMjcyODJyM1M4V0dwQmlKdGhCTXZoejZ3MVU0MWVkWUstUGo0aHhSWEk4bTN3aG51MzdwY18zWWxmcllwWW9hcEtTenJKSkF3TUdrWFYyaUFha2RXdy1yUTQ2QXpqc3FSeGRtY3I2azlZeFNuVFBNdzk0aG4?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796240186,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "A SpaceX-Tesla Merger Could Be Coming Soon. Here Are the 2 Biggest Hurdles Standing in Its Way - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVVZOMWFISFFDbFppTFVXVEVQandyLTE1Y29ZZFktcm5HWk9jTEV1LTJDVHZ1ZGJqZmpzYm9zaVEzUzBONkJTS1hhc3d4Mm1DaXc1ek41aVk2bUxWcjlwUy04dTRiRms2VUR2SUVmM1I1eng2dkRUZ1RXYUl0Ml9PQnoxdlNSelFTTjhsZ1o4ZXJzZllzcVBDUm1GZkZtQQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796240168,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump Faces Epstein Test After Senate Votes to Release Files - The Daily Beast",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSktDZjlaZUxVNnJWRHcwYlRSaTVkWGNTZkp1eUU2S1lPT255R3paS3pYdTBZcURvZE5CV3RjTjk1b2hoU0NxeVBOMHYtZ1FJckl5dG9hcmQ1TVp0TGR2OEk0QnkzalZ1MWJKeHJMTnpEc0hXNmhhaTYtTW1sbm5UdmZXUlRpOThFeS16bnl6UHY4Mlhh?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796239990,
-  "forras": "Investing.com",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Latin American stocks fall for second day, led by Brazil",
-  "link": "https://www.investing.com/news/stock-market-news/latin-american-stocks-fall-for-second-day-led-by-brazil-93CH-5062453",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796239980,
-  "forras": "Trump – beszéd (magyarul)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Külföld - Az optimizmus csak látszat: Peking már a Donald Trump utáni időszakra készül - Index.hu",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeHluNlRITFo2S29aeGhfWGJjY09pU2FqQ0ZwWU1BczFhWGxhNE42WUpGSXpkMkNjMjJSTWFHZDBxXzZwZGNqV1AycUM4LWJ1dFp3TnltemQ5NF9jTXFDbzViWFg2Z1J6a1IzVWJlS0xWam9RV2htLUEwb3U2T0Z2TkEyNDFfbjU0NG53b1lVUXFkdXltdHFrRk5FbGFXdw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796239920,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "QuidelOrtho (NASDAQ:QDEL) and CareDx (NASDAQ:CDNA) Head a Rally in Diagnostics and Digital Health Shares - kalkine.ca",
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLVYyeV81Yjc3VVF5VjhUWmFtbVJqdVd1bGQ0bll5dUhUaEN0M2RTYnNIenpFaUJPb2tlQmNQcndsbWxiWjExcmZ5WDlLMU5nd0tHSkNtaE1UV1RJY25SMzRXbnFFTE80OEh3bVFPcnpHM2Q5cFhhYUhYT012U0pyU3pPWWZ0ZGhFYmZsYXFOTVJxYV9RQlVGNHN0NnoxTk4zQ2pOVUd5cVctdDMzQUhVUDRIWGEzNDVFakkydm5iX2JDb0gyLUoweW5LZVhWdVJ0?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796239920,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "What AXT (NASDAQ:AXTI) Shareholders Should Note as Tongmei Funding and a $73.4 Million Record Quarter Meet a 6% Drop - kalkine.ca",
-  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaGFFMEVBa2xqempjekd0aXRQWl9KNUY2VXlTQjJiZC13dllwdWs4dThVT3lqSlZTR1V2N0E1dVdMaWdUeDVYbi1GejdEWUlYQUVYWk11SVZ4ajNYa0I2YURzSGc3Nzh3dFZSb3Q4QUJRSi1acVJPWnJPRDg5MWlKV2VTbVJFMWs1b2dZWXVzQU5aei1TWHFzZ3RWamhseVQybUZPel9FVWdWVnhTSDFJaFVNUU1Hcm91bmRQLTlYNEgxLWRxcVExVmdScHlNZFpNMjNDY0V6Y3dpa0ptbUE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796239920,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Bending Spoons (NASDAQ:BSP) Falls 7% as a $1.3 Billion Private Placement Heads Toward a Fourth-Quarter Close - kalkine.ca",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORHJGMnl6NnFXVk5jRExveE13OXhBaDNKSjNpQmlBdWNLOUFock1xWTVWRFhUU1N2a2VQc0xhdk02MFVFbEhJeDFXMTlyNFh3VDVrSVR6UUJzYWRfSlRkRTgyVnc4WnNkbm1LTTA4THpXXzNqdkYyTVFEWEtPSHBRcFA2T1N2cnYyVjcxRXlXX3hveTZTT0g2M2hta0YxZnFUT25HVFdQZi1aTmQ2c1NiU0hCMTNzU0ZZMUpWSVJjb3daekZkWV9qemRhRS1ENlc3SURj?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796239920,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Wednesday Piper Sandler Fireside Chat Puts Crescent Biopharma (NASDAQ:CBIO) in Focus as Shares Rally 16% - kalkine.ca",
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObmhjd0Ixd3h3c2t2MnFDc3FaTVM0aElUdjVzU1NoVHM2aGhCZmpWejN1elI1RnpPMkVabHBnRUNDYW04VndzWkdjcTdQVkRveC01TWllNVZiYjdiRDQ3eEN0QmViMV92VVZlODloLW5wZFBKZG1zQ0hXOHlkSHcwY2tZUEZsUFQtMjdlQ1pWRXdjMDlLaTR2aVhfUWVaNlN5R1RQbFIzdXR5TTA3SmVFMWxaZVJSQU41Vk5Tb2ZzV2lhOGJHeVZOU2JjeFNmd2t5?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796239902,
-  "forras": "Bloomberg",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Nasdaq CEO: What Investors Can Expect From 24-Hour Trading",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-02/nasdaq-what-investors-can-expect-from-24-hour-trading-video",
   "surgos": false,
   "eredeti": ""
  }
