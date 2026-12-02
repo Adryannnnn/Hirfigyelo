@@ -1,5 +1,51 @@
 [
  {
+  "ido": 1796197980,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Tőzsde",
+   "Jegybank/kamat"
+  ],
+  "cim": "Lazít a Fed: heteken belül fellélegezhetnek a bankok",
+  "link": "https://www.portfolio.hu/bank/20261202/lazit-a-fed-heteken-belul-fellelegezhetnek-a-bankok-880670",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796197228,
+  "forras": "Bloomberg",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Softbank, BAT Headline $1.5 Billion Equity Deal Boom in India",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-02/softbank-bat-headline-1-5-billion-equity-deal-boom-in-india",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796197200,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Jegybank/kamat"
+  ],
+  "cim": "ES: S&P 500 Futures Slip After Three-Day Rally as Fed Rate Hike Fears Resurface - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUkFhcF9VMWhSMnJEWUNwTHdON2RIRUlPSVVFUkRHMFVsNDFQdUNuZ1VURnNUdF9MRXZZYnJoT05KQi0zNEVkbzUwd3ZhcWliSko2V0F1SGNsMk5OMTdXLTQydnBaSGNOMTl0ZFd0VlRHNjlFWDh5amNjZHRfSVNzOW90a1lKdklNVGhYcWlHQVFmTVBMTEp5cEMxeGJjQ08waThEcV80dnhhcEhLLXB1dGllcDJ3V3pFaXQwMENFc3paUV9GUnlQMUxZN3UwWFc1LXNiWk1Udw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796197140,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "A milánói tőzsdére készül egy magyar cég",
+  "link": "https://www.portfolio.hu/uzlet/20261202/a-milanoi-tozsdere-keszul-egy-magyar-ceg-880664",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796197140,
   "forras": "Portfolio.hu",
   "temak": [
@@ -137,6 +183,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796195460,
+  "forras": "Negyedéves jelentések (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "UK's Hollywood Bowl Group FY revenue slightly misses estimates on weather impact - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTzg4M2hPTDRsYmdlR1lWSWJOd1JyOGJwS01fRGwzNjN1OGEtRW56Wm5PVks0eUVHUllKRVZ3QWZOWGdjdjBVVE9DanFJM19iNVJReHE1RGtqOUlaMlhjSVIwOHIyZmdiSXcwVnVidXpSWDc1M3ZkR1hXTFZabzRpamZqT25TeEZjRV9DWVdnUS1kZWtRU0kxaTdXNnpDd0R2b205WHFOd2ZuRmp4SFdMYWlRRm1QLUtfMENpTi1DZHJZVlR1WHRtaHZaNlVZU3h0YndLSXZzSEIwVTliV1BETmw5ZkM?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796195433,
   "forras": "Blue chip 2 (Google News)",
   "temak": [
@@ -258,6 +315,28 @@
   ],
   "cim": "Szerda reggeli túlélőcsomag: időjárás, hírek, árfolyamok, névnap (2026. december 2.) - Pénzcentrum",
   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdHdZWExfMUNmRGhQVTJYWFZKaEUxQjlSb192ajBndXVpMW05dHVncGdHS3hoWHNLMlloV0E4WlhIWlV6d2hhV0JKR3FRYXBfWUJ3cS1FQm1HS3BtdTd6RkdpOXp2ZXZ1LWV5NVl3b3BCVWhPZkFyakNRVDF1TXhodjRyRGc1SzFKSldZd0pvaVpKNXdjNTJObS1rb01RUkQyNXNTSm1aYXY0ak1ueklELUVBWHh6eGdoa0tzSy1tX0tOd041T2ZiazN6Yw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796193917,
+  "forras": "Investing.com",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Earnings call transcript: Fubon Financial posts record 9M26 profit in q3 2026",
+  "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-fubon-financial-posts-record-9m26-profit-in-q3-2026-93CH-5060529",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796193617,
+  "forras": "Investing.com",
+  "temak": [
+   "Jegybank/kamat"
+  ],
+  "cim": "Swiss CPI drops 0.3% in November, annual inflation at 1.4%",
+  "link": "https://www.investing.com/news/economic-indicators/swiss-cpi-drops-03-in-november-annual-inflation-at-14-93CH-5060521",
   "surgos": false,
   "eredeti": ""
  },
@@ -450,6 +529,17 @@
   ],
   "cim": "Trump ends decades-old US restrictions on Azerbaijan - Armenpress",
   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSLUg5RmlmYzdSellldFRHR0JiUmFGNVRodVBQV0xCOWZ5OW5rMTI4Q0hYODM0TzRKcVM5SkJ4T0NEb216WFVVQ1JYUnpGUHlVQ0HSAVdBVV95cUxNNE9IUE9fYkpCSU9aMHBzdXJrcWdrMHVyNlEzamxETlBXRm1LVC1QY3VBVnVYTVJ2X1hrRUtxa0QyU2pSMG54SzNfa1U0Sm5fVi1sRTQ2b00?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796190300,
+  "forras": "Reuters",
+  "temak": [
+   "Jegybank/kamat"
+  ],
+  "cim": "Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar - Reuters",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWWFQMmNPWjNacU16TzdJMDZCcUtSV25NQW9IVXhkS0tkM0x5Tk9DZUFiY2FHYVdHN1RES2N1TWpRYWtNWUVWM1BiRWZaQnhDdnpXRVpWSU4ycm5iYnZkc29CQlZnc1BSNDRlTUVlaEN1NDRSakdrcUxTWWUydHdST25qbmtMazZ3THhMUUV0ejZYUE00SS1GMlVyY3NFRU51Q0RudXFIYk9GR3BFNmdVT0ZEenZnZmZRVmV2WlpsUQ?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -816,96 +906,6 @@
   ],
   "cim": "Trump backs Baghdad’s oil smuggling crackdown, Iran continues oil exports to Iraq - Iran International",
   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2WF9hQnV5MTNmcDRpUkhyWGJzUEd6MjZvRkI3V2xSeDF2bU1sSF9qaFVIZDJpRnJiZjlGTzN2ZGNXQjJjalk4T1J5dTZidUh5OGc?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796186820,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Trump",
-   "Blue chip"
-  ],
-  "cim": "Is Nvidia Stock a Buy as the White House Reportedly Eyes a Stake in the Company? - The Motley Fool",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTllJZE52XzJla3IwQ2xodWQwOHVPNktkdjFlRlp6LVliYzBrbVc3Qk1XWkZPVms3aWZnVXBEb3hPSjlZdjc1LV82NENkQ3g3b1p3UTBIdVhZWVA5b2tWWHZDaFl1RExaS1d6Yi16SmlCMzRKVUpHb0lsWjR1cTVPOG5UbDBILVRyLW84bWp5bUtEOGU5eVZocGV4cG41MXd1VU5zQzV6MGpxOW9MN1hremZKSGlibmliWTUzcG5kNA?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796186675,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal - Al Jazeera",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeHUyVllkYVJxRDlZSDZwVmZPbTBjZEpIOHlQdk5oU29wTDJBejBINHpLWEFKenczbWp3cHlZblVGSGVQdEd0YzVwM2VZN2Q5MHZWUU5jN18yM2YyS0YwMzNaOWZ6R2kxSFYxdG9hcWsyV1F1Y2Vxd0RzM2JNNGtTdjZ5SG1kUUM0TFVMNW5RNm1ESzdUOHFJajc0SGZBREtCeTZUR1lwTHVISlYzRmlQRkpJc9IBuAFBVV95cUxOOUl3UDlfaXNQdlZPTFpVQjFjbzhsTHI4U25xVUJseUxKWVpsUnNnMkc2WHN2MjdlLVY5TUlLUlZPVWpxNWZGa3prWVlhZzVFdjlhVW9WMmp6TC1DUnBtSjU3d05hakEwTUw0OWVkdGJuUy1oUnNBTnpwY0o5bldpZHdUU05yaEFJZTE0WUtWOFYyMm9acDdINHpfclozU3pFdWNXclgtRml1ekw5MFpGa0o5RjZjTGNI?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796186353,
-  "forras": "CoinDesk",
-  "temak": [
-   "Kripto"
-  ],
-  "cim": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
-  "link": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796186281,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Will Berkshire Hathaway pay a dividend now that Warren Buffett has died? Nothing has changed yet - Nacionale",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZk5xTWd0clAyZkhSVG1fSWhCUHRxRGxXdWtLRmZEMXhLTG9oNUFBRldNZFF0RjFySWw4QkxMNnJ6Zm1yd2EyWWoyclh6N1pVbHNBYTFsQWYzaWc3T1ktN09pLXBrVjdXMUxtcm5iMmFsbUpUZk5vT1ZsdVdQRmVPbGFYLVY4enl6WU5OVEljOTVzb0hMaVplNllRX0lOUU9DaTl1eWxSVzd1S3Y1NklWTGxB?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796186160,
-  "forras": "Trump – beszéd (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "President Trump vows to ‘clean up Fairfax County,’ but local leaders say crime is down - WUSA9",
-  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOV19zbGl6U1NEZkt6aWc3ZjFocHpiUzEyNUJGbUtPQ3JjUVhQZHd6YmgxR0NXajBjUDdoYmhfNUpBRl9qcko0eTQ4NWpyQmFhMGtfVUV1bmFqaVN1M3ZPOTlVaU5XUE9YZHdvR1FfbDFDY2U0NTZQdGh4VGRVenFqelRzVDV1MVJ3YXdjUXlVdHk0SGFwTnY1cC1Dc2NCS0J4cHhoWDVIbmVqcmJqX1huX2N1enVIUEJrVXJGT0hDSzBDakFDZTJ1R3JlWDJMYmYyUUNKejlOWWhLNGc0LWRtR2U0Y1lJWVVPM0tUUlpoQ2otYlpFZkUw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796186103,
-  "forras": "Investing.com",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Australia stocks higher at close of trade; S&P/ASX 200 up 0.75%",
-  "link": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-075-5060378",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796186040,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "NOK Stock Kicks Off December With A Pop — Nokia, Nvidia Push AI-RAN Forward With Real-World Physical AI Trials - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNRmNZY1h2TTVIR09jSXYxTU9wT2N0UEFmQjZNdmZkcXE3QnJLbnlzWjZHUkJ4N3p4eU9ZYzRuRG1Xa0FWRzU3TFRQb2ZDSEphdkVaZmI4ZndrZm9IZDZ1VzdGOU5BOFJpYTRfV0FOSE81b0R5TnJScVB0UkpMWjRtLV8zT2ZvWWZQelVPS2VkODZuTXEwVmNZS2NucTAzYkpzRlRmQW55MU5aQkhWcVdLRkdVOVJIVGFoT29Kck1XTEhta1hiY1pBQTR2WUV6MVVYenhaTWxZS1BIN3g0M3Q0bThXRl9Ga0lIdWhLX1ZrMG12NmFrQk41NlU2S00?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796186023,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump Signs Law to Clarify Social Security Claiming Ages - bsinews.id",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51RXhWX0ZXWE9HWU9VS092T0hXVHJUeVMydlFaUzBFR2EyNFlCVFVWMzRGeDFtMlRPQ2dabXdHcUF2ZGlBRnhqN2dSdExQek51TUktaUpiM3ZZUWszUXNEY2F4Q1Q4bk0?oc=5",
   "surgos": false,
   "eredeti": ""
  }
