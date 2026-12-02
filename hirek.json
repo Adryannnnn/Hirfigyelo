@@ -1,5 +1,84 @@
 [
  {
+  "ido": 1796197140,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "A milánói tőzsdére készül egy magyar tőzsdei cég",
+  "link": "https://www.portfolio.hu/uzlet/20261202/a-milanoi-tozsdere-keszul-egy-magyar-tozsdei-ceg-880664",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796197122,
+  "forras": "Bloomberg",
+  "temak": [
+   "Forex"
+  ],
+  "cim": "Sterling Under Pressure Against Strong US Dollar",
+  "link": "https://www.bloomberg.com/news/newsletters/2026-12-02/sterling-under-pressure-against-strong-us-dollar",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796197020,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Forex",
+   "Jegybank/kamat"
+  ],
+  "cim": "Megakadt a forint menetelése, egy dologra figyelnek a piacok",
+  "link": "https://www.portfolio.hu/deviza/20261202/megakadt-a-forint-menetelese-egy-dologra-figyelnek-a-piacok-880660",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796196692,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Nasdaq futures fall over 1% as heightened scrutiny of Nvidia casts doubt on AI trade - Moneycontrol.com",
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYXBnLW1oRXNqaVRFNnE1b2NidXRnS2pLOXM3ME04ekhQV3U1TTQ0cnRrQmR6WGxXZzE0SFdnRGxsZHo3bEktMmxVVDZ4NWVmQ3U5Y293WDhadDBWdkRhLW1mZG9fNHFXRFZHQ0JYVnd2RzlxTTllRllIU0p4eUdnQTNWMFNSMXlXR1EyR3FYV1g1bGhZQWVaMVg2ZmhFMGR5blRkZFZYaEU1VmJvSGUtcVZJSldXbFBGdjFybTg2VE15UVZQMzlOVmxqbHR5STk1c1BJNEE1M0p2cl9ielFlMzJR?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796196650,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Trump Says US Is No Longer Seeking an Agreement With Iran - News of Bahrain",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOG9vQV9sLW5aTDE5cTdyQjJ1RUUtYWIzM2gzTTJURVctRWhtNUVpejJQZEJSTTIxX0MwYjlsbzBuOVFqdjRwSG1aTUxQR0paV0tJZTRlNnRxb0VKUHdUbzVYZnFOUlROUXRpNGc2R0tmaG5ZTHZfWUFra1VnZzBfd3BMa2JpSmxSdmN5UGw2Q1cxTkI3Y0wzb1BqNENaZVE?oc=5",
+  "surgos": true,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796196602,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Should You Buy Nvidia Stock as CEO Jensen Huang Testifies Before Congress? - The Motley Fool",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUHVsR3l4bEVPamxjM3ppUmZiRVhCY3luVm94N2xSeUUwRnVGMkxkLW40TE1Nam9BczA5VFlUUGQ1OE0zQjRVZ0ltUEw1Z3l2Ul9EX0o0ZGVYakxocDVSRWhJUFl0Sk1KNExneWRuVzdOQ3FiOEdvMUJyOWMxb2pDN0NSb3JFVGlVcXJISTlDVXhfYjhLSU44SlkwSjVQdGFBSlUwbGJVYUIyaHJDdENoU3hnejN3N1k?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796196600,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "RB Global stock initiated at Overweight by JPMorgan with $120 price target - Investing.com UK",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZE8xcDNpMFN3ZFYzTXFZUHIwY2pGMVVRVmR4aGdVSWsxTW9jT0NkNzV2YWlqTEZWUUlIWi1RampHZnk2R2FNRS16ZlJNLXVsckhWYXZaQm51OHM0YU9FWnNSZDI1eC1DYmhMMlFKOUpvUU01cDBUMC1BcHktTk5RTUw4MzhqTTYwTW1semV0YmlacVRWQXRaeVh4UHlmdUZ4bEFxVlhKaVZNZVdMQWw2TFFudXFlTHp2VGF1bXl6X3RIVTVnUnNSMTRrdy02QTQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796196155,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -31,6 +110,17 @@
   ],
   "cim": "AMD (AMD.US) AI business growth is poised to exceed Wall Street expectations! Dual momentum in CPU and GPU segments suggests earnings potential may be underestimated. - Moomoo",
   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRDJxNWN6Q1VXNW1ZT2s1amZDWFBHN0x1ZUg1VndfMUJJNU1ndmw4cTlIaW9pU3k0RGpvcmtQUzlObUFDemFEeFFUSHFUeVMwRnBMZHZhbXdBRC1MMFUwMnlMR3VPODVlYTJnMU16bzRrYWxTM2lkQnJIUkVWcmFSQnVNOTlSVENYSmJ0VU4zUFd2OWVjYUd1dXlGMXVhUQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796195836,
+  "forras": "Bloomberg",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Stock Bulls Look Wary of Betting 2026 Gains on Year-End Rally",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-02/bulls-look-wary-of-betting-gains-on-year-end-rally-taking-stock",
   "surgos": false,
   "eredeti": ""
  },
@@ -371,6 +461,18 @@
   ],
   "cim": "Will Berkshire Hathaway split its stock now that Warren Buffett has died? No split announced - Nacionale",
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTXBZZ183NjR1dEpDaFF3bHNkNjhveTJyQzBscVU4VUFzYXRhSmFJMERJT0NGMjFtNWpCb0xOYjhybVN3YVh2N2ZLakdvN3doYUxrZEVwQXFwNWtQM2Z0QTJMbmc0UUxXT01NUVhsT29QbTR4bzYzdTJhUFdhZVB6ZGxhekxiQzNpNFByM2hMc0RnczY0OHJzMjN1SFp2U01UU1UydXhUemdOZ3ZIZEN1T3BfT2lIZklwVWtz?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796190051,
+  "forras": "Negyedéves jelentések (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "Palantir Q3FY26 Results: Revenue beats estimates, analysts raise targets - scanx.trade",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbVhfbDVYSWlPai15dHVhTDVTaXMwVVJWbWFCVWpqbDA4M2s4UTJxTmFTYWFKbm1mYnFISmZ1dzgwdWpKYXQxMkdrLTVpQmNHcFAydWh4eGFkNmlLQ0NUWDlYZUdqY3p3RkpPN0E5cVRRNUw0aHpfYUhuU0dfMDhQTDBNRFVsZ1djNU14UWRpemlQQWFRTmpoa0VGelZ5ZEZlNmRfdDlJMGk0a19kSUktX0RXOA?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -804,106 +906,6 @@
   ],
   "cim": "Trump Signs Law to Clarify Social Security Claiming Ages - bsinews.id",
   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51RXhWX0ZXWE9HWU9VS092T0hXVHJUeVMydlFaUzBFR2EyNFlCVFVWMzRGeDFtMlRPQ2dabXdHcUF2ZGlBRnhqN2dSdExQek51TUktaUpiM3ZZUWszUXNEY2F4Q1Q4bk0?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796185980,
-  "forras": "Wall Street Journal",
-  "temak": [
-   "Forex"
-  ],
-  "cim": "Yen Crumbles Past 160, Putting Markets on Intervention Watch - WSJ",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMEFaZi1VMmd4ZGZ4Q1NxWG8xY3Bxc3AzTE84bVktZzQyc1h2eEd6czlpaUY2ZEN4NVZyZ08td0xrd0ZUZVlPdTZiUUh0Y0dyMV8wYndTQi1zLUNENng5TG5LRGFuaUY3SHQ1T2NjUVR6M0h1LXVrTGhDSGp4U1NsNngyZEY2UURkM21rMjdGTmtNMnNEeGszcTFvbzVpaWtndm1FVmU4RQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796185963,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump Signs Social Security Law to Clarify Retirement Benefit Ages - Demokratis.co.id",
-  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5heDNoUjhRR1oyd3ZPSTNtRTkwSXc1eUs5aGp1YmZ3eXRMOGJoN2xJcm9YYldpUTlLZTkxTkQwRjFxaWNrcW1iNEdlR2Uwcnp6aTg2MlJmYUdTd3BLWW5aOFJESWJJVGhGdVJYeVJYdTdIWEE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796185934,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump Signs Social Security Claiming Age Clarity Act - Peradaban.id",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15ZXNHMDJPVmJKT0FjODBjVUNuTWtkTW1CQ3JSSjRpRU02Z2x4STRRZldWNFZ5Z0lqaWtZajNyZXJLTjJWaDgyRFRFQ0x1dXBjeDcyTXN5YWRJZEc3WHI4UzRraEVvSGs?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796185915,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump Signs Social Security Law to Clarify Retirement Benefits - cwibc.co.id",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZZ0xtc29tX18wTGRMNEFfU3o2NmpsWEVQUmJaQWRudHJmUW5WNmdrNXhzREViQlNJd3FqekRfNHZMeFowVkZMaFVZNWYydzNEaW9vY2xCamh0Z0VUcFJFRDNfQlVRWFZM?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796185811,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump Signs Law Replacing Social Security Benefit Age Terms to Help Claiming Decisions - SSBCrack",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX0pla0dnYzFtaWZ6a3M1SnVWdlVsMWhKM19kYzFaTS1FejRmaVhIVlhuNnh0dVZEeGhuTGllOTRCS01TVmk2ZU4tQ2FNUEZremFDbzFJdnZpV1R2d2QzVDZLUEV5aHJHdVlmRFR1aDNrVzRzQ3NidE5vN1VjOGdvMTlBd1g5bU1GSS1GaWk1aFVOTVZuOFp2dEtQTG5OZE9FZUxRN3E0U1FVQUpuS2F1VDFzcw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796185801,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump",
-   "Kripto"
-  ],
-  "cim": "ABTC Stock Jumps 48% as Eric Trump’s American BTC Signs $460M Hut 8 Deal - The Market Periodical",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNnF3VlBaYXdoaVlZd2J5bld2NnJMWHpMTTg2Y3h5MzJ4Sy1VTU9la3hERVc4NU5tR1VhOFNPU2pYSGNsczM5LU1nekJleTRaRnNwVnlnR1pnanhlbW1DUXBuRk81cng5eDdXX2NxakRvakZLOEd2T0JhRk55N05GcS1IdkJxdFMwLVYyclZYNzAzTXFpdVVYZVZDcko3TV8zODRPTkNrczRrYTRHclNJOEtRdw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796185800,
-  "forras": "Negyedéves jelentések (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "How Investors Are Reacting To GigaCloud Technology Stock After Record Quarterly Results - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb1pCSjhjM2dBcVA3N3lNaWxLV3BPU2phY1pJN3pKYVM1ZmlTVkZZcXN4SWphMjdtbkJkUmtXZlVvYTJSYzhtUmhrT3I1b2lPLUxrN1R2OUdyMURQVWhkaHpKdkd1WXpPRURjOVdWckktUnR3MjNHWk9GdVYtTUtDMmtYWmJmekpHbzFzMG9mOVJNNkRDNmlkVUo1V2FubDBMbWVUM01pN210b1JabVpJ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796185524,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Social Security Retirement Age Law: Trump signs Claiming Age Clarity Act - شبكة تواصل الإخبارية",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96aGF0RU1wNkxJOXlmQWdpWHE3d3A3TE5LWUNhZ2RUSmNVcVFnTm0yRmZIcTJ2RVk2OUVkQWYwUTBBMXljUWpiWk9BR1lXT3FyN2Fn?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796185520,
-  "forras": "Trump – beszéd (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "BBC calls its portrayal of Trump’s Jan. 6 speech ‘accurate’ - All Rise News",
-  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJSXJtQVk5WllFSmFvZkV1SVhNMjY3RHFXOThKbm9zanpSWWp6TTA1dG9tdFgxRjBiSFNNejRMWFVUSjYwRFh0ZkNDZHdySWxGcEFEdUNtRWZBdG43cVdTMld1Z3BGdHhEMjJDTXRDVFU3Tzg?oc=5",
   "surgos": false,
   "eredeti": ""
  }
