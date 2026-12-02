@@ -1,5 +1,16 @@
 [
  {
+  "ido": 1796176251,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "US Stock Market Trends (December 2): Philadelphia Semiconductor Index Surges 4.71%, S&P 500 Posts Third Consecutive Dai… - 深潮TechFlow",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUGRwOHQwUUF4aDIyZWJRUEpSQkptSllOTDZJeE1KZm03N0Y5d2E3V0JBdnpSNThLLUZtNE9ZcXpJOVY2RDF3RmdMbVJQNDd5VFpHUzVKT0pYdnB3Ynp1cV9DaFJuTDdjYUdPVVhfRmVqWXBTMl9sNWV3dm1nTjBJZHV1NXE5S2dVYXRXQWdrNkRZS2VPZjRfdnJGZXlNUm9zbTEybjRrMWhpTldDWDZjTlZjZm9qa1hxVkNv?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796175596,
   "forras": "Negyedéves jelentések (Google News)",
   "temak": [
@@ -7,6 +18,28 @@
   ],
   "cim": "With Salesforce's Q3 earnings report imminent, can Agentforce dispel the \"SaaS doomsday\" narrative? The options market is betting on sharp post-earnings stock price swings. - 富途牛牛",
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbE5YbmN0YzVhcEhZWGpiYXpkeEE2MGpNRUp2bGlWZkFHTE1DakNNVWxHcHZINThmdFF1dXV3aHl5V0pRZGRtelB5OGFhNDNrLWRXczVEWVlHWUl0UDdLWDFkdnhyMTVBUFFpaVc3cGpaTVJvNUxHVVhVLUYyR2Z4NDhCMzg0dTdQQzNUSExERUxBMWhTREdYcV9nLXNJbkQzRW03NFNvQ0J5ODF3MTJ3?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796175540,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Wall Street Loses an Investing Legend: Berkshire Hathaway's Warren Buffett Dies at 96 - The Motley Fool",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPemVaMnRlVXRPSjJCdk9wakM5bFlTTmtXWGZfd0lUQ1lQZEVfbFY3Nl9tSkh3WGxKVUNvUUZ5Vl9GTzcwTmUwQUZqbFpObTJBblVYdzkxOUJSUl91czJQcEJxUjNtSlBiVjdPaWFNVnZXcFJDTVktbnREYzBkdUFNemx3NG5CY0xXeW9DYjNod1ZLSDR3aF9ta3I4NDl5amU4djJTck5fSFNoVTVHV3pKbUI1WXZsUEFBbHYwVktGNFZ5ZXM?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796175088,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Jake Paul encourages Trump not to sign ‘scary’ Boxing Revival Act - NewsNation",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdEQ5ZTRGOExYeGxnRFY4N09lcGdsWXF1b2VPNi1qdzY3X2szV2IxZVF5SmJ4WXNBZ3I1UmlwWkp2NHJUaXJOcGpoZG1vR3QtZk1Ld2RDVERMeDUwS1JWRFFoMkg5NGQwOUhWOW5HclNWVzBZNnVnVFZwbWpCQ1BWalR2cnl4aEXSAYwBQVVfeXFMTzRlWElmcE9LT0Q4MkliV3JXXzlDYnQyakI0ZHVINVVLS1JKS3QyT1lQUFhQaEUtUFJTdHppd29pbzNSWndTSm5md2xBeXA4cDF4VGh3YjZDQW1uV1NselZULWowTVNPSE8tekR1VU81dkRhQ1dzMUdWTGdpQVUydkltdUNIR0RGT3dLWVU?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -183,6 +216,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796172155,
+  "forras": "Investing.com",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "OpenAI eyes SB Energy data center for ’Jalapeno’ AI chips, The Information reports",
+  "link": "https://www.investing.com/news/stock-market-news/openai-eyes-sb-energy-data-center-for-jalapeno-ai-chips-the-information-reports-5060157",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796172073,
   "forras": "Trump – döntések (Google News)",
   "temak": [
@@ -257,6 +301,28 @@
   ],
   "cim": "Why Jensen Huang's Return to Nvidia Matters for Anthropic Stock Investors - The Globe and Mail",
   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdFd6dzJNOGE4eWJmV2NFMjU0OFQyN2dzdElLVGEyTzdYTnl6blQzYUZNaUZqeVBSUG4ySGpRY05zTTJzQVR3bjNKSmttNkRvbGxDczhMdkstZjNlLUdscUJCVGJIbGVFN04zMDN4djlHOHAxUjNDMmZreDJoVDFLSXVMeFZUdmtHdDg2dThPeWV6b1FIR0hYS0d4ZE5fUGdscWJXNkRnWlVpdUdUQ1BFVURJZnBhQnlwd1lodF9Geml5M09iSWs2Z0c2Uk1XT3pfdUdoYU5rUlptcG1saVptOEphUTYzTU1ZVTNvWVhR?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796171377,
+  "forras": "Investing.com",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Lutnick refuses Senate testimony on Nvidia chip export controls, senator says",
+  "link": "https://www.investing.com/news/stock-market-news/lutnick-refuses-senate-testimony-on-nvidia-chip-export-controls-senator-says-93CH-5060144",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796171337,
+  "forras": "Investing.com",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "OpenAI in talks to place custom chips in SB Energy data center- The Information",
+  "link": "https://www.investing.com/news/stock-market-news/openai-in-talks-to-place-custom-chips-in-sb-energy-data-center-the-information-93CH-5060143",
   "surgos": false,
   "eredeti": ""
  },
@@ -360,6 +426,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796170050,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "E-mini S&P 500 futures rebound 1% as JOLTS openings top 7.7M. - CME Group",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMUl2bzlNbXRaVlVleEV6aFpvLXdFRTkycDh4cUV0WmVqNzVmS0owc29tZVd4WlpyRlEtaVU1c1V1bHZaZzVLdnFEbEZndFI2V3VYZE5wejRSSnZhc0lkaDh6bkNoRlpvVVFpd2dEOF9MRUJrbmhDLUxybk50SEdKSEdhNVlWTmZvZTBaVGpVVEpmcjA2aldDcWExNXBDQ0tVNFg0djZwWUUwQzRpZ3VV?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796170020,
   "forras": "Negyedéves jelentések (Google News)",
   "temak": [
@@ -390,6 +467,17 @@
   ],
   "cim": "Wall Street Futures Stall After Tech-Led December Rally; 10-Year Treasury Yield Tops 5% - BigGo Finance",
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BRzBaQTZkaElfbW1QSmhlNVFsSk9oa1RuVl96a1dRX0FjeDJsZDA5Rm1YTFY4dklha2cwRDFJZUFscm5vNW9IbngyOWk5OVpYOUN0UG5EaEV1X3lIZ3BNMmJfd05YWVJFdHYxanhqcnUzczVjT1E?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796169862,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Nasdaq (NDAQ) Stock Hits New 52-Week High - 24/7 Wall St.",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOW0zblNNOHd2VVRLdlplUnZheUtOeTVMTm51T18yUF8yTWQwV3BQbGlDQTIzbUNZMFhWT2NfWGxuR180MHFOX2JNQkVad0kyUEt5MGNpdXU4OUlDMVFzM1ZSa0Y1ME5SQzQ0UENRZkhEblNNWGszWHpWWXhnenRJRXNzbWRCMzQ5TEQ1RzNqQQ?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -808,97 +896,6 @@
   ],
   "cim": "Exclusive: Trump administration rushed ICE training and stifled dissent, former acting agency leader tells CNN - CNN",
   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBqQ21zTWFCNTA0aXBWWW5rcmF2RTdEX1NFTF91eG5NUUpTeGgwY2VIWXVtbDVFWU9PcmJoVFVjdkNUSm5WRUNTYklxTGNrUFc2eDA2Nld1T0hXemJsNC16S05xbUQ1RkdBR1RlR2RqV1VmV0Y2a0FMbVVfMG8?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796166480,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Tech Rally Momentum Sparks Bullish Market Shift; Live Nation Breaks Out - Investor's Business Daily",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWGF4NkJpc3dETnZTenB4ZGNnVlJmdkYxQ2NsbEwwRE54bTV5SUpSRVU2M0hpb1hnZmo3R25vOWVSUWFPTjlEV0d0ZjJCZExMQlN1V2FiYzc4dG9STVhPaS1JeWx5bmhIX2dyaWN2cy1ZUURTcmpaX2d4VFU5WGFkYVB3ZEhRbVhDb3NSV3Y0bnFKZFBiNGdZY3JYUmozb00wb3ZxMkJ3bw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796166445,
-  "forras": "Reuters",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Trump envoy says progress made in Ukraine talks, Democrats skeptical - Reuters",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQTkxNzNwMGpKbTZpVnhRUnNwaC02aTFObWhnZ3ZaZ2JlZmdFNXI0bkhXN2pwR0RqSUFMZHFDN1FIVnFYYXpZR080ZzFnVFRYWVpEQUlhQlpRa3NUdFYzdUJRXzNCblktd3RZdVMwdXI3TjdSMVFnRWhEcU41NzZzVFlFTHBBbnZKM3lJWUhtYmQ4M1ZMZ05GV1NYZGdvOU1EdndFR1p0NDBBSzhHbXVYYzRTd1M4UQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796166427,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Warren Buffett Dies at 96, Berkshire Hathaway Announces - Stock Titan",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaTJkemdINWxhaTRHR24teld4NEwzWGN1OWlzYVl5M3MyS0IwdzNCWmtXbjZzcTV5VVhBZ1VTSGdkNjZTWHVHOHVWaUdjWUVMVU9teG02SXM4S1IxZnFuYUpMM3Ita1h2SjVSbkRjS19xRGhGZmd5c00ya2gwTktERGpuTjFMODZfSHUydkFn?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796166354,
-  "forras": "Bloomberg",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Warren Buffett, ‘Oracle’ to Generations of Investors, Dies at 96",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796166222,
-  "forras": "Bloomberg Politika",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "New Epstein Disclosure Bill Passes House in Rebuke to Trump DOJ",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-01/new-epstein-disclosure-bill-passes-house-in-rebuke-to-trump-doj",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796166143,
-  "forras": "Wall Street Journal",
-  "temak": [
-   "Világgazdaság"
-  ],
-  "cim": "OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty - WSJ",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYS04NnhqaEJacTVIVlA4Y21VRElPTm0xcDJUajZiaFNqTl9QQ3NhblpTMThRN3BnUW5FdXdZNjJpS2dTWjU2RnZRZV9LMVp1ZW16cVVyRzhqZGw2WXBRTTFUX0t5dWJWVU1na0FGTUptN3ZONGtEamhTcEpIdDdNdlE5bHUzWE1mS0pWQVh4Uk9jbVNsb3VYNEFqT1U1OE1aLVV4em5NVzg?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796166136,
-  "forras": "Trump – beszéd (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump",
-   "Világgazdaság"
-  ],
-  "cim": "Trump’s Remarks on US-Iran War Send Brent Crude Toward $95 - Coin Edition",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVWd3ei1xUmgycnBIeEVRR2tvaHpIOVlVQ0ZZd2pMYmJQUkpZVXJmcTdUXzdLTmtjVDBWVXhDS1E0WERNcTI5eEQzdHFjWk5fVHZuY3ZPMlZmTHBiU3p5QXBqc0JzdXRkSXFMUURjRWNxSGNad0I4T0VRUHJpT0lYQ1hNUUVBYmpyUjBITktQYk9XQ0NBU0E5aUluWEpwVVE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796166000,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "INTC Investors: Intel Corporation Shares Declined By $26.31 On October 30, 2026 – Contact Kirby McInerney LLP to Discuss Your Rights - Business Wire",
-  "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNWUIySmVHeUpuX1Zwd1NfTVpfVWU2Q0tWYlFtaUZMRmRVejVQRnJFNHZJanJwbUtZVk9DSTRYNVFtYjBPTDNreWF2a2JwYl9PTDkwRktxQUEzTmh4NlY0Slk3cFdMeFR0cmNFLU9UbEkwcU5pempBbnlDV0JfN0dYUE15RFJGeVdJRjZpQW0tUUljSTl1aWJzZ21xOWgwSWtIQnZIbEFzODFfUWRkQXFsWmhUeXl5UUI1RWZibzFuejNnYVhTY1dwUWkxYVdDQlVMN19LODduQm5mUHVLd3hpQVV5SXI5ejdTUThnMlZkTzM3a0dtLXZyNjJNY2pfVkc1emZsWXpnQ0p2cmI5UWlXZERfRW1JZw?oc=5",
   "surgos": false,
   "eredeti": ""
  }
