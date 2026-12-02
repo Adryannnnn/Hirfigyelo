@@ -1,5 +1,27 @@
 [
  {
+  "ido": 1796205600,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Forex"
+  ],
+  "cim": "A szőlőüdítő csak a kezdet volt: a Márka 5,1 milliárdból lép a növényi italok piacára",
+  "link": "https://www.portfolio.hu/gazdasag/20261202/a-szoloudito-csak-a-kezdet-volt-a-marka-51-milliardbol-lep-a-novenyi-italok-piacara-880106",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796205600,
+  "forras": "Negyedéves jelentések (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Salesforce Stock Needs Help. A Strong Earnings Report Would Be a Start. - Barron's",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nTXdvRE9OVWR0WkFqaFN0b0JvV2lIWVEtSnBOSTdXLW5xMGN4akxxUGFPVkF1NE45UmFScmFPV2xhdFpIakNPOTItQXRXS1V0MXR3ZkNxSHBJVlJpamFOMmFiZ3RnckVpSWJ1ZFo1b2VyTkppVFFhblhuQkFNZw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796205509,
   "forras": "Trump (magyarul)",
   "temak": [
@@ -7,6 +29,19 @@
   ],
   "cim": "Súlyos pofont kapott a BBC, folytatódik Donald Trump 10 milliárd dolláros pere a brit közmédia ellen - Magyar Nemzet",
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MWk1JVlU4UXg5cGJ2YU5OdU9kMFJCaXNTTU84UjUzQW9PclVsQmQ0bXRBZHljdjFVRUp5WGxyWXJlNHhpQldQUGFhQVZ5TnluUjVZRVFZelhLVngwOXdPeGVYT1p2NGdkOGUyRkg2cVV2dm1mOGc?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796205451,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump",
+   "Világgazdaság"
+  ],
+  "cim": "‘Stupid people ran US’: Trump defends weaponising tariff, says ‘mere mention’ of it settled 5 wars - Firstpost",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdGNCR2Eyb2RvbjZ1dDI4Zy1LVDgtMzZlY1JrYnhkNDRWYnlETHZtU2trVWx1MFRSd0pwcmszVVFGMDRkcXJOeUJScDM3SS1uX0s3QVA0SDVxQTlfQVlwODBvaDUxZFRsSnNJV3VVNXB1N1IwN2tKWko4N1ZVZHNmX2FUYWYyM2xpWTlLTTdQSWpKQ2kxSkw1UDlBSTFSVC1Kak5kakJHS29FcHRLNEdTaTE2THM4NXNZVk9xMkRSd9IBxAFBVV95cUxOelMzTkhEZUdMT3dhbk9VNlB4UEY4TzJyQzJLMzcxeDB1X2ZpOGdIa3FyZ3lmalc0cGJIZXNDMjU3U0FGUzFYYzI3Z2VNNUplRDc0TlNHYXhoVENDTnFPYzJFOERtYXNSZ1pjdzF3VFBsT0NMd0xZMnFWU0liRU5jQmNIai10X2F1MUc1aVpSRG9mb2thM3A1WXlqVzZfQ3c3SmV5c1RHNXFGSzdsRHVabWVaRmp0WjVxb0E4ZGRPYWRqU0xj?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -271,6 +306,17 @@
   ],
   "cim": "Beijing's warm welcome for Kim Jong Un belies tensions over Russia and Trump - Reuters",
   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLWlFa21NRGFLTC1DSXFmZ29KTERTMHJPd084NTkyMTJLYldFbzB6NHQ0Uy1ZQkY2cjFkSmtVT2ZBR093cVNQem8teGhQZkxPX2Y1VWxvZ1M5WFNqc1k1Xy1aREl6RzFtV0p1REU2bWN3Ty1sSUkwTkJueFdGLURsN3kzWXlEVlplRlFTMmZzYVlidy1XanFxTGFWcU1hU0hKU3lVamFwRHF5eHp4ODFoRjNOYlNMMGc4azZIbEJZcTZtSzFabmRMQmhR?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796202175,
+  "forras": "Wall Street Journal",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Print Edition | Wall Street Journal - WSJ",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DNnAtWnJfLVdySnpiTHdSM3NIdWRvcEYxaGpYclRSbG85WVZNR1BEdXNHT3dfb2d1Y2JaMkRETDFrTlhnZnFSSTVrbkN3cWMwQURQSk43ZFUyMGZzOXZfMUtB?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -855,51 +901,6 @@
   ],
   "cim": "Megakadt a forint menetelése, egy dologra figyelnek a piacok",
   "link": "https://www.portfolio.hu/deviza/20261202/megakadt-a-forint-menetelese-egy-dologra-figyelnek-a-piacok-880660",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796196692,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Nasdaq futures fall over 1% as heightened scrutiny of Nvidia casts doubt on AI trade - Moneycontrol.com",
-  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYXBnLW1oRXNqaVRFNnE1b2NidXRnS2pLOXM3ME04ekhQV3U1TTQ0cnRrQmR6WGxXZzE0SFdnRGxsZHo3bEktMmxVVDZ4NWVmQ3U5Y293WDhadDBWdkRhLW1mZG9fNHFXRFZHQ0JYVnd2RzlxTTllRllIU0p4eUdnQTNWMFNSMXlXR1EyR3FYV1g1bGhZQWVaMVg2ZmhFMGR5blRkZFZYaEU1VmJvSGUtcVZJSldXbFBGdjFybTg2VE15UVZQMzlOVmxqbHR5STk1c1BJNEE1M0p2cl9ielFlMzJR?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796196650,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Trump Says US Is No Longer Seeking an Agreement With Iran - News of Bahrain",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOG9vQV9sLW5aTDE5cTdyQjJ1RUUtYWIzM2gzTTJURVctRWhtNUVpejJQZEJSTTIxX0MwYjlsbzBuOVFqdjRwSG1aTUxQR0paV0tJZTRlNnRxb0VKUHdUbzVYZnFOUlROUXRpNGc2R0tmaG5ZTHZfWUFra1VnZzBfd3BMa2JpSmxSdmN5UGw2Q1cxTkI3Y0wzb1BqNENaZVE?oc=5",
-  "surgos": true,
-  "eredeti": ""
- },
- {
-  "ido": 1796196602,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Should You Buy Nvidia Stock as CEO Jensen Huang Testifies Before Congress? - The Motley Fool",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUHVsR3l4bEVPamxjM3ppUmZiRVhCY3luVm94N2xSeUUwRnVGMkxkLW40TE1Nam9BczA5VFlUUGQ1OE0zQjRVZ0ltUEw1Z3l2Ul9EX0o0ZGVYakxocDVSRWhJUFl0Sk1KNExneWRuVzdOQ3FiOEdvMUJyOWMxb2pDN0NSb3JFVGlVcXJISTlDVXhfYjhLSU44SlkwSjVQdGFBSlUwbGJVYUIyaHJDdENoU3hnejN3N1k?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796196600,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "RB Global stock initiated at Overweight by JPMorgan with $120 price target - Investing.com UK",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZE8xcDNpMFN3ZFYzTXFZUHIwY2pGMVVRVmR4aGdVSWsxTW9jT0NkNzV2YWlqTEZWUUlIWi1RampHZnk2R2FNRS16ZlJNLXVsckhWYXZaQm51OHM0YU9FWnNSZDI1eC1DYmhMMlFKOUpvUU01cDBUMC1BcHktTk5RTUw4MzhqTTYwTW1semV0YmlacVRWQXRaeVh4UHlmdUZ4bEFxVlhKaVZNZVdMQWw2TFFudXFlTHp2VGF1bXl6X3RIVTVnUnNSMTRrdy02QTQ?oc=5",
   "surgos": false,
   "eredeti": ""
  }
