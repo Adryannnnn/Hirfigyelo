@@ -1,5 +1,106 @@
 [
  {
+  "ido": 1796217168,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Why is NVIDIA stock sliding today? - Investing.com",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd3BIanZQS2ZpeDlnSkdobFFGN2p6ckw4Tm4zbWhWUVZka1hwUlVickVibDhuVEw4cEl5UFIyc2hieHVNanBzOWphYlJ6WUtaOHRQeUc3WHpxUGhrS19RUGxGZ3VtSmNFNlAxRTN1c2RqVWFDYmV2b2I2YUtpWkFCYk51RGRXTVEyb3p3QWFidGpSRTJzZmJfcmJyYw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796217087,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "First Lady Melania Trump Welcomes Children Adopted from Foster Care and Military Children to the White House - Van Nuys News Press",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWUVUYUJuczZEMDFpU002akhxZDZwcGVickE1cmx2LUxBQzN4Q2xhQjNlMG5qMEVEbDNHSnhRSDBucHZ0MGpHTHRkdlB5enNkQ1VFSVBWMlNsNVJldEdjYWJ0TVVGUjdESk5FeXBEVDFKOUtYSE5XZ09oVFA2VFZlZGVSSDlzMlNMOGVtdnVodmItNm1ZS1IwUGlqMmwtN3RDSlZscEtGN2xhUzhVUmowWkpaczhkcHE5N1BWeWg5LXJGUGhKNDk5V0RZazFHaUdxMjZlbmFzZ0syQQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796216980,
+  "forras": "CoinDesk",
+  "temak": [
+   "Kripto",
+   "Jegybank/kamat"
+  ],
+  "cim": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
+  "link": "https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796216843,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Nasdaq-100 futures slide 0.5% as chip stocks fall before the open - Quartz",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yTjFXU25McGhpanA5b1dTYkc0S19mTVhkdlo5OExlc2w5Y2NnbmhCT3RWMlk0NmRCZEpSel91QnlGMFVQREpSNmlkYVRCbzBuN21jYmRidDZUZ0lXTlNoWkZHUkFXMk5GbjZoSkVqYWpOcVE?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796216768,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Intel Nova Lake CPUs with single compute tile have 250W stock power limit, leaker claims - Club386",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CeUNHZnFvMHBwUG1jV0Y1RzZ6UDgxNy05RzVZd0NmR0lWR0hKcVVJMUJWNG5DRHRONzdlbzI0Mm5ORWZQYlVVVTl1ck5JYk9ldkw3ZjRnS1dJdTVBamV3bjhkUQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796216596,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump’s executive order on housing calls for changes to mort... - Salt Lake City Weekly",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcUgwRlVlTUc5R04yZDJyNEdfVjBNSWkyRE9xYVBleDJ6YXMwYWswQ3RTQlNHMXM4V05WdDAwMHZpcUJNZ2syTXVCWEQtckg3clJDRXFmd29hRVBZV2M5eWptQkdZQ2tGSUZ6VnBzbW05N1RmelRGcnpXdm9EYzFFZkVVQjNaaWtCazRRRHRwRjFERFBJSFQxZTk1MjRYUWZOV1pHTGo0YW5aY0dlSEZwMW9BV2xaNmR4Uk9YVERCSk9oVE9ZV1ZlTTVKSjR6SDZBR0RMTG5iaEk?oc=5",
+  "surgos": true,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796216532,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Latest report shows LDS Church stock fund had nearly $5B in Nvidia. Will it now rise or fall? - The Salt Lake Tribune",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS2ZkcmxJWTBpenpJMzdYaDNvckp4cjBvemwxRFRMU1F5bE5KamtoaGVMc3I5WFJJLWxTQjVGd3F3UGVpT29fR2d6NTNhTl9kcEpsLWJKZi1TMkZIdEpxQk1IMDU3djVOb2dWc184YVp6U2lpaFh0VF8tTEFsRk1tMDY4eGE?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796216499,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Do Options Traders Know Something About ASML Stock We Don't? - Zacks Investment Research",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQlJ6UXEtdUtRM3YtWl8zNU5pQXFsdVJKcUJGcDNCNGVMc3VzQ3FsQW5qQmRCclZDdDVnN2Q0YWhfTzc3TEJETGY3aW1rYlNfQUk3VTVpQndicW52eDJrdzd1YUVuWWFSVVZXM2tvT3k0ckM0TGZPTDE1SkFoSk94allUSDlCQkxTbFpLQzNldG1VeUE0UVh2SXpMNDVCRGxv?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796216342,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Should You Buy Nvidia Stock Before Jensen Huang's Dec. 3 Senate Hearing? Here's What I'm Doing. - The Motley Fool",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSVlWQjEzWjM2LWtwMWJXZVNXc3o1bEFLTUo3TkxNZnVqcEJ0bEV0ZGU4aXY1SVctcVJvUnM4ZEJTczNEUHZQVmlNLUxsc2owTmxwRENyLWZWMFU2ampncnBfUHFHckxaTnN4b2tuWHZhS1VYbFJmYWtpdXZfSDlyb2ZxQVFGUUhaV3R5c0xiWXhocUZ5dEhPXzRJYnh4bVJPd0hIZHN6b21FNElteExkQzJzU1pnOWM1V09Qd0dXRnJ4Z0VRV0gtbzF4c0x3bkxC?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796216220,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -8,6 +109,17 @@
   ],
   "cim": "Broadcom Stock Is Down 29% From Its Record. Buy Before Earnings? - 24/7 Wall St.",
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYXhORWJxVGc4bHl3SHFLT2R6OGlYbWV6b0ZkekdCWmhqVlJGYmp0WXBsdUN5cHdvU0I4VG5INnpQMHE5ZVRGUUJTdl9ITV9IcklDMFlUUkMxNGM4Y3dBMl9FRHlyaW1aQ2lTdmxSSEZwSDRSME16ejVMazZadXFZQU1wUGZrSGEzN1Jhc0ZpY2Fvc1B1dm1aVGxIUXhydVQxdEh4OXZ2NjE?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796216128,
+  "forras": "CNN",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Andrew Boutros: A failed case against ICE protesters puts Trump’s top Chicago prosecutor under scrutiny - CNN",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42RWdpWWtjZnk3cTMwb2Z6T0JzYVEyR0dYeFd4MTZnZEk3ZjVNU09DcjAtenRoU19RZFNGeTRtQVJrR1ZTSy1QcEtsWjJ3M0xEazJKSnNjZGw1VGdPZWdhZm9Ba01CZ3VyYkE?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -501,6 +613,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796213083,
+  "forras": "Investing.com",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Earnings call transcript: Waterdrop posts 40% revenue growth in Q3 2026",
+  "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-waterdrop-posts-40-revenue-growth-in-q3-2026-93CH-5061505",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796213040,
   "forras": "Trump – döntések (Google News)",
   "temak": [
@@ -512,6 +635,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796212989,
+  "forras": "Investing.com",
+  "temak": [
+   "Kripto"
+  ],
+  "cim": "GameSquare sells 97% of Ethereum holdings for $19.3M",
+  "link": "https://www.investing.com/news/cryptocurrency-news/gamesquare-sells-97-of-ethereum-holdings-for-193m-432SI-5061487",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796212957,
   "forras": "Negyedéves jelentések (Google News)",
   "temak": [
@@ -519,6 +653,17 @@
   ],
   "cim": "Donaldson (DCI) Q1 FY2027 EPS of $1.07 Beats Estimates as Revenue of $1,028.7 Million Tops Expectations - GuruFocus",
   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNExlRVk3S0pzVFpSbTFKMUtfcnlsNmlrVkstc0ZxSVNlc2duaFVOcDBNVm84Uk1xTjl6SndVeVVlc1hUTWZKWDgyWnlpN3ZITWg3OHZGU3g5Z0JwcExVejlibTE2OTlOUmhUR2tCZjFFNDFXZXRCR0NjUWlKanltQ3VfN3JSaU1WT1NkZXFPRXJIdUs3WHpDYUN2bXlPYnlBWUQ2MFVqWWctMlhIV2hLX0xNTnhoNWRTTDI3NlpKTTJpdE1rUmdUdkxkX0VHM0N2?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796212865,
+  "forras": "Investing.com",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "GitLab stock price target raised to $70 by Bernstein SocGen on strong earnings",
+  "link": "https://www.investing.com/news/analyst-ratings/gitlab-stock-price-target-raised-to-70-by-bernstein-socgen-on-strong-earnings-93CH-5061467",
   "surgos": false,
   "eredeti": ""
  },
@@ -763,153 +908,6 @@
   ],
   "cim": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
   "link": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796211907,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "Micron’s AI Memory Boom Faces Slowdown Fears, Investors Await Dec. 17 Earnings - NAI500",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcEQ5aXU2RlNCS2hUTGxzY3RnZnIwT1UwWDBJZkZLLVkxQV9TWmxfN3NGeDd0a0VOZnFqYUVHaHpnV3VnNEZPVHFrbTQ1WlpDN2FCa1J4c0dhVnJmR2VEaXNXN0tFdUNyMnEta2pSZk5lemNmRXZsVmx1bDhpdUx2RHpVRkFaNDBKaC0xSlIzUjJONF9UMHhGRmpWN2FpajFfVHhLNzJlRm1Gc3g1?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796211905,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Ro Khanna: 'Had No Briefing' Before Family Sold Nvidia Stock, Bernie Moreno Says 'Don't Hide Behind Money Managers' - Yahoo",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMGhNS05Pa0ZNSU8wSTMtUkZvWFhBeDBTb1RqelRKU3YzaDRacjVJbFFfeFJqRmRrU09BMVZ2UVJzTkhjSXhzR2RuVVNEMWVSakxrR28wVlRTT3g0R0ZWeUExT3BXZkhzZ3dXSy1EQVBzN1FHa2ZubGRTUlQwOFVMcW9MdW9MWlNuLVdndGZn?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796211895,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Down More Than 20% in the Past Month, Here’s How You Should Play Micron Stock - Barchart.com",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbWFNX0hJeGhwNF81QXpwSVdsMTBKX2hNbzZpRTBPb1hHbWNnSHU4VUhXVE1aR0NudEJ6SF83a1pCR2RBYWVrTHI2SXNTLUM4UG5tQlJDSUJQck5wM0JjMTZLckJVOVg0VWJ1ckxYV1Q4ZUpSdGZmNF9JYWZiQzc3WE9xOGt5X0RYRjYxU1R2MHJsWGdtYU5wR3J3QzNudldSU0tWUFVJeTNjYUE2R3JpRnJadnItd0ktOUE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796211819,
-  "forras": "Wall Street Journal",
-  "temak": [
-   "Világgazdaság"
-  ],
-  "cim": "Oil Settles Mixed as Traders Assess OPEC+ Decision, Supply Outlook - WSJ",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTDkwTDlhRmxQbU5fV3VxeFlnR0NlTEQwWlVLQ204UWNYTFlMQmY3NFB6dmJCLXZ4NFZmVjFFaTB0cFZyaWJWUVRxdUwxaHJtQWM0TmQyUDRuS1duS1FvR0lpbjJscmJtNXNhbUhfTDBwcmRRRFJ6TU1UMXJseHlSWFBqZ0RrNXhGOWlaNFFPQnQtVkt4eG5MalBlV0FiX01lSlB3eE5XUllTbHNkYUdFLQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796211780,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Russian oligarch who helped fund Trump Jr.'s wedding took part in Crimea invasion, aids Russia's war - ProPublica - Hromadske",
-  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSUN3eGxTTHc4ZldRcFl5M2VYRldlVWk4QWx3VWNwakYzbmpwVC1uUVRkeVhDbDZjSXRwUjN6NnRQeElKUGRnQ2NNZUVtc29TUVZGZDBPNVI5NW4wbmRfbHEyZVBZaFlYLW5WQzBMY1hmSkNMRXp2MHExbHJ1ajREdm82S3JObW84RjVhQ18tQlh0S0l3a0t1UmhDM3drcXRzNVBkMEctUEZJSGtCa1R5S1lvMUZXNHlDa2tNTHhfMnZDNkZBNnhYNDlycExkMS01UzlhQjBlUDdCd9IB3wFBVV95cUxPOHA0WXRPcHN3VEw4WVRUX2t5S3d2Z2luYlo2czlVX2pwMWJ5VHNXX1ROd3laUTZlWEF0RUp2SUdGSDliNFVCZ01WNXFQbkcwMy1QUHdSQS1Pb2ZReDZBaEEyX0VrV3hWbkFEV2dLVU9SZWt4N1B5ZXBwcmt0QTA3UERaaW9haDVZY0FiT2YtS1VZQVpIQVBmOWtIQkl3MTRNX1E0QW41LTktYlZUOEFtUzFSb2RwWVJiZll0YUg3UmFmY2Z2M0ttX0xleVdOWWdHMXdsY1d4NHhySHdVNVpz?oc=5",
-  "surgos": true,
-  "eredeti": ""
- },
- {
-  "ido": 1796211647,
-  "forras": "Investing.com",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Amazon stock rating reiterated by KeyBanc on AWS agentic era push",
-  "link": "https://www.investing.com/news/analyst-ratings/amazon-stock-rating-reiterated-by-keybanc-on-aws-agentic-era-push-93CH-5061363",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796211503,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Trump: US not seeking any deal if Iran fails to fulfil obligations - 联合早报",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX2NQNVhXLXd6NnZIVnNMR2h2UVRfNm11dmR4dGw4V21YVV9pbGdqVzdwQ2EydWt5QWJ0bFA1Qmhxd2hqSllNQWJoQXB5all0eEVNMGQySlhPQ3daU3ZMblluTFNNYWpCcWhzc1dMd2ZDQ2ExQXEyeUNvV2oxdU1GQ3BFdGlMT2lMeVhQUWlXdGdxZHg4Y0J5dEFiRFdERVllQWZZNQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796211497,
-  "forras": "Bloomberg",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "Warren Buffett, ‘Oracle’ of Omaha, Dies at 96",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-oracle-of-omaha-dies-at-96-video",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796211489,
-  "forras": "Investing.com",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "TSX futures climb amid bank earnings, firmer commodity prices",
-  "link": "https://www.investing.com/news/stock-market-news/tsx-futures-climb-amid-bank-earnings-firmer-commodity-prices-5061353",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796211465,
-  "forras": "Investing.com",
-  "temak": [
-   "Forex"
-  ],
-  "cim": "USD/JPY tops ¥160 with no intervention, Citi eyes ¥164 trigger",
-  "link": "https://www.investing.com/news/forex-news/usdjpy-tops-160-with-no-intervention-citi-eyes-164-trigger-93CH-5061352",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796211392,
-  "forras": "Trump (magyarul)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump kijelentette, hogy nem törekszik megállapodásra, Irán pedig azzal fenyegetőzött, hogy blokkolja az öböl menti olajexportot. - Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPejhHcENCbHdrenVVZVJremd1TktOVGo5aTkyRW1GSDlRTDZrWkVsRy1vb0toV2pFVlQ2YjFYbExtbEIyeGQ2ZlM1WFEyM2t1TUJLalpsQmNRQTVEYVNMNms2OXNqN0NfeExhcmdzdXNUSUdvSmFST1BsQVVSN3d3Vk9lZFFDNUhBM3dKeU52dmpuX3RiRHQwdjR5WmhMY0RJVHpteW44ZFpyWVVOTzM3Qw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796211342,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Nasdaq Futures Plunge as AI Rebound Falters After Jensen Huang’s Testimony - Barchart.com",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRWVZeTczbGpqZk9vYTZGRHBRdGVzWXIya1ZneHJPbnp4MExralpSajktUVRZRXZWaDFkRDBINi12b2ItdkZ6WWdkcTR5ZWFuV2lFdTRGVEdkZ0xRZDJDVnN5MGtJcXo2ajhTV2VXN3lXdnJ6WlBNZDduZFVKRFl1a3lJRTBCNllLREg1ZUJMX09jQ21TaGFSeDMtVnVwR0tnZlZIYnUzS00wUFpJLWFHWWFydm5ScEMw?oc=5",
-  "surgos": true,
-  "eredeti": ""
- },
- {
-  "ido": 1796211307,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "us stock futures slip 0.17% as S&P 500 faces yield pressure - JournalArta",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVDJ1YjFfa1NpV0VVWDBqNVM2V0s3Y0xuTHY0aTNqdWVGV2QzMDI3X0UwSTRJbmxnT3pvejdrbDVaeEM4a2VtdldVclVYRWdtMm5qUjVTUnc0M29USWNLMzAyTG8zLTRoNE1lX2tiMVNsSWxkc2dEYkFOdzM3SjRySVFNVUtfeEMwa1VZZGlJSlNHTmdtVExqSnpEWjVPNjdD?oc=5",
   "surgos": false,
   "eredeti": ""
  }
