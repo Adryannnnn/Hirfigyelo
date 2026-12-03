@@ -1,5 +1,62 @@
 [
  {
+  "ido": 1796288400,
+  "forras": "Bloomberg",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Odd Lots: Ezra Klein on Bottlenecks and the AI Boom (Podcast)",
+  "link": "https://www.bloomberg.com/news/audio/2026-12-03/odd-lots-ezra-klein-on-bottlenecks-and-the-ai-boom-podcast",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796288187,
+  "forras": "CoinDesk",
+  "temak": [
+   "Kripto"
+  ],
+  "cim": "Four 'Satoshi-era' wallets move 50 BTC each after nearly 17 years",
+  "link": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796288160,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Forex",
+   "Világgazdaság"
+  ],
+  "cim": "Hatalmas akciót hajtott végre a NAV: egymilliárdos vagyont zároltak a nyomozók",
+  "link": "https://www.portfolio.hu/unios-forrasok/20261203/hatalmas-akciot-hajtott-vegre-a-nav-egymilliardos-vagyont-zaroltak-a-nyomozok-880978",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796287242,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Alphabet: Gemini 4 Neon Makes The Bull Case More Concrete (Rating Upgrade) - Seeking Alpha",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY3ZFeTJuNVRMNUdWMHVYekZHTDhJd0dnQjAwZlZWdUh5RF90WVJCSnBFanhpNUs0dTE3LWlRN2JxZ2F4Umh2N2pDOC14MDJaR1p6U2stRDR0eXRDMXVHS1JvYVdNZXZ0LWNNeE9NbkFqUm40aENqcktmYmNocDVaV21aNFhPM2lISmZVNnFOZTBYcTR0ZGo5MG4zWWxtZw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796287135,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Mikhailov: Trump has no interest in renewed escalation with Iran - TodayPress.tv",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaE9qaTlQb3VOUnFsV0xiQkMtWHJwOFZGWEt0dWlEaEpoVXY2cWdlZVE0bEVGQ09RcHpPdFFkdno0cm5FdFFFUkRCZ3U4Rk5KemRuS09FVGVoZkRnUF9MQTRMYXdCSy1iY0hUY2ZPMzRnai03ZWhCWTYydjBvU284RFpvT2tDOFBjNGJQbUVmMDFxZl9UWG1tVzJ3?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796287021,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -124,6 +181,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796284980,
+  "forras": "Negyedéves jelentések (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "PNC (NYSE:PNC) Stock Gains Attention as Quarterly Results Highlight Business Strength - Kalkine Media",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS1FQQ0ZDVlNvWHNEdS1YTXN2R2FSdWxrdU1zYXhMS3N3Q3RKWWhmOTNnVGhuNWtIcjAtSGFVNjU1Ykp4ZmNyVHAyYjlLTU9CaGluVnBlaXIwU1BibzJ6MzNoaVUwYjViTWF5eVRPTlM2QXMwcXhmZ2RjQkZ0NGREV3dZN0xYcWR6ZUJOaGFIYzBCeHpnd0RlRW5DZFlLQmRjcGh4UktUZWZWbmpWamVmN3puYVpiQzIza0NYSUNFeno5ZDlvM3c?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796284800,
   "forras": "Portfolio.hu",
   "temak": [
@@ -169,6 +237,28 @@
   "eredeti": ""
  },
  {
+  "ido": 1796284278,
+  "forras": "Investing.com",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Ferrexpo unit faces ongoing Ukraine bankruptcy after court loss",
+  "link": "https://www.investing.com/news/stock-market-news/ferrexpo-unit-faces-ongoing-ukraine-bankruptcy-after-court-loss-93CH-5063676",
+  "surgos": true,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796284194,
+  "forras": "Investing.com",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Earnings call transcript: Clas Ohlson posts strong Q2 2026 growth as shares fall",
+  "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-clas-ohlson-posts-strong-q2-2026-growth-as-shares-fall-93CH-5063671",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796284140,
   "forras": "Portfolio.hu",
   "temak": [
@@ -187,6 +277,17 @@
   ],
   "cim": "Trump Grants Posthumous Pardon to Joe Louis Over Tax Debt After WBC Petition - BoxingInsider.com",
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV0Jkck5UTXc0ZjNLQS12bFpXVzkzdm9ZSmRDZWR5Tk9XaTBSUTFJRnR5Z1k4UVFrUzFnRDFKNFBGMmdBRjA5Ml9sVGQ5Z2VDNl91OWlkbS1nZFlwMzU4VjhUVTNNY0cxWDBsV1VETV9jY21IVHNHam9PdF9rMEZid05ueEJXSzVwTlY5RFFmLUFNVWRmN2t5dnNhaTJFWUxieWZaUWhNVzRlcG5BaTBSVXMzWE1lRE5H?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796283780,
+  "forras": "Magyar cégek (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "BUX: minimális csökkenés nyitáskor - Privátbankár.hu",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb2Z6c1M3NlVoUjZqVGdoRkFtTWp5TjFkd2w4dTJnTi1TU1Y2Y216N0xDM3hBaHVsYnV4bnpZOWNjUmlFUG1UZ2F0WmMxOXJIQmo1TzRDNTU4RG1Oc0pSZUhtdkJUOERyMmFWeS14QlVZZmZpZGNOaE5xM2N2c3BLb2JxOE95eW54Ynl5dkVJT1g2a2huZ0ZXMFJBWFB2alZUcjRaUjFRWHJzZ3M5a0hIWnVQT0FPc1hQZEFUbVZDeHpSOVhx?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -770,6 +871,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796277431,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "ASML Jan 2027 1890.000 call (ASML270108C01890000) stock price, news, quote and history - Yahoo Finance Australia",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RWEpIRjFJQnVLOEJ6dXpQSTNzX1hWdl9KUm11ZGV6Z3lmNU1oSHl3OE8za1VTTWpOaGNYS2huR3lxdFlLMjZ1d2gydjdQNUpUNU41UFpFSFp1bWZucVdjMjZJNE9CUQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796277300,
   "forras": "Trump – háború (Google News)",
   "temak": [
@@ -789,119 +901,6 @@
   ],
   "cim": "Nebius Needs a Rally to Avoid Nasdaq-100 Removal. Here’s What Forced Selling Would Miss - TIKR.com",
   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOXzUyaTNIaGJRMThJR3BUX0UyQU5kcXRaWXN4QVl4aHJJdFRaNHY4Z3JBN3d1X2tsM0YzYzI5UXV3MnNyY2ZYTFM3QmdLSFFkMGFIQzh2UWQ1TnJTYlRIQlN6WWtGekVYRHhJWjViaHJHcmhBc2s3bFI4dDN2blJOY1h2eFU0ZTNOYVVvZDN0Z1gtcnM3amx6aWJSb24xMnczdjZjTG1JYXNxQXVxX1V2Yw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796276766,
-  "forras": "Cointelegraph",
-  "temak": [
-   "Trump",
-   "Kripto"
-  ],
-  "cim": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
-  "link": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796276709,
-  "forras": "CoinDesk",
-  "temak": [
-   "Kripto",
-   "Jegybank/kamat"
-  ],
-  "cim": "Bitcoin falls under $58,000 as 50-basis-point Fed hike talk resurfaces",
-  "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796276470,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "US President Donald Trump says Russia will attend the G20 summit but is - Al Arabiya English",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYUVWbFlESDQ2eTFnaG9kY2VmRmxsaVNvUnhHc2xWSEpuTjlYTWh3SEtGcjcxS0NhZGdXNjJtbEttSGVrSFNaRmNvSjhyRFN2Z1U5YTZMbDJONTZTaWlxd0dJSXM4UGYtdUpxNXZfQW5YUGl4MWlmQmJKNWZUSndZLVk2Qnp6dDlnLXFxRG9yY3E3U0YzQnZhU3JLaHJULUdwUG5qVTBfa2JMMHVHY0tJWnUxTDhrX2xob0YtUEtfVmRMZ9IBxwFBVV95cUxOSGNNM2ZFZmU4cTc5M2dDX2JqdnMtMTN0d3lDMUlUU2xLczNfb0NDTEZlbzNXVTkzdi1kUXdlaXN6RDl5ZFpmTm9NTEdmb09XYTBCa0FfenlvOHhnQjJ4MUFhdi1WbkU0WHBWbW1iQzNZcExsTnJoaHVPRVkyczZwOElzZ2U0SGhoVDVkQ2Z2d1Q1V1R2bUEtdUVJYWpHZUo4WHJ2Q01mdTlhQnA0NDNXT2hLdUV1Y1RuaEl0Q291NEE1YmY0c3Zj?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796275950,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Bel Fuse stock rating cut by JPMorgan on balanced risk/reward view - Investing.com South Africa",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPX1dLT0VEelRGSXlleE1oSnRiQklpQzIyQzhkcmt0b080c29KWldLekpuZzZFc0dQczdYcUNMazhNTkJQMXdTREtVM054TDM0QkJRRWs4eGRNNWhXUnRtQ3FxbmVSbG0yVUgyc3FacW9ZWHpBelJHVnE3RFJVZnZBZlVVMGtrN0F4YTJIZmxKQmticF92M3QxQ1BvYy1vNER0X0ZhMF9ORWgzb1l3ajN4VENSaEFyZE4zdXBkRVBwOXhTVUtx?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796275935,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump Announces Posthumous Pardon for Boxer Joe Louis - RG.org",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ0hTeDk5S1k0bG5IQWhUVnBxU3UtX2pjY0Y3SzRUcE55WWdrZ3ozejdlMno4OHhKR05HQWM0WTRrRFp2RHJINHBmYjhRMVljOXAyV3NRZE0xS3hJd0g5V0xXUkU5d2Vwa0Rvc3pTc01fdUFOSExGYWFiY0x0bmJ6d3B3?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796275916,
-  "forras": "Bloomberg",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Razorpay Seeks Up to $290 Million From New Shares as Part of IPO",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/razorpay-seeks-up-to-290-million-from-new-shares-as-part-of-ipo",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796275500,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Asian stocks are mixed as the Nvidia inquiry widens in the US - AP News",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV1hUa19SaHBnMWYzSFVqZW5uSTZqX1AyTVVkLXlLbVZwVXZjNVB6bkliaFZMdF9ieHpabDJLTkJ4THV4czZZeEQtWGdaVDhGZ19xWk1VVHE2clh1d3dPUVNvWTBHaFhGZnV3Y1BENmtFdHA3NkpVU2lOLVhGeWNjbjZfTHAyelBDenBuQWtZREJlbGstOWgwV1pn?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796275480,
-  "forras": "CNN",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Is Hegseth on his way out? Report: Trump is discussing possible replacements - CNN",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeG1Wci1CZElPU05tMS1ORnRTREZteDdDbmFFTU10Q09oSmV3NE1hTTJxakNZVlUyeFEweG53anIybjNLRVQzODFrMHV3YVNPR2xlOEFFV2NWOExLMlhUcFM2VTNjNkVhXzlIVW42NWloTDEyWFREdWxVOHdlMmdheDIwbHd6aUdfNXBMaWhFaVRGdmtEemV0SUFUSDNwbWUtOXJVd2hMaERSSWJRZnowZlpfMEFWdzlXMXY0UmtBblR0Sjg?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796275387,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "ASML Jan 2027 1395.000 call (ASML270108C01395000) interactive stock chart - Yahoo Finance UK",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zSHZCZXZWUDVlTjRjelFPV0RrVEU2UVBDdXlnSlZiS182YkNVbjdhbFI3aWpqdTBRVzZUNDE3Rk51RzFCREVsTXJRSnpNeDVkZ3VvcHFuUG9NcFRxT05rQVYxdVd3eHdqU0tBNTl3?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796275366,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "ASML Jan 2027 1415.000 call (ASML270108C01415000) interactive stock chart - Yahoo Finance UK",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DRFhqLTEzckhOWl9aWVBCQ3h3RHNKT05CS0JXQTVjYUF5STFlMUlZNnVSQnlHRExNX1I0blBGa1pUd2lpbDZvRkF4dGRCM3NCc0xTZktheEpKWHk4UzY0eEx2d05LQk56Rm1lZFR3?oc=5",
   "surgos": false,
   "eredeti": ""
  }
