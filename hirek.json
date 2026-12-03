@@ -1,5 +1,39 @@
 [
  {
+  "ido": 1796280250,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Dow extends longest rally since May 2025 as tech slump drags Nasdaq lower - FlipItMoney",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQckpaandBRTNWdnVwR3lGTkRqWDJ3QjNlbjR2dDNqNjl6TFpDQW9wcGpTYUNPZm9sLXNlZHdqOVl4WHJaYTVYS3B4N1NMN3JQYlBJREN5UFltOEYyQm9kT2JMMTdwZjVldG95UUV1RWZoQmNhWFdPb0pwcW12dE9hZ19NNGNUX0lMa3V5MWlTX3VSY0lCaWk5ckNzTEZaLXFLMVE?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796280060,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Tőzsde",
+   "Jegybank/kamat"
+  ],
+  "cim": "Újabb nagy emelkedésre számít az amerikai tőzsdén a Citigroup",
+  "link": "https://www.portfolio.hu/befektetes/20261203/ujabb-nagy-emelkedesre-szamit-az-amerikai-tozsden-a-citigroup-880938",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796279598,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Alphabet Class A (Securitize Tokenized Stock): Funding, Investors, Team and Key Events - CryptoRank",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WWjhZT1NYdWhiWDl1eTZkaFhTSGlHY2RCY1JCQ3EzWUo5M1pUekdIS3hJQXpOZXVWenJaQ2cyWkwxMFM3Q09VSEtNYW9JMEVJNmVKb2pxalU4blo3QUt5NkNWcWNGUS1HbWhtQ3JRbFZIM3FHT0NRRWNlUQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796279160,
   "forras": "Portfolio.hu",
   "temak": [
@@ -40,6 +74,17 @@
   ],
   "cim": "Diamondback Energy (FANG) Lifts Dividend And Beats Estimates, Is The Stock Still Undervalued? - Yahoo Finance",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWW9YN2ZlTUljN1hSWFhIVWlGQnp3UU1NeVRJdDkwYXRCbkdLdzRqWlpTT3pfRlVMZVBfeHpoQmlCWUdrMEN1dXV5R2V6ZUZwRzM2MFdSb0xLaDh2SGdhVnFDazdpVE9hVkVuMldTVllxZzd2ZmNiR1NTYVRsRk9BVXBKSURnNUhjV1dVcktJWFhpalZMRjZYUFhBdFFtSkxVQXJPbXZn?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796278020,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "NVDA: Nvidia Stock Drops After Top Lawyer Contradicts Jensen Huang’s Chips & China Story - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNM3dQMDBCaFpKd2wwRXg0NlRMcEhTaENNN2xnNjg5bmdRaUF4TEp2YWF5OWsyXzVxNWlYQmo2VlFIUE9OdDRiVFZveTZtMUlwS0ZLRlppdlBaWF9ZRTJvRFpDM0lyZVBoeGVCMTBFOHAyOG56RG9PLXg4WmtaVjlFSUFIN1BTbzBTNHJUMjQwQ2dkVjF5VHg1TTVQNWoxaWpGWUNtdXlfRGFPQUJ6d3o3eHFTeWNJbF9Qc1NqWUlOTWdwcGxnVHl4Ri0wS2VESlhFVmpuWEdoQ19yTjBrR0pmNg?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -218,6 +263,18 @@
   "eredeti": ""
  },
  {
+  "ido": 1796275267,
+  "forras": "Investing.com",
+  "temak": [
+   "Kripto",
+   "Jegybank/kamat"
+  ],
+  "cim": "Bitcoin slides to 56k as rate hike fears quash crypto appetite",
+  "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-to-56k-as-rate-hike-fears-quash-crypto-appetite-5063388",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796275262,
   "forras": "Trump – háború (Google News)",
   "temak": [
@@ -226,6 +283,17 @@
   ],
   "cim": "Trump Administration Faces Accountability Battle Over NVIDIA GPUs to China - 조선일보",
   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNk5GN3hwQXJ3ejRlWjdaRlkyTUpIOFRBUS1jQmRmZlBpQkhZSkwtV1cxdnk5NUdvS1JuSVplWUc3Q3Fhdk9DNWVTX19HUVQ3MFVzY1lYSUlwZzNKUWtHY0Nha1dXZTRGaVp5Q0s3ZXhxdkh3UGJwbFdpNjhNTGktZHBYY09qNUda?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796275178,
+  "forras": "Investing.com",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "J.P. Morgan says EU pharma rally needs pipeline wins and deals to extend gains",
+  "link": "https://www.investing.com/news/stock-market-news/jp-morgan-says-eu-pharma-rally-needs-pipeline-wins-and-deals-to-extend-gains-5063386",
   "surgos": false,
   "eredeti": ""
  },
@@ -839,74 +907,6 @@
   ],
   "cim": "Quốc hội Mỹ thông qua dự luật Epstein, Tổng thống Trump rơi vào thế 'tiến thoái lưỡng nan' - Vietnam.vn",
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQejNMbXpGSF8yZjlRb2NLM21OZ0ZXVm1kRF9IRVJaSGJCb21wNVlnLTdzY0U4MlduNEZWSE40MW5IRlhvMXJHS0hHaXJsZFFnWVhTQURwSmU1UUhYZXJpUEhDcHZhVnp4LU5TWEpZaVJaNWRsdG5XcHRGZWZkajM2d08yMHV3RW5NT1BjUjZweDJmX2FPWjZPU3phVjk4OEs5czlNQS1zUXR4UEFkcnFwZENUOA?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796266749,
-  "forras": "Trump – beszéd (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Melania Trump Addresses Friends of Blair House Reception - Wisevoter",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQmdpdEdKRE9ucFRuSlVWckN0UWNocVBIZDFHR095QnZMdjQ3UEJBemI2Q1VFMUR4SGhYQ2Z3MFNGVjk5dDU0bERpTURxNUZVRkN1SFR2TGpkSFdSV3EzbXJFV1Y5SlNyd2s1cmtQSVJxUmM3NkItWVYtY0xDNUxvY0hGOGRXYWVXNHhmN3pMbVdpZ2diT3Z4QVg0T0hTR1kt?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796266500,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Soybeans Hold onto Midweek Gains, but Fade from Early Highs - Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcXhsTnlfV1U1dXpoQnl3SnZLVXhxYWxYSWdSc3RYdGNHelRwaW5rTzdqMzV5TzUtWFNlVTJzS2FLWEJZYXFUVG84d2pJVkRkeDVwenBRaGVDRFVmbjJxS0ZwdXVRX3gycEt0SXlxdWxtVVFyNGRWeFpyTzI2dk5PV253?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796266472,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump signs wave of executive orders targeting immigration, pardoning J6 participants - KBOI",
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQVgxWGJsUURISmxmQ3NIWGczTnVybTFBN1U1Q25yVVJWdUpyYklsT2J3ci1JaXVHcFJIQVlHMFBWelR6X3NhUjhxbkdMa1VjTTlENXphNmRFTy1KN1FlTWZsWGVDVERacTMxZnJXQXlUbVgzVzVBWUQwa2N1T21RS3lrMUxIbnZtUlhwbjQyRldTbWNaYVBpc01veXVLNDNVXzFQdDd5TzA0REpkUU1KWkY1Y3lEWUdVbDY4Z1o4WVZVNWJYbW1xYTk1d0JRSUY2?oc=5",
-  "surgos": true,
-  "eredeti": ""
- },
- {
-  "ido": 1796266226,
-  "forras": "Wall Street Journal",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "S&P Revises Outlook on France’s Credit Rating to Negative From Stable - WSJ",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZkt2bUQtb28yT0J1Y1dOcDVydDNsRG9zbEVuUFNVMzRvR25vNGRScm5CdEpsZlNNek9CT3VqX0txUGNlRk1PaFNXTlZ1TlJja3FUcDFhbEVCcHMzcUNIUnQzSlpwNjZ2TGxuek5IWXBSVV9WTXFBTEVkSWJ1VlVUWmlmZlQxYzAwMmlzV0lUd1lMNjFETkZ3WGY4MWxhM2xQZEYxaWs4aDFEaTBhZWc?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796266200,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump",
-   "Blue chip"
-  ],
-  "cim": "Nvidia lawyer reveals Trump and Huang allegedly discussed 'deal' to sell chips to China - Modern Ghana",
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55eWNrWXpwN0w4dHhueUM5a3lMMjVhSkRpeEUzYjdTdHQyNUpzbHM1OWtETW8zSDdyQU8yX2xlaG5PWXVscmlXZmppWWh1Ti1uYzNCbjlKQ2V1S2dQM3F30gFcQVVfeXFMT2xfYXV0bUQyYkNpX1hTdWliMF9RYkhXMy1Ca2xfc1ctMUNyZDVGLV9TN2hRMTVPc3ZjTDgyeU5WcmoweVdQUWtNa1p2cXhfOUhaUTRBOS05TlBhZmY?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796266189,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Dow, S&P 500 Futures Slip, Nasdaq Futures Gain Amid Focus On Huang’s Congress Testimony And Fed Policy Decision: BB, CRM, SNOW, MDB Garner Attention - Stocktwits",
-  "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOdzVac18zRTFOTlFDcHhDenNmMmQ0TF8xMnVHOUd6NFp6cUZlY0JRS09GeGlzQVN2N1VoNUlUeWRGem05X3NTUlNLdW5CRWVMUjFJb1EtWnFTR3F5dEhEV19ORXpQYlV1dEctZTVZZkJDTTVEeTFpbkVUcUtJMTUtR1NXdTctem1EUVpRc29qME5GNExtdWNnNGd6QWNXUDQ3eWROYTUwaWZtd2x3Zm1ROVBtS2d4UFFSTllrdTNkRUE4SUVjV0RJNlZTeEZaRk8tS3J3c2JzM1p0TjVGckR4WDljZnA3a3FxS0hnSkM0NW5pcEZyc3NHV2dHRml3RzNHaWhTUlZrS3Q2bVUwejA0cGh4b3RkYl9lS09PNjV5M0c0U0RrYW92bndDckdXVEFXUzZjVw?oc=5",
   "surgos": false,
   "eredeti": ""
  }
