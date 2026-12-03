@@ -1,5 +1,85 @@
 [
  {
+  "ido": 1796305502,
+  "forras": "CoinDesk",
+  "temak": [
+   "Forex"
+  ],
+  "cim": "Polygon brings payments to rival Base, even though its POL token gets no fees",
+  "link": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796305024,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "President Donald Trump condemns decision to remove the name of John Wayne from Orange County airport - Plataforma Media",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLVdkT3poRTEzZ0FQdjd5Vm9tUk5oMER0MUdORnFBV1E4eHVtZTVXTkFGT1FBWjBRNGVCWEdFMzRQWjhPcTlEWjQzRk0xUHBGdnpNN0JGcWdUc1N4LUg3cU1BbTllTHExT1BSaUJBa3NNSjg1WmlmREt2TkphRklpU0JFaVlnS3JvNWZxRU9meE91SmtIRXlDOGNYZWFQcXQ4Q2IyOGZ4Q2c2WW4ydGJ2ekJiWGZsT1pPdldRcXhzV0lzTFhPOWYtZ3FKUEdGWUFJUGU2YktncTg?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796304986,
+  "forras": "Negyedéves jelentések (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "PVH Corp (PVH) Q3 2026 Earnings: Revenue of $2.272B Beats Estimates, Non-GAAP EPS of $2.87 Tops $2.60 Forecast - GuruFocus",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeDlZWVlNcHRpQmxDM2xFdVdESmdwZzVTaTJHNkFjSEdWWWZ3dERsLU1IRzFnR1d1Q2h4TUtocHBxSzU0YVFiLS1UWE1EZ0h0QlBRcnZiWnlqWi10dW4yQjdIWWRWUWczeHdPRHdobDdKb1VpdVBoa0sxakRWQjdXZGhBNU43eFA1eEpVeE9ITk13WGJFTDA2R2JMcVZvVzVuZFdkc2Z5OG5DbDQzZnkzbVZoTHczdXp4dkxNeE5uT0sxNnpFTkl4TUlqbmtYLUZzTXF2ag?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796304770,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Kripto",
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "Broadcom expects $21.7B AI semiconductor revenue ahead of Q4 earnings report - Crypto Briefing",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeWliNXRFYWR1LXlqU25vd2NrWkdGb29CcE5VbEpBaWpPaWlPZVJXUGV2RXBicFBJekY2R2VYTWVrX0ZnMEtmTmxFV2RlSEZKbHhtYnVPNDNhNlhpNFllTXhBWUp1ckx2aUNmTWRfRGU0bmRpYXlFa2twbTZrd1FIZmln?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796304768,
+  "forras": "Bloomberg",
+  "temak": [
+   "Világgazdaság"
+  ],
+  "cim": "US Jobless Claims Drop to Lowest Since 1960s in Holiday Week",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-03/us-jobless-claims-decline-to-lowest-since-1960s-in-holiday-week",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796304720,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Jegybank/kamat"
+  ],
+  "cim": "Veszélyben lehet a bankokat védő titkosítás, nyomják a vészcsengőt a techcégek",
+  "link": "https://www.portfolio.hu/bank/20261203/veszelyben-lehet-a-bankokat-vedo-titkositas-nyomjak-a-veszcsengot-a-techcegek-881050",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796304709,
+  "forras": "Bloomberg",
+  "temak": [
+   "Kripto",
+   "Tőzsde"
+  ],
+  "cim": "Bitcoin Fear Gauge Hits Post-FTX High as Traders Eye $40,000",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-03/bitcoin-fear-gauge-hits-post-ftx-high-as-traders-eye-40-000",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796304540,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -19,6 +99,19 @@
   ],
   "cim": "Destination XL Group (DXLG) Q3 2026: Revenue of $97.7M Beats Estimates, EPS of $(0.20) Misses Forecast - GuruFocus",
   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOd0RmZlhIVFV4QUlJWE16QXJ4M1RLTjlqTXVPMlJSTkI4YTZldkd5Vk9pVjgyN1F5MTlmRXFpM1BnV2l6YmZxQWJfR1RoaDBUNFl4Y2FWT3FSeHJrcDdhQ000aXVNR1k3b1MtMTdkNkNjSVRJeXBsZFV3RWYwTGxnRUVDdmc1MkN2VV9Ka3NxUTVmWFJMZDMxZkdkWElqanoxZS1uMzVCTURrYWRGRzJyVkVrUUh3TTFPRGlrV3ZvUWpoTTV6X3R1eVVTNA?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796304454,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Trump",
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "Trump Is Serious About a U.S. Government Stake in Nvidia. Earnings Are Still Driving NVDA Stock for Now, Not Washington. - Barchart.com",
+  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTEtYdmxrQWpsa3FSYy1aYS1kVXkxbVQ0SUtfdjZkdTkwb19kQlhRcEhIWGZmRXJLOUF4M0swSi0xWDlqQlFxcnpaMFpITXpTOU5pTUVDaHdzaDNlX0N0SllvcjJqZFhxZGt5bUpvcU50VFA4NmNHVDFIcXVfNUhERUxCc2doNkpZMnNzMmNSZlJKRVlYd2dhanJRSlQ0RUFHcnJvV0czeTVXekJOd2JKb3g3Wks1ZlltdEhEUmZOZFUwcVpZdFd5eEZtbllhbE5BTkZUVFNrRlhMSjZfSHRCYzNERlY2RWRDNkVqUXNZUTluUQ?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -132,6 +225,17 @@
   ],
   "cim": "Build-A-Bear Workshop (NYSE:BBW) Releases Quarterly Earnings Results, Misses Estimates By $0.18 EPS - MarketBeat",
   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeGZBM0ZUOUpxbU9Fb1VoT0pkRnlmWXJYSThUUkgzQUdia05PeUdCemsyVFVvUzBnQXlJMXBKVThIakYxbUN4bi0tRmpKYW1mbFNLZ0l6RHc0N2dyN3AtNGJZSjJBZnhoYzh3eDBPX2FLcUVkNUJxZE5scWdSUENoVHZ1d2YwNmxIV3hkVG55RHlqY2hEVWhoTW8yWDAzRV9Ecm9OaHpWV2VkeHJBeHgyaXBFeUw2Um1sMnJ1REo5anhHTHlsV2pHbFRZbUpaWlZaNldIQktvekJ4RUo0alpfNDZyR2gwd0lXaFA5YVhB?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796303588,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Berkshire Hathaway (BRK.A) Stock Could Trade At A Discount Despite Its 102% Run - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWHhUcGJGckRaVjBUNnhpNXNFTG1wdll1cXpsakhOaXpJdnU2WUVKb0FIOGtHQ01BUVpBSVMxdm8yc2FwYk53ekdGQzVDMFlNMFJoNGpZdXBPdlh1VFExWTFkN2lpUERLaUVsd0hqOWh0a3hzRWxETTFIMHBULTQxOGN6aXpyMmFNUXNqSWxVRkd2MHBXb2ROV0lrbzlkNjNI?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -441,6 +545,39 @@
   "eredeti": ""
  },
  {
+  "ido": 1796301198,
+  "forras": "Investing.com",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Earnings call transcript: CIBC tops Q4 EPS forecast as revenue misses, shares rise",
+  "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-cibc-tops-q4-eps-forecast-as-revenue-misses-shares-rise-93CH-5064473",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796301088,
+  "forras": "Investing.com",
+  "temak": [
+   "Kripto"
+  ],
+  "cim": "Coinbase stock: bull and bear cases as shares trade near 52-week lows",
+  "link": "https://www.investing.com/news/stock-market-news/coinbase-stock-bull-and-bear-cases-as-shares-trade-near-52week-lows-93CH-5064461",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796301037,
+  "forras": "Investing.com",
+  "temak": [
+   "Jegybank/kamat"
+  ],
+  "cim": "Factbox-Key quotes from ECB nominees ahead of confirmation hearings",
+  "link": "https://www.investing.com/news/economy-news/factboxkey-quotes-from-ecb-nominees-ahead-of-confirmation-hearings-5064445",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796301000,
   "forras": "Trump – döntések (Google News)",
   "temak": [
@@ -493,6 +630,17 @@
   ],
   "cim": "Nvidia shares slip ahead of Huang appearance before Senate committee By Investing.com - Investing.com South Africa",
   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdFQ0OEpqc1NhalhPVDc4RG9VcWNRTWRQeThiR0JjaEpxX1U0NjVKcENla2ZZN0M2SFFiR3k5ODRCTWFndXZyLTEtOGQteERjNU80eTJBU2VpdkJRc0pMTk1iUVlUbWFyeHJUQ2FmcDZiN0F4ZWVsSGVPdEw0YnFFYXhWaTVPUkE3cUg2UzQyS0dDUDcyNGtYdFZiYUwzTERGZHhQZ2ZmN0h1UEgyYTdqMTA1NXVCbVJPSWtVdWtxR2kyQQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796300956,
+  "forras": "Investing.com",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Goldman shuffles chip ratings: Micron, MKS up; NXP, Onsemi, Camtek down",
+  "link": "https://www.investing.com/news/stock-market-news/goldman-shuffles-chip-ratings-micron-mks-up-nxp-onsemi-camtek-down-5064440",
   "surgos": false,
   "eredeti": ""
  },
@@ -754,153 +902,6 @@
   ],
   "cim": "Évekre megtébolyul az időjárás, Magyarországon is megérezzük a több ezer kilométeres jelenséget",
   "link": "https://www.portfolio.hu/gazdasag/20261203/evekre-megtebolyul-az-idojaras-magyarorszagon-is-megerezzuk-a-tobb-ezer-kilometeres-jelenseget-881030",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796299547,
-  "forras": "Negyedéves jelentések (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Lands' End raises FY26 GAAP EPS guidance to $11.08-$11.21, beats estimates - scanx.trade",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUEtUbDd4eEdYR01HM1QtazRhRFhFTGMwLVlETUdhM0VVWFYxM25rR0h5aDVFYXJWSFhTcGpHMHRCSnRiM1Zrb3ZIc2ZwRDN6c2U4OGRxeGR3aXZUMmtvZzdEMlROaW1VajhBR3l1c1lnbkd6Vkt0bUl4Wm83OW9qOFc1RzJ4UGlDbVdyVnRMTFdSRy1wNWgzUExfRnZ3ZE5vVVpmQ2IzRjdpRW5NdnVPY0pmNlJhblRlWFlIVnd6QWw5QQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796299381,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Trump Rules Out Deal with Iran: “We Don’t Need One” - La Voce di New York",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd01XV01pRWUybDJsTndXQmtiOE95MVlYWGJMaGpKU0RyQ0hhNUtpMmg2amV6SVhGUXNSclBZblB3bHYxVEQ5UGYzUWxwdDVxbUwtZkVjRUFtVHVKT05fU0dBdXY1ajFXTEVJN0dFN2VtSk91S1dQajBIQlc4ZEx2cnlDYk5DVUMyb0RsbXlSd3BGWmQzUlNhUzl3NA?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796299350,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "'It Is Past Time': Trump Posthumously Pardons Boxing Legend Joe Louis - inkl",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZUx2blI4ZkVFcDdpb25rb3Nodk5fUl8xVjFQdnlUTXpjRWQ2V211SE4zZnB2WFhPbW02MHUzd0FCMDN2MFQyUjgzT3BXdkhsVHNzTmszWFhnSG03ZkhSd1dZWDZkZ3RCOFVoTUdvYXgwdE41cF9UeEdHX2pvY19ERS1UVWxmbzNTNGxNR1FQZjdCMEo4XzFR?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796299333,
-  "forras": "Cointelegraph",
-  "temak": [
-   "Kripto"
-  ],
-  "cim": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
-  "link": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796299320,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Warren Buffett Said Berkshire Stock Would Rise After His Death. Here’s What Happened - 24/7 Wall St.",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS0Y1S3RueHZaWVg3Mk0xSy04NElzNjlhQ2pEY0pDV1NRQlB0dWFNOEJXTUkzQXNpanhaS1ItUWhrQjlWSXZuU2h4b3FlcF83dkNUSjF5RnNVX25TWWdDSXdUOURmcWpSNHA4dFNxNjdORjMybTZYWUM0Z1U5SEFDVXZ0OGlEdExIU1BfWWdRWVF4ZHhtMnRMMGxsSmpDWHFRbGt3TWYwaEozRnFaZi0wVjRfb1VqNHJFUGZacjhjMVhxWDJT?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796299201,
-  "forras": "CNBC",
-  "temak": [
-   "Kripto",
-   "Tőzsde"
-  ],
-  "cim": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
-  "link": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796299200,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Gadi Eisenkot’s 48-seat gamble has Trump’s ear, but not yet a majority - Washington Examiner",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONW5sMnFMd0lPSzdCWV9UeW5xZnBlMW0zbXZ3S3U4M0pLaWVzZ044WmstaVFUTXlEWTNTZ2Z5MmdnZDN5R2Y2c1dJaUlNenVocF8xX3JZM3QzNVR5NWM2bXN5N3NSTWhlXzluNnlZSFljdlFjUXZkYXItc1poekNROGttM280YWlLREdEVWswYkJpcjdCb1N4ZExn?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796299200,
-  "forras": "Trump – beszéd (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "ABC's legal victory among rulings that discredit Trump's assaults on free speech - Chicago Sun-Times",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSDVNQWRGbjNEUGF3UE1mcDdRbFpqd2I4ckxaNTlNYkpFM3hRLUNzVjc1bmJKVElkQmZmRWZaQjhCZEJRLUNpN0dVUlNka3JmN3lISXhyX0ZaLUFiLW9JWXVtbWh0NlY3Rno1V3AwRTkwWERDNnkyYUhybXpUWGNXMnhYNnJNbWZOSmRzZ2duWFFlQ2RpSG41Z212TDNHbXh3RV9xSFNqV0k1eU0?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796298982,
-  "forras": "Negyedéves jelentések (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "TD Misses Estimates as Wealth, Other Business Lines Fall Short - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOC10ZlU4TjlTdTN5WWRjTUYyT25OWWlsTHEzUVpnNEtvLVdDMXhzUjNjTHdvR0VqaV9zX1FLa256QkRkMGdMbUZya3JvZjdPbjFfeENZb1ZaeGlBS291alU5QjN0dVoxbWtaaXpaeEg1blo5Z3ZSVS1hYzZLMWhyY3M4MmR3M1NPcm1hdWpLTjRaSENyTG56OVh5cE01QQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796298957,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Jegybank/kamat"
-  ],
-  "cim": "The Nasdaq's \"suckers' rally 3.0\" might be reaching a peak as focus shifts to US NFP and FOMC decision - investingLive",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdXJhclR4cEhiZi05OFVSWjNFMk1haDNNeklpN0xWOXpteW9Ka1dDaFViMEtPbHI2THplRE5yWm14cktPcjY2eEoycHktRU5uSmhKNGpBaFprTjZIYnpKSFBPbVVmeUdROS1fRVREb1NUeG54X3NIbFJNMTIwLS1oRnJSZHJtbmQtc09idGQzcEExdk9SZ2thT2RqaWRlQXB6TkVaWFNicElvNGZTQzNsT3JNYXRDY0E3STJGcjd5ejhDRENVQTRHdVJYNi1JQQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796298905,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "Nvidia stock forecast: Will China chip investigations deepen selloff? - Traders Union",
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd2dKY2pmVEFjQW5LQ3dfQnlDd0l6Qk1yX21WdlJicElxSXJxWW1BSy1rWnJBNnVPQlZpWHJSMV9GQnBWX0x0S1VfVFdxeGN6eEw0OG5qNDVtaFpuM015UmVZNVVmd2dBMjQ5eVUwSDZNdmlFdmZJbVNsR2VCMVN5ei04VQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796298855,
-  "forras": "Negyedéves jelentések (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Lands' End Inc Q3 revenue misses estimates on slow holiday start - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOXzN4djcteEp2SmNDUnJvdnFQVTFXdTNFUHpYRlc3ZEE5ckFUYVdtZVVUU3cyRlZEZDRXR0ZyVEFzbFY0V1RIN1JDZmhBNWhxUmpQaTNaZnNLcmFzU2F6dXJsMXczcVBEc0V0dW96M2htN05pdFhfWHdfaVBHb3R6eEFCekU2MDNhT1U0YW1YZTZFQ3E5eGs0UXU0RThnaEZOaEQ1Y3JNd29aZ3FuMkZQNVFaVlVIVTRCWmFWSWNXRm9sUkYxdk8tS1hzek9GUQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796298673,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump’s White House Invitation Goes Awry After Jalen Brunson’s On-Air Response to Knicks’ Decision - Atlanta Black Star",
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcldYQTF3RFZGbWs4LVozN2NCZmJjQW55TDBJRjllTzlTeV9wdXFaUVdKUDd0N29DUjFSd21sTUhiaGJ1Qmp0ZEhhbWI1SDBZOWhzRTY0U0MtZEpJZGs2VTF3aVJCS2dGdkVWdTc5LUxES2lhMzBNMGgwaWVHeHhKajZqVUlGUEI3WG1IbUc5V2V5QlZMVkt1ak14QkJPWFp5QzQwRjlmbGk5bFotX0R0ZGJQRFRvUmhxcTVHX3ZjZHR6cERYWTBJTXFGVlpCWHQ1T3c?oc=5",
   "surgos": false,
   "eredeti": ""
  }
