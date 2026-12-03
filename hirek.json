@@ -1,5 +1,141 @@
 [
  {
+  "ido": 1796318001,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Nvidia stock turns positive, adds $80 billion in market value as Jensen Huang testifies - Cryptonews.net",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBONEtlYkpBLWJraWh4RWVkb0tMa0ZmbXhsX2NrVmE2empHVzBNVFRsOUt6OFFtVTNRU1d6OHl3RW1Xamcxc2hhOWxsQmFmZ051TWFnRGhod2xMTzQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796317840,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Want To Impeach Trump? His Crooked Pardons Deserve The Ultimate Sanction - National Memo",
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ybFBMdThsOGhtWjBuQloyTWNBWGtzVGFVNy1KQnlvcjhRT19XWlBwcElpWGNxRTZvSzJId25SYklRbjdpRFlzdzFkWlFCNlozQ2Y1cWdWcjhXeUtV?oc=5",
+  "surgos": true,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796317840,
+  "forras": "Trump – beszéd (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Trump Is Waging An 'Astonishingly Broad' War On Free Speech -- And He Keeps Losing - National Memo",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qLXVLVWxoNFZQbl9ELVFZbHhZdjI2aGJ1Y0JoQzZNajZsQXA3RWEwcVFBOUc3c0NxTk44TWt0Mm84NWVsZGpOTkxjU0Jzb2VzZ2hZN245NHpaaGlQczlsVkVBUUpCbmc1dXNaMUpR?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796317639,
+  "forras": "CNN",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Special New Year’s Eve meeting could deliver Trump big wins on his controversial ‘vision’ for Washington - CNN",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeG12cUJMQl94SHRrWGZVWTRTRTNPOG4yQkZDdEdCZ1dOY0JvcTdQNHRmU1E0eUd6eXR2eTlSNzgyb0FObmhScFRyU2JnZ2V3a08tV2twaGRKTmdlSWNFNC0zeWtNQldDTHpYaHNpVVJUT2UyeGR2UHdUbFJjby1BaTdIejVFY1VrOWZfN1dkYXUzdHliMjZpQjB5MGIxSUVBVTFIaEhDa0FoZDlZenRQcA?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796317620,
+  "forras": "Wall Street Journal",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Millions of Parents Aren’t Claiming Their Kids’ Trump Accounts—and a Free $1,000 - WSJ",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVGQ3aDFKNUo1aXQwX1Q4N05xdFRaT1E0d2hOUVJHVGdoLWNsZUVickVXZzZNZXllN0J3bzlQWUJTT3puNGk0Vmw3RDV0YV83a1dvRGtzanJvLTBORWV2c2h0MExJR0NTcGo0R0lPNF8zUWZkY3p3OXJGcWJfMmxQX1NLaF84bHVBS3R3YWFQd05TTk8xVXVTb1JMTDlzUmdSM2ZFc2dZTDgwZnFfdjA4Z2h1Y19RbmhLTnlJdnFEZw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796317532,
+  "forras": "Trump – beszéd (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Watch live: Trump delivers remarks at Interior Department - NBC News",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX2txQVpLRjVGM2k4SnpMcUpqLXZwVFRmaWgyc3VCeFNlbUZfM1VKWFR1d1c5YVRfUEthaVJTUGd4OFNpYjMyTlB1STVkNmhpcVh5ZWxlYUJuVWN5RUoxc205ZGNqVV92ZXk2RDNjNXFmemNBdXZzTlpsNEZ2bF9xUGRkcWtIbDhqeDFSb1EzM3hOUFZZOWRkREJ1aGM5RTFB?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796317493,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Kripto",
+   "Blue chip"
+  ],
+  "cim": "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves - PBS",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSnRfUS1PSVBEWW94U3BQNk0zNF84UnZnMHhVRlF2TEtLQ3dOaWhETG01Smh2MlRkR244NzNvQXlGWXR4Y1VwTVJSeWJIVWhMMVI5bDFUMVYycTFKa2VCalU0dllHSG1OZFZsWVJyQ0NzYlMwV1E4OGs0N0txVEhrR1ptS1RkalVaZDJBNHVhZHRuVUNVQU9qZFZiR0lwU1RzWlBKbXVlSjhEWVkzSk440gG0AUFVX3lxTE9iZ0Q5dVZrNDJRU1NOVWNhRGpsOVlIeDVidlpEYlJ6OWZNREJHamlvNmNsR2FsNFBQNEl0bUl5UlNyMG5NbUJUUW5fckh1WDRYU3A0dUl0dzMtOHoza3B3bThhelBobV9hWEpuU29oRkFFNUZIZ1dfOExhR2VYdGd6Z3YtcG1KQnVXRU42VzgwY3RTZUE1STFiU29sRy1GMHZxclNad2k5NGF4RlZZWnExZ2JoMA?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796317418,
+  "forras": "CoinDesk",
+  "temak": [
+   "Kripto",
+   "Tőzsde"
+  ],
+  "cim": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+  "link": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796317261,
+  "forras": "Bloomberg Politika",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Huang Denies Knowing Trump, Officials Were Invested in Nvidia",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-03/huang-denies-knowing-trump-officials-were-invested-in-nvidia",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796317200,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Ne temessük még a ralit! Ezekben a magyar részvényekben látnak fantáziát a profik",
+  "link": "https://www.portfolio.hu/uzlet/20261203/ne-temessuk-meg-a-ralit-ezekben-a-magyar-reszvenyekben-latnak-fantaziat-a-profik-881066",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796317181,
+  "forras": "Bloomberg Politika",
+  "temak": [
+   "Trump",
+   "Blue chip"
+  ],
+  "cim": "Trump Says Nvidia Investigation Should End If ‘Nothing Is Found’",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-03/trump-says-nvidia-investigation-should-end-if-nothing-is-found",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796317059,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Attention Micron Stock Fans: Mark Your Calendars for December 9. A Massive $35 Billion Catalyst Is About to Kick In. - Barchart.com",
+  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSDZnNHNwT0RSVk9BaHJlU3doX0dOcVNhRU5tWC13SHdpYjJSNmR6UVV2eHFseW11alhiNWhZRjVqZWtHdzA0aGdncE8wdlVBbHdudWt4MFJ4eGJHR0hpVFpkUzMwNHhDdG5PVTlrc3U1OTdlVXRsaHVLZ1BqVGN0VXJyc29lcmphd3VURUd2OWo0RjJYUzBjZ2NKMnlZbEFEcGNPa2VKSVZsemVDWlZibk13MDZ3YkNwV2ZRTG93MTNuQ2dyZ1hYZTVTTnp6TXRYUGxxLThrcjAyaHBMTWc2SVFaOWVmQnZUSEFsNw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796316935,
   "forras": "Negyedéves jelentések (Google News)",
   "temak": [
@@ -59,6 +195,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796316496,
+  "forras": "Bloomberg",
+  "temak": [
+   "Jegybank/kamat"
+  ],
+  "cim": "Bank of Canada’s Prima Model Risks Overstating Inflation, Economists Warn",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-03/bank-of-canada-s-prima-model-risks-overstating-inflation-economists-warn",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796316459,
   "forras": "Magyar cégek (Google News)",
   "temak": [
@@ -105,6 +252,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796316300,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Inside Track - 5 tips for building AI agent workflows: Guidance from an IT pro at Microsoft - Microsoft",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNemVveEo4NjNfcHVFaGJ5ZFFRc3h6WG9sdlExd1Q3c09OOU12elpJeFFNR1RyNVRPRkh6ZG11djZCMWxxMzZCdENDRGV1Q1QwTjVPY3FJQWl4MkxrMkZkd25MYy1yYWZUU1FnTWdQR1duTHRuRVZqRjFRc0h0WDlUUHg1MUdLSnVNQktSb0k0YlVWNU1NOHdJUGNxYWR2Vi1lTEtVVFNKckJuTVAxdTRZb1J3azhGQ2dHekxF?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796316208,
   "forras": "Trump (magyarul)",
   "temak": [
@@ -112,6 +270,18 @@
   ],
   "cim": "Donald Trump politikai befolyással vádolja a Nobel-békedíjat, miután leváltották a norvég bizottság elnökét - Informat.ro",
   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTFUxYzZ6RW5WY1lIbXExRnZpakdVcEFOSWlFbmUxWHlBVmlYb09uTnplNDltd0hkWDVlT0plM09WVVBsTnhTZW53UnpLNW13MkNOcXNZUG9LdVA3S09uYWdjdHFRcFhjeDdIbXhPd0dvcEdtLVV6aUstc1Uza3J4WFROSG9kZV9nWGFvaVFwbWQ1bzlFaklEaVJTbGVubWswV3Nv?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796316180,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "Tesla Annual Meeting 2026: What to Expect on a SpaceX Merger and TSLA Stock - Barron's",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94V0ZrT0dVTG5abFJWLWhJZ2R0YWo1S3RJR1BVcFl1RTdPemxxSk1rV0s5Y2dBV0F1YUhsOTQ3LTJjOWJvck1nUEJUd0ZKMG1HNFN4Qmw4T0JuejBoeFY3RWpjVk1CcXpKdU9wM2hiTjlGU09ndnhoZGtuaGg3NE0?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -149,6 +319,19 @@
   ],
   "cim": "Nasdaq 100 Forecast: NDX rises amid Nvidia scrutiny, BTC tumbles - FOREX.com",
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPamVESDR6SkpGUEdtSU8zWHNYZmpWMmtnQi1pY0VaU2g3clBQcVc0TjNkR0kxSlZYd3pKbXhwd3dhbHdFR290d21Xejh4U2ZoM2lNNEtwOHhJMHhBakFSVDl1VEpUTklEbV92NlotemxaVXI2Z09IVFcxS2llcWE0a1VhemJYLVN5Z2tGUnJVNENCWTU1a2J1aVBNYkpLSUtYRlNvQWItUmVvZw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796315895,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump",
+   "Blue chip"
+  ],
+  "cim": "Jensen Huang’s Senate testimony: What he said about Alice Huang, Trump’s calls and Nvidia chip diversion to China - Telegraph India",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQXVySkdudUw5ZTRBLTk1X1pSMkNSYjBaOEdxbVBlZ21HRExlY185YldDV1QzeWpMOVVILUd2a1puZEhsb2plQXVIQUczNkZZVUhKVGNIT09hZkpLY2dXZ2R5ZFRPQ0RDZV9obG5aVTNlZjBQNEpfb3RIbmVDRHloazQ1bF85LXlic181cmFuTjVNZTh4UlJtU2FqS21WT1ozems4MDdkbjRUZjlaT2ZaVWdFeFRSZ9IBuwFBVV95cUxOcWJpaUI0eVAtc2VneV9BblNYOWFXWUpVc1ZxS21YbXVsbnVNTy12NEUzc0pWb1NwbUtJOURCd04wR2w1T0pJU0ZrZVEwOUp5TDdHQkczemhlMXRiX3ZvLWRhQ1phNHBlOGRuN2kyYzdpSWpxVDViYWdTUWF3cnhNV09xbDBaQkhXc2drelY4YUtXUDNQUmlkUFF1d0JpZTlua2tmbUV5UzZObmowT0oyVmstbEd5a2JEWXpB?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -470,6 +653,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796313830,
+  "forras": "Investing.com",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Ciena options signal 13% move ahead of Dec. 10 earnings",
+  "link": "https://www.investing.com/news/stock-market-news/ciena-options-signal-13-move-ahead-of-dec-10-earnings-93CH-5065113",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796313809,
   "forras": "Reuters",
   "temak": [
@@ -488,6 +682,17 @@
   ],
   "cim": "Prediction: Alphabet Stock Could Deliver 30% Gains Over the Next 12 Months - 24/7 Wall St.",
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVjlWajl1aE0tSEhhQ2I4aDhHWFpUMUNrdGpZemtuUlBDRjdzMGdadVFnUG1ybTJyMDJDVjhNWkt0Nlp3RG5leDlyemVDLUpNVkJvbTROckJaUkhBNkZKejF3TjViN1BjcV9NV0t2WWV0eGFERHloOXZqeEpVakRWTW1UVnRndG5mRlItNWo3TDlibEl2Wk5odE9oS3hselFPb0JmUk5Kb19ET2l4c0lPdkxXNlVrbTA?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796313755,
+  "forras": "Investing.com",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Planet Labs stock may move 12% when earnings drop Dec. 10",
+  "link": "https://www.investing.com/news/stock-market-news/planet-labs-stock-may-move-12-when-earnings-drop-dec-10-93CH-5065112",
   "surgos": false,
   "eredeti": ""
  },
@@ -594,6 +799,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796313363,
+  "forras": "Investing.com",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "EQB Q4 2026 slides: PC Financial lifts EPS 88%, beats estimates",
+  "link": "https://www.investing.com/news/company-news/eqb-q4-2026-slides-pc-financial-lifts-eps-88-beats-estimates-93CH-5065101",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796313331,
   "forras": "Bloomberg Politika",
   "temak": [
@@ -692,221 +908,6 @@
   ],
   "cim": "Meloni Echoes US Trump Accounts With ‘Piggy Bank’ for Newborns",
   "link": "https://www.bloomberg.com/news/articles/2026-12-03/meloni-echoes-us-trump-accounts-with-piggy-bank-for-newborns",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796312582,
-  "forras": "Negyedéves jelentések (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Why Vestis (NYSE:VSTS) Opened Higher With a Gap Up After Quarterly Results Beat Expectations - kalkine.com",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQalZzSFRXMGllcjE0b0FyMHBFcHBHVU1qLTFnel82WElseDFDVV90THJFcnNqblRXWWVzUFF4aDJHcFBkbWpHcGJUUGpDZmZZZm4xZUtzckZCaFZ0aTJOT05DUkpYT0JGVnJvdUtiX1dSakt4LTB1NUc5TDVrQ2JoeGFSZ05XbkE3MGx5bWh6amNOakpFZm9TbG9fLXJQVGtmbmE4dVQ2LVFocDFBTXpMTENDN2VZQU9INnZUblFjZV8?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796312580,
-  "forras": "Magyar cégek (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Jobb is, ha elteszi magát holnapra a tőzsde - Privátbankár.hu",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT01FRVFZSDV3cUhMMko4aTZrNEV5YVJuRXRfQld3MjFTTHFITVZGbElrRFR0YTBoVDdial9CVzRoY3JGNHhCeUpvalVuSUZnN3FfaE5idUZqRWFtbkdyWGtySTIydWNnREN1cVNxWjhvaDNUTUlIa3FhVFhOclkzbEpUa1lJZi1fNFhfYjR1ZWM?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796312580,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "S&P 500 Morning Wrap 3-12-2026 AI Security Concerns Weigh, Cybersecurity Stocks Rally - Kalkine Media",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeXdLcFg0NFdCQVNpYkZRVXA5Q2k1VUVFUVdPbk9rb2ozb1FTaER6U01rUEF6NFhEUTVVT3Q3QV9VNWxIMkVQYlV4Mi1SYlV3S2M2SXB0VFB6U0pTUUdTZXhNbVVCRVVXYTI4R25HU0ZDcERnQThUMmRPb1F5eWs3Tjk4bFFqWFM0enAtRlU0QXQtY0NvMGtXUjZKaEFxRjVZUV9ZRzRablpwWjFPcmlPMDZWNXBndHhHaVJHTUtsYVJpQTFqZ1hXQQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796312520,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Nvidia's stock swung sharply in 2026 as Jensen Huang resigned and returned - qz.com",
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMWdjb2dwbVhtam1KUHdVaDVhUnhoWHVibll2cXoyRHo2THdhRE5haXE4VTlyaldjMnhQZUpwcW5ESTlOZUZULVNlVVpEVmFYa0lidGJERVdmRVlOdlMwbnRYQnU4Y3ZTaG1iUExmUHpZUjlBcEpOVXgwM2k2UmY0S204MA?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796312349,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Donald Trump Crossed a Red Line No One Ever Expected: Iran's Economy Is Now America's Number One Target - National Security Journal",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQTJXVHQwc0FxSmk5Y2daRmhuREZrd3Z3ejlTZ0J0Qzh0aExjNEozaXBPaGF2TERLNnpSNkpQZ0RDbnBhQTUxbVFoUGhYRzVoZEFDVHUwa2JGRXE2aUQyZE0yZGFuZVNEWlFfLW1xWnlmb1dnM0xBOW92VGRHU0dRazNCWGFhOUZYUF9jUUZrU1pUSXliTzNobE92UllsZ3lnRnRyYW1QaGVMNy1Lc0F4dlkyOFBoc0gwWVpiaFFiYzNxVkpYRkRRQ1NYdDlhUzJPM0hr?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796312242,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Trump",
-   "Blue chip"
-  ],
-  "cim": "Senator Warren calls Trump ownership of Nvidia stock 'huge corruption scandal' - marketscreener.com",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRjdmOW5LWkRtWVVibmRmQlNXSzNJbWJSSWFyNWZiZ3pNN2Y2MmRHdUF3MFJhdkxpenFHWEdZUmdfMWYzckNEV2ZFN0F5VUZfOHlPYzhyMGl3U0pKVVhoWnh5T0hGVUNPSDlNQldSWHZqemFUNXUxaGdrY2JtemNWalVqTWIzTWpodkQ3OUZsYzJKMTJKSG1iemZCakFJR19kNlEwdzJ1UUt6c1FEVEJ0OTgtODA0ZUNIcmg4d1VyZzIxdEJzODJZbQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796312201,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Kenny Polcari says there's a 'fair amount of risk' tied to Nvidia stock - Fox Business",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyYzlGbjU4Q1ZNR0JOc193UXprSXlKSXpQejBiS0NMOFM3Q0dyTXZCNE9SOExwZEItenBCakwzTUZzV1lVbUpqT21xYzhfMlk5UjR6SWRHN3pxdVU?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796312191,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Microsoft stock slips on outage costs and AI spending concerns - StreetInsider",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdVVjNUNuamUzSHphUExrR0R0SW95Y1h4cWJFbXZndW1aQVlidUoxcUNnemZzamJkNjY0dlU0dzdUelJqbmlKWlJoVTltY2M1T0NRZEhzSS12cFU4dzM1SXVGQ1k0Q2xMZlBTZFBqaVlYZkxfVy04eTlBOWZmV29saGxFVEM1Y3ktdFJNUEFoUU5sRjA3dFc2eTJkRUdldElIdTBvU3VtMzdNbkZzdmIzbWMtR2pNQ28?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796312180,
-  "forras": "Investing.com",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Earnings call transcript: REX American Resources posts record Q3 2026 profit",
-  "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-rex-american-resources-posts-record-q3-2026-profit-93CH-5065077",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796312149,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Trump denies planning to sack ‘Bad Ass’ defence chief Hegseth - South China Morning Post",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeVczZS11N0NzOGl3eU4yZ1dqQ3pfakZBMHEyQkloNFV2RUV6bld4Yy1SNGt6TDlETlFTVWRIYWdpdWFUT0luaWNlTWhEYkRhUTJxS1U2c3AwYUZIQWJWT2lZYjZ1WE5NNHpXcjJwelc2SmtBZjgtRkFCMjRJTlRjVEp6bjdCYS1MaTk5X2xDWmtabnNaNmxvcU0zUGFvcmZfOG14ZVNRUS1qakRCR0RMeTU5Z2wydGt0QlU2Vjh6aERTWXPSAcMBQVVfeXFMUGc3NmZfdFJnSnRQUWl6cnBtNFhadlVVU2MyNnUxSG53Zmd3MnViX19ZbTE5dkJ1SF9taE5VdlVQYjRqR3FTT0hxbkRWX1BURnNTRnY2bklVRkI3TjYtc1FucTFCZy1HdDd4dkxZMmMtSXV5a2FZZVhtMjRjVUNybzFLbDNMVlFpX05IdXFfWHNPdWMyRS1za1c3emRSSUNXNXFuWEt5Mkt3TmthMWI2c1V3OTc4MkJqckRzZS1iQmxfaE5j?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796312062,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Here's How Many Shares of Nvidia You'd Need for $1,000 in Yearly Dividends (It's Far Fewer Than It Used to Be) - The Globe and Mail",
-  "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQelpjMVRpaEltQVJxTGNvRXZkUnRUMnprUjdEeDFTLWF5YW1KUUZBMlQtMlN0SHlhcHdDNHFJZldfbDVPRUVjYjVKOXlEV1VIaFJDbDh6eUZodkNZMGtZMTI0dDMwZFkwUWFlS3UxOFdaUVl3Z1BlRnBoLTFJS1hELWRtRXZQSjc2eWJjQzMwWjBPT1BGUmVIMElIeS13aDBvRHVYWjZDUE5MWnpJLVpDek5aRHVzbWRmSVJfOXU5bmx4cWlUT0dIME1fajRsUjF2VDFDUVg5SmprbS1IcmxReU9PTVFSaTNKMzFfUC1TV1lMTmozU21NTEpxSUw3U0VhMUstZkVtcUtYMFpaSEYtQTM0Q1daMTkzazlQLTlqYw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796312049,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Kripto",
-   "Tőzsde"
-  ],
-  "cim": "Bitcoin is crashing, cybersecurity stocks are soaring, Jensen Huang is under fire — and Wall Street is getting spooked by a chilling warning - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPUjhOMkJtX1dXQkFTVEd4LWhLN0FiaWJLU01NNUtxLWc1VloyRlJjcHBnQ0VwSE1MZjJLcnIzRmdzSExCVGpwSXpHWmUwUl9MbjdjaU5aNGx4TXN4aFRBWEJzWm95MUk4Mmg0alQ1Yk84LXBjQ2FuZk1Wa1ZXY2dBblVYaVpCUEFKVlBUb2lBR2NycXpiUmFYXzZiVTlPTTVERG1ieXUxUVdrMzJaemVpRmJpRDZmcFRxUXpPTXFtRW1CdnpnaEYxZ3N0RVliaDZ5UUs0dkdCZ3g1aDBPSlFUOHQwVnhJOHBBU1VZLW5RSlozUDFlZUVxMWhZN0l5VFI2WFJsZG1vblVmdDBiUmRpMzVHcTNpd0VjNTFRM203Yw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796312025,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Why is Microsoft stock sliding today? - Investing.com",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcTJKbnFNU1JTYWc0Z1BvR3BsQ3ZWcldtWkVvNTc1X1V3TGxyUVZLamFjZGVWbkNjLVRJYkl4N3g5UWlCWTNWdnQ2WHo2aGNoUEdlRldibDhmUHV0eTdDVjdJNm5XaVhsc1ZTUDNtOXVNWkJ6cUo1T01OMHhadXpRRUhNOXljRWY2MUQ2NGVNb2I3UkJKeE1DT2Rqa1FZOEk?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796311980,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Why Meta Platforms (META) Stock Is Down Today - Quiver Quantitative",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUTNYZThZNEViMlRVM19hTC1BX3lXam9Ldzc4dTVSRkF1QXdlbDNhell5SW1KTEMwWDVxTUIyNC00YzdLQm10TUYwbWlBRFlqQW5qdDZYdWhxV3V6V21ISlZQNDVpNk5nNWdleFVXUHFSMlotbWVmUG1RTDZyT1Z0bmVJdE1zX0VpMmc?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796311975,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Trump backs Pete Hegseth as defence secretary, says US is ‘kicking the hell out of Iran’ - شبكة تواصل الإخبارية",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wckxmdTlvRTZJS1RRS1lXbGt1QUYtbHl0QzlldVIwRmt0NkdORnlKLWtBT0EyVXNoeHV4UUFqZXhlSjFoN25PYUx1anVKMXhmWWhB?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796311974,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Why Nvidia Stock is Falling Today - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTmxVc2xrNFZaNWZLcThPU0RaRE1uY2gxVkZUemduZU9HcU9ndEo1VnR4RkhVWWo0TnJIM2swWWVHSUFfdzVLMzFDOENrcjdBUFJiU3BRcERHemU2YzVmbm5qZVZUel9tRFEydVJpeUtKb2ZndG5TTGpFQXp2OWJqejBlcFVyR3RTZTI0cmhoTVRqb0hZTHdWVQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796311942,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Trump announces unprecedented naval blockade of Iran without resorting to major military force - صوت الإمارات",
-  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQk91ZFJ1Q3lnQU1jVjFlWldKdHAtU3dzMEdxWkwyRUtwb1JyazIzdUlpQ2h1OXU1ZGJQeW5uSFZjZzNPSFdnbmNJRVNwMTJVanI3a0hzNlc0bXZfMVVNSWtwOGhXcXRzQWg0cWRMTWpEQnpJX1FWaE1tQkJNREVMRWxoUTE1OGRtN0MxUFYyREhqMGF6Tm1Qc2VIRVQwaTdrNjQ4MGJXeTZiMm5qbUZPc2pWSVhPRWpvSXdhYmRNTnVDU3g4d2lncTNId1ByYmk5VnpHVUV6dHlFNl8tSExJ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796311895,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Why Is Micron Technology Stock Gaining Thursday? - Benzinga",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd2pOQ0ZWX2VUd0JNQmZRWGpxR0hyNWlSckQzd1oxbTBCcmg4TUdPNDlrcWtHSGZicU9HalUyV1FXcFZZa25SODVzeV9nRk1QR3VLWHJYTjFzY3NLcTAzNlZFcHBJRENwdGhkLXNsWlVnQlltVzJRbmJPVGhkOHd4Zk9Ud1NmQ2JQRlN1Q1RkRmp3d0RqR0J5MlUyaGpXcXdqTXFGQ3RFUXlrYU9MbHRQS01icGNrUno5Q2c?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796311860,
-  "forras": "MarketWatch",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "They lined up at 3:45 a.m. for the Jensen Huang hearing. ‘We’re here to watch Jensen get raked over the coals.’",
-  "link": "https://www.marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211?mod=mw_rss_topstories",
   "surgos": false,
   "eredeti": ""
  }
