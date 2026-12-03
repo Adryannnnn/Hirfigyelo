@@ -1,5 +1,31 @@
 [
  {
+  "ido": 1796290380,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Forex",
+   "Jegybank/kamat",
+   "Világgazdaság"
+  ],
+  "cim": "Bemondták, meddig erősödhet a forint és mikor jön a drágulás",
+  "link": "https://www.portfolio.hu/gazdasag/20261203/bemondtak-meddig-erosodhet-a-forint-es-mikor-jon-a-dragulas-880990",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796290260,
+  "forras": "MarketWatch",
+  "temak": [
+   "Kripto",
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger",
+  "link": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796290084,
   "forras": "Trump – háború (Google News)",
   "temak": [
@@ -101,6 +127,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796289151,
+  "forras": "Bloomberg Politika",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Ezra Klein on Bottlenecks and the AI Boom",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-03/ezra-klein-on-bottlenecks-and-the-ai-boom-video",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796288640,
   "forras": "Portfolio.hu",
   "temak": [
@@ -157,6 +194,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796288096,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump, Jensen Huang Consider Joint Public Appearance - Tempo.co English",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLVlHS0hmMnlsZ0RDRFY2ZnBFSDdQOFM3dmgyQWJ5MXdIczNhQUlWaWNVcU9lamtjclQ2UDZFYXNNbURUamVoRGszZ0dVV01wSFdla1B0RTZCQjhPTXdMZGM4aDZVWkJkQ3dvandJQ3VuUDNodU5hMWN3V2ltQXhXalBTV2h3SDg0eUpnRA?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796287242,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -198,6 +246,17 @@
   ],
   "cim": "Aggódnak a magyarországi akkugyártók a kormány keménykedése miatt",
   "link": "https://www.portfolio.hu/gazdasag/20261203/aggodnak-a-magyarorszagi-akkugyartok-a-kormany-kemenykedese-miatt-880968",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796286960,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Cathie Wood's ARK Offloads $6.2 Million in Tech Shares, Cuts Nvidia, Palantir, CrowdStrike Stakes - BigGo Finance",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sVld2Q0dSZEl4ZmEwU2tqYkl4R2FIeHNVdGl2RjNBMmlteEVzZVpiYVdnaTB1UDNDanZHZ1hNWkVPU09FRm10QURlVXN4aWd6SXBYamdVOWdPZV9nSndvQWlySUQzX3l0Xy1YZ3lYbDhzLVFvS3c?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -289,6 +348,17 @@
   ],
   "cim": "Nvidia Hearings: US Lawmakers Say Jensen Huang Contradicted by Top Lawyer",
   "link": "https://www.bloomberg.com/news/videos/2026-12-03/daybreak-europe-12-03-2026-video",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796285553,
+  "forras": "Magyar cégek (Google News)",
+  "temak": [
+   "Forex"
+  ],
+  "cim": "Befagyott a forint, csak a dollár tudta megolvasztani – a Richter mellett a politikai papírokon sincsen fék, folytatódik az eszeveszett rali - Világgazdaság",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNamNXd2VRMmxCZlN3SHlYUkJZU3JIUkttN1FVMTNJaUg0RUg5dEF3N0ZvTWVMN0pudDVSTUxxUmNYdWhWbll4aGNqaU5IbUFOMHFNTHNuSFJ0MU51SjlEXy0tWnA2d040YVhqaDExV1NhYk9PS1lwcm1LLWFKc3haTU1DRjAtVzlYbkJxNWdXYTZ2VGM?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -585,6 +655,18 @@
  },
  {
   "ido": 1796282768,
+  "forras": "Trump (magyarul)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Trump bejelentette Oroszország részvételét a miami G20-csúcstalálkozón, de Putyin jelenlétét nem erősítette meg - Informat.ro",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWXBlYW5LbXlBUTJGN3l6LVJ2YmVvXzJXeHdQaWk2X1VVUkN3UlFvQ3YwLVI4bzZySWh5R1RZOGQxTl93OVlmc0ZCaThhUWpPbDFQOUdNNVFodDZsaC10NU9xM1ZxWHpwQmo1ZS1IM25FdnpCWnlvSmpBekNnUnI4V25ZRnlDRUpxeVU3dl9PSzJjSklkN3Z1RW14ZlA3MlB5Skw5Vw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796282768,
   "forras": "Trump – háború (Google News)",
   "temak": [
    "Trump – háború",
@@ -820,85 +902,6 @@
   ],
   "cim": "Dow extends longest rally since May 2025 as tech slump drags Nasdaq lower - FlipItMoney",
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQckpaandBRTNWdnVwR3lGTkRqWDJ3QjNlbjR2dDNqNjl6TFpDQW9wcGpTYUNPZm9sLXNlZHdqOVl4WHJaYTVYS3B4N1NMN3JQYlBJREN5UFltOEYyQm9kT2JMMTdwZjVldG95UUV1RWZoQmNhWFdPb0pwcW12dE9hZ19NNGNUX0lMa3V5MWlTX3VSY0lCaWk5ckNzTEZaLXFLMVE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796280193,
-  "forras": "Investing.com",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Earnings call transcript: AJ Bell lifts FY 2026 profit, flags softer margin outlook",
-  "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-aj-bell-lifts-fy-2026-profit-flags-softer-margin-outlook-93CH-5063480",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796280060,
-  "forras": "Portfolio.hu",
-  "temak": [
-   "Tőzsde",
-   "Jegybank/kamat"
-  ],
-  "cim": "Újabb nagy emelkedésre számít az amerikai tőzsdén a Citigroup",
-  "link": "https://www.portfolio.hu/befektetes/20261203/ujabb-nagy-emelkedesre-szamit-az-amerikai-tozsden-a-citigroup-880938",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796279788,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump rejects decision to rename California’s John Wayne Airport amid controversy over late actor’s comments - AppleValleyNewsNow.com",
-  "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQWEI0ZWZHc3RYcjV5NVAycjVUVS1CMXl3U3NSSzNhZUM0Z2tCc2VuaWZmeWJHSWNyejJZejVHWDY4TFJoYzlPYVJiTXdiOHRlRmdsdFhOQlpuTThTRGFmcG9vQkVURVB3RjAzYzFnWU43MXVZdU5xT0ZUM3RmUVF6Qmp6eGc0MmhEdkxBMTB2ZHNVZE5MZHUxdG1YMVV0ZGZwZzVERFFYdnE5dnNhNnFmQlNScDQzYUplU0VrckI5R29Rcko3VEY5c05DMW5uQkNjVkRCOEJNNjhwdFRNbVhrRnF0bVN0bk1zQ1F1ZWxlN0tmVFNLUHJ2Sm5RNlAwc0N4UzJwNjdUMzBVd2pIMlVLWFU1YThTZ0ZrRmE1QjZZQk9TRXZGNFlweA?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796279598,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Alphabet Class A (Securitize Tokenized Stock): Funding, Investors, Team and Key Events - CryptoRank",
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WWjhZT1NYdWhiWDl1eTZkaFhTSGlHY2RCY1JCQ3EzWUo5M1pUekdIS3hJQXpOZXVWenJaQ2cyWkwxMFM3Q09VSEtNYW9JMEVJNmVKb2pxalU4blo3QUt5NkNWcWNGUS1HbWhtQ3JRbFZIM3FHT0NRRWNlUQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796279400,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Donald Trump announces Syria is eligible for US military aid, shifting defense policy significantly - Morning Honey",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON3JLNUpWcTc5OFVTdm9qQnBoZkRDbjhfU0kwZE1TVlRUZExnTlRVMkRtRWUwNTlRVWlNQVF5U1RBQkdnaVZzdEtsNk85cFN2QnE4MmRxd2YxRHBmVE90S2Y3RDlLY0RTZjduSGE2OHZtZnlLVjdlNHRpbGxlMGdBMUZUUFg5YndaM2ZNSTE2WlpsdXpfcnp6bjdNVDhhY3FhX0lxOUdYRnBNX0kyak1UU2pmbG14WGxhTnVHRDVLNA?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796279160,
-  "forras": "Portfolio.hu",
-  "temak": [
-   "Világgazdaság"
-  ],
-  "cim": "Három évtized után új gyárat nyitott a Hyundai Dél-Koreáan",
-  "link": "https://www.portfolio.hu/befektetes/20261203/harom-evtized-utan-uj-gyarat-nyitott-a-hyundai-del-koreaan-880934",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796278729,
-  "forras": "Bloomberg",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Seoul’s Record Housing Rally Ends, Offering President Lee Relief",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/seoul-s-record-housing-rally-ends-offering-president-lee-relief",
   "surgos": false,
   "eredeti": ""
  }
