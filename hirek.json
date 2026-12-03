@@ -1,5 +1,62 @@
 [
  {
+  "ido": 1796283617,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "President Trump issues posthumous pardon for heavyweight legend Joe Louis - BBC",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Hb003M3BRX0Yzemp1U0tpTm5rOEFHc0FVaGZZMEpfQURONnhwMjdNblpGamZXaTdEM0R2REFUaFIzRzdzRHpmX0o0VDRjUUkxcXN3TnBZR0ZnXzZkaEN1LW9ENHYteFJM?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796283611,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Trump, Huang weigh joint appearance at TSMC event-News-Radio Taiwan International - Rti 中央廣播電臺",
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1udlBpVXA0blZmNWZnc0J2YmZGUkpCOU9nSmgtUERGSU5xMV85WVVtRDRLWkZnVzJGY1V6T2xEd1N0WS1qUGF6TG9VT0xwRjJWcG04RXhTckpnWkt2?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796283247,
+  "forras": "Bloomberg Politika",
+  "temak": [
+   "Kripto"
+  ],
+  "cim": "Farage’s £72 Million Boost From Crypto Backers Shatters UK Records",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-03/farage-s-72-million-boost-from-crypto-backers-shatters-uk-records",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796283120,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump alone knows timing of Poland base decision, deputy minister says - Polska Agencja Prasowa SA",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS0NzWUY0eExORjgyQjY4aFFKcnZlS2JlbEZ4eTlqeUJtNkdQZWFDZnplR2MyZmV4V2FhUW1pMTVxdldianFlMmY2TzgySEFyOHdudVIxVDJLSEtmNjJmVHVGQksxczNUTXNsZ0FscGtFRVB5VHBlc2l1VkxtanppTlgwUUQxN3huM2lPa055c1FwMVVJUVhSXw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796283054,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Trump official warns Ukraine war risks spilling over borders - Nine.com.au",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOVRWU0pVYzdTQi13RkdnZzFBUTJpYkJ3LXFrVHIwRENFc21WNHVNTFZmR0tsb0ZfTmJleFFYWEZueWRJUHZXOXNEOXVPQV9nS05ucFpJQkk1bHl1Z2hZOC1nd0h1bWstTmhUZVc5b1JZLUZySzNQaGNDRThPbENJR3ltaWdnblh6bHViM0FqVkpwcmhETEhUcTk2OEo0YUJYWU50cnpwNG5yM2hjYnVYOXhWWjFRcXJ3OFRlVTI3WTdTaERqaWlB?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796282887,
   "forras": "CoinDesk",
   "temak": [
@@ -7,6 +64,18 @@
   ],
   "cim": "U.S. says AI discoveries affect cryptography in use. Is bitcoin's math at risk",
   "link": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796282768,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Trump Announces Russia’s Attendance at G20 Summit in Miami, but Does Not Confirm Putin’s Presence - Informat.ro",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON3VZRUFIcUhvb28xRWdLN0txS2xQNnZQdkp0QzY1TERfc2drbWNHRDhCbkZlUm5VMWdDajFfWFMwUHQ3VXdiMTVjczc1RHpObUtUWFk2VXEtalBObjY5MjBaaHhVTXA3QXEzQUVGdjl1Z29vZjRTVnRRUTRGaXBsajRtcE0zRFBCTENfaEZWTQ?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -841,74 +910,6 @@
   ],
   "cim": "Bitcoin Climbs Above $79K on Trump's Iran War Peace Signals - CoinMarketCap",
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUEV6by1ucjB0endBMlFpZlY3UGh6QkxRdWJ0cU4wNlhBWjJKZW9CMzl4ckt4SFJaNkxzUmdlU3JFeVhWWDZHeG1UWWRveHB5eTN1TlRiNWx5WnA3VF9uZUVmek5RX2puOTNuUjFXb05sakphUnFxZjJMX3JoMjFMcktoU295ZmlYQ3FabzQ1S2c4bFdBTlB3blY5Q1c5UDI2c1NRVGVnUDY?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796270680,
-  "forras": "Bloomberg",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Goldman's McClure Says Global M&A on Track for Record Year",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-03/goldman-s-mcclure-global-m-a-on-track-for-record-year-video",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796270591,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Trump has asked allies about who could replace Hegseth at the Pentagon - The Washington Post",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN2x0cnNhM2hxUDZhUklFM3RIU18wQnpOdXFrbENjVngzdXJjbWk1aHFPc0lZYkZrQ01aWldoYTBRbzVjbU1ORDZTUGNmZU1BS1VFeEhfUkxLNzVmdnlCOW52dkM3aEg4TTNRa0VwclJHdUlDTmVsakItM25kdkdwbWlvSHBXNVJFNFk2QmpyNzN5NmY5RW1wOUw5ZS1BUDNMMk95Tm5vS1ZqWXRQUVc0NXZuZlV0WDlvVVFFYXhWUkp3Zw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796270093,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "President Trump pardons late boxing legend Joe Louis for ‘tax offenses’ - The New York Times",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY0p4Ti1TS1RiTHBJTVpOZmh2MHNMUml4NGZtOU9RbWRUSFBFcWVYMVpMalRnYmhYZ2hIMnU0NEFzRG1GS3FHRW1GLWNLUkI3RndmeWIyU3diWEI1MWRiMXpTRzVpVkJ6cDB3S1hTSExOdWszcW0tYWFDYVU4Qnd5ZkZ4Vk9rSXM3V2lFdXZYNG1ETFZJVHp3OE1ZNA?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796270040,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Iran 'Punches Holes' In Trump's Naval Blockade; Tehran Secretly Delivers Oil To US Allies & China - The Times of India",
-  "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNXljVTBuSEthOTV0dEZpLVc5cU45a3Q4YUwzUFZLNUtRY1Q5Z1FIQzhEdmdnSi1YYzBPUWJ0WDhCNU5FQUJWYVFWZ3ZQU0Q1NWFMYkplSlhOWVFkVE1TV1RjOTlqRm5GRGZ2NnhSVHcxcmxCRkRSaEZwWmJxVzJVb21WZnZSckQxeHZncWxmc0N1VjItM1E1TDJzeW5TOWtzdTJxSzVfVDNpZ0lBempxSHdvR0Nwb3R3ckI2cVh3UEY0dEdGOHlFeG5ma0xJLUo4Y1VhSXpPQzhNMlM5VTZURnNTZW5tRU9PMnpjZWNNLUlMUndZRURVZmRXUFQ0SlhLQmfSAYcCQVVfeXFMUDRKUHZ4emFGVzkxX0lyTWFNZC01cU1vUUZIbUpnNjNiRkpKWms3eWJwV2RBa0x3bWt4UTRmRmh6TmUwTm4xY3daeDRNTV9na09CYW84UVh4Q0pJWUhhcnFlN0QzNXdHVmtqSmFUVWMyajNNS2RMVHJMT2NEYnVNekRrcFBVYTg3V3hTUWlSZkR4SF9NbkNFeVE0RzNhMmtJbnN5X3dlZ1pRZjNFcm1fNmNPMDdfMHNTVXZuUDdxdENVNHhwVzZENXBWbWhpTVVES2tJdnNFdzdna1hSZ2JKZjhlb0hlUTFFSTdIS2t2clRWaXFUdEN3RTZQeVExRUhESkQ0RnQ2S00?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796269620,
-  "forras": "Wall Street Journal",
-  "temak": [
-   "Forex"
-  ],
-  "cim": "Yen Treads Water as Markets Eye Possible Katayama-Bessent Call - WSJ",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeTZqekFSeW5tVVREZVMyOEZjMWZvT0UzeHZZeng4LTVxQzlxMUVXOGFKMm4tX0pzSmEtci1oc2VBUERySEg1UzNNZGxET20xVDR4aElReXJodEMxUlZ2ZnJJYUR2cWRudHJfNkptXzBoc1p2T2s5Y21rd05GYUM3TUFFeGlJY1Y4aE9CaTdpRHdLaERreldfMw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796269620,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Jensen Huang holds $52.5 million less in Nvidia stock than he did in September, and his filings don’t explain why - Fortune",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FNmJOWW40R0pzenBLb0ZfMTRNbnVMT2JrV1I5dk11ZXBvSDJNSmxKU1BxZUJjeG52RWxHLVdDdjhnX285R2VOT0Z5MG56R3NxdElSMFF5OW9kYWdMdkktakVzYS1xV29TbFoxWDJ3TVljMjFHOUgtT3pKUzg?oc=5",
   "surgos": false,
   "eredeti": ""
  }
