@@ -1,5 +1,39 @@
 [
  {
+  "ido": 1796275274,
+  "forras": "Bloomberg",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Nomura Sees End to Indian Equity Funds’ Record Inflow Streak",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-03/nomura-sees-end-to-indian-equity-funds-record-inflow-streak",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796275262,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Trump Administration Faces Accountability Battle Over NVIDIA GPUs to China - 조선일보",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNk5GN3hwQXJ3ejRlWjdaRlkyTUpIOFRBUS1jQmRmZlBpQkhZSkwtV1cxdnk5NUdvS1JuSVplWUc3Q3Fhdk9DNWVTX19HUVQ3MFVzY1lYSUlwZzNKUWtHY0Nha1dXZTRGaVp5Q0s3ZXhxdkh3UGJwbFdpNjhNTGktZHBYY09qNUda?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796274901,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "dow jones futures: Dow closes up 321.99 points - JournalArta",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWUlCcnhIaW9MWUhVZ0xXLTRtWDVDN2oxOEJycFQ0anJVRFNsWWZWc1JpOUpsQ2Z6ZHktNmlpMEN3UXl5ZENwZ1g0T2hTbnZfdVJNOXNYTVpRV2s2Tmp4bTF6YmVRbXREVk1jcFJFODFaTkRzM3RYWTFNMW9lOXdMQlhfZTlpRTk5T3ZNS1JxcXV2WFBfN3M4VnQ0bF9tT2R3UWI2eDNLWmFvaWVIVlkwZE41VQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796274883,
   "forras": "CoinDesk",
   "temak": [
@@ -8,6 +42,18 @@
   ],
   "cim": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
   "link": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796274721,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Iran warns countries aiding US blockade as Hormuz attacks intensify, Trump dismisses deal - Rudaw",
+  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBleVNPeDJXZENhZDdzU2NDNVprelJWR3lvOEt0UjhVUC1Qc0lmMXFpSHRnZ05leWZTU0dFc2pWZzlCbDVEdTdKeW0wWURsZVVLQy1FUEg4WXVDRlZpa3c?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -31,6 +77,18 @@
   ],
   "cim": "Goldman Sachs Research Note: Marvell Further Raises Guidance, Strong Momentum in Core Interconnect and Custom Compute - 深潮TechFlow",
   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdmczUlM4RGo4UERSakd0T3pnZGd0MXF0MlZ6cXJvQmhjR0VnOFJrMHIzUnNyQnVGWlJYV0haN3dUVXZ2Y0dMYnBCOWtPZ3pwZFBPalVJRzBFbWx2N2E5d2RHRWo4empXUkhSb3YzWlppZ0hqQ1NOUUtGRUtiYVo1SUFiZE10ZVJaNnJNRU9zTQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796274015,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "Tesla Inc Earnings — 2026-12-02 Analysis & Highlights - Smartkarma",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50Slk2clVDb3dtNVB6WHRUVzZfeEZZSWdOdzZKWWJ2b1QyLXpyNk1PS1J2OGYwZUZjSWN4OGw5WVNZRUhLNWd1QzBIVWFFUHY1Zks5by1YRENTN3dHMzI5cExuRVVpc0lTSEN3c1RTMG1Ia3pE?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -66,6 +124,17 @@
   ],
   "cim": "Trump Declares Syria Eligible for US Military and Defense Aid - Enab Baladi - Enab Baladi",
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQWpfZGVYNEJlTUpzUWc3bFY3NFhndllXeC1Eb1c5bDR6cDZ6Z3RKc09oNHB5UG1yVWV5MExtcGVRNG13VGZPVi1lVXd0MkVhVnFVa0RHQWhBci1jQk9qeklYQ290aXdUSjRjOEJ1Y19rUS1zdjduZ2IwVTJpeDlzTWFtd3lRVVpzNEhFY1VOR2RXbTl4N053eVdPcEV2S2YxdnYyd1hzdVI4YzVxNXhv0gG0AUFVX3lxTFBETDFaQ0k2TGdrZ3VWV3dRNHFncExSNUZnR1F4QVVUN1FDTDhKaFRIRERMcm9uck5XczZmaUQ5WFZheW91RmZaSzllRXMtTmRmMlBRTndZd0Ztblo1WVpqQTk3Tk5BVVZlVWlOTk1IQmZrcktncUtpc3lhME5FLXhUV0FDbi1kMWNnX1cxRzJkTjNoV0gxTUJRMWdIcXJMaGtqQllqSHctb256eFA0OGw4S05BMQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796272260,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Alphabet (GOOGL) Stock Looks Reasonable Given Its Cash Flow Outlook - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWVZYU2RlV0xYVU1IVkZRU2dGY1FSbExyaU0wa2xRMHZCYlNXbHdCVDE4SlkyTURiQUxWV3RnYmZUN0k0Qk1SWkROS1FiQXJDTExtTnYtQmZDVFFLbWJORHhNSEhLMU5MUjNUSUxXcm92OFlHdlNzNzdjbEpoVFpGNURWYlFxaHh1MDZWWnR4eFM2T2gtNlltelhRMUlzY21Xa1dYNA?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -296,6 +365,30 @@
   "eredeti": ""
  },
  {
+  "ido": 1796268058,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Trump sees less need for Iran strikes, but diplomacy offers no easy answers - KATU",
+  "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdkdrQ1I0eWxabnZ1a3BmbFYtYVZabE1kbFctc2JVN3R6OWRvYU9JZDhRWF9CNTZEOFRGb1BTTFhRTmNQRFdRcFpTRjhDZmJYbWVzZHh2dUpla3Z5YUFaYTB3UXBsZFdmM0JaQ2M2UnZLaUxhSldBRDYtR283YnU0ZzJGZFFVUTAtNjA5UzduaWpVZVNlTXBEc1dpSkNISUQwNDdhZThJLUN3MGphSWJHNkNmb091UDBQWlhmSDN6RlhLNFBpY1FwQWFpXzdvSWNndW53MmxTaXdxVU9ycnhPVEhpdjI4Ri1XOWZHa3FMMFN6RUVpWERPM29PakNpTlJTVE1wU1pYdw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796267865,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Melania Trump touts Oleshky ceasefire as spark for lasting Russia-Ukraine peace - KATU",
+  "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNTk53RkxlMkxhNC1QYWNSSlJvWWRnRzNzRVdYaXNjT1liSU44LVZyckJ2aWk3aUtjS1pRVC0xY0NKT21FeUhPWTZwVmdjelYyYi1ZYjFBOFhYZWxLOXhPQXdTb055cnU5dER0WGc2dm5vSW12bHZod2ZYNEI1dDMzeEMyd085azNxUXN5ajVYMW0yN0RVMEV4aWZkSVJHNzZSLUJUeHkzcWtJZXhYaHVEV19PYldfVi1YaFF5cGZCLVJrMUhDTUl3aXNRczUyUGpCUmpaWEZteVhYZmwtb1g2ZjZxdlNmald5YlVtM2c2SVpOeDJHdm9TZVB3UDBoM3hlNnJrTXhqN3R2NUZfQ243OEtlQkJNYnFaT3N4YTVIbzkwZ1JfSXdQckQ2bjcyN1MtZERWc254MW85MVplV29aMF9nZ1g?oc=5",
+  "surgos": true,
+  "eredeti": ""
+ },
+ {
   "ido": 1796267220,
   "forras": "Blue chip 2 (Google News)",
   "temak": [
@@ -450,6 +543,17 @@
   "cim": "Soybeans Hold onto Midweek Gains, but Fade from Early Highs - Nasdaq",
   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcXhsTnlfV1U1dXpoQnl3SnZLVXhxYWxYSWdSc3RYdGNHelRwaW5rTzdqMzV5TzUtWFNlVTJzS2FLWEJZYXFUVG84d2pJVkRkeDVwenBRaGVDRFVmbjJxS0ZwdXVRX3gycEt0SXlxdWxtVVFyNGRWeFpyTzI2dk5PV253?oc=5",
   "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796266472,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump signs wave of executive orders targeting immigration, pardoning J6 participants - KBOI",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQVgxWGJsUURISmxmQ3NIWGczTnVybTFBN1U1Q25yVVJWdUpyYklsT2J3ci1JaXVHcFJIQVlHMFBWelR6X3NhUjhxbkdMa1VjTTlENXphNmRFTy1KN1FlTWZsWGVDVERacTMxZnJXQXlUbVgzVzVBWUQwa2N1T21RS3lrMUxIbnZtUlhwbjQyRldTbWNaYVBpc01veXVLNDNVXzFQdDd5TzA0REpkUU1KWkY1Y3lEWUdVbDY4Z1o4WVZVNWJYbW1xYTk1d0JRSUY2?oc=5",
+  "surgos": true,
   "eredeti": ""
  },
  {
@@ -800,109 +904,6 @@
   ],
   "cim": "Nvidia's Teter Contradicted Huang, Lawmaker Says",
   "link": "https://www.bloomberg.com/news/videos/2026-12-03/nvidia-s-teter-contradicted-huang-lawmaker-says-video",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796262694,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump pardons boxing legend Joe Louis over tax issues - NST Online",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOY0pOMXpUaW5sWGVnYU9YVGczVTM5RDZ2ZHMtZXdqWmVTT25MSUlBcUpOMjhONmc5S2hwdkVoS0pEUk9PR0Q3NU1zOUxvdnhxdzZuVnpVcGZYM3lBQ21qWFdjR0dUVUI2NDJaa3djaFBwMGRQQnN2Q0t5bWt4YWJQbDhDX1B2UGJabGdjX280bk1TNmNZdVlyR2hhNW5VbkxQTWxMOTRHa9IBrAFBVV95cUxPVGNvSXB4M2xCLVlIVWhNTWk2ZFltTXUyZHpWVDkyelNOajl4dVB1Z0JNajlPc3hybWNkbVFVVlFvU2ZheDJjdUJkR3owaWQ1VU52N2x0aGVUR3lHZnZTYzFUMENPTDEwS3FxcU5Lc3lOM2tPZEV0VXJ5ckxKMndNZ2lkYjM3aVlHajBnUlZSQTl4a2tPWGx4eDJ1QVAyWTFxOXhxYUFpang5T1Bp?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796262563,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "How much Amazon stock has Jeff Bezos donated in 2026? About 2.44 million shares, worth roughly $629 million - Nacionale",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcExlVmFlNk9jV1MwTGpyMEZRYjZ4eFBBS3podnJZM0d3eTBoWHlQRmJjMTJHZTA1NVR5am5PLXJxRmZDNXNhUnAtMkpfMXY0X2oxQVNxU1FVOEgwZGRPT2dJSEdqYU15UWVyNE5Lc0ZybFVRcGtDNWxOR3R0MFhhVlJQSkp5dHRTVktmOVd4OFYtclltWUgxYS1CcjRnUHhEN01JZ3k5SnRDd0xOQjBxSA?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796262410,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "ASML Dec 2026 980.000 put (ASML261204P00980000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50Z2dTTkJRRVVrUVNNVENTeE1JRnFmb1FZTDlLbVhReFU3QTdjaEI1UEhUQ1g1bHJ3XzFKLWpfVlUtNThYZ1BIT2VzMHNrSHpnaG5MTFQwZHVrLTBNVTJseXZQZm1CVUd1Vl9IQ0F3?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796262331,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Trump seeks advice on replacing Hegseth – Washington Post - Iran International",
-  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE04UW9STmFmREpIWHQxWktOaC1hdHVhUVZ1Z2JxRTA0eWgwSng3ZUVjdElNajdXMlBsdFhJcUYyQjR5bC1ua2c4ZEMxU2w?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796262226,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump Issues Posthumous Presidential Pardon to Boxing Icon Joe Louis Over Historic Tax Dispute - MyMMANews",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYThCVmo3aWM2bUcyV2hNSmdMY3J4RHBuVTlha3lkTVNIMkx2QlhhS1NXUWxXNU14RUFuT09WQ0o1b2xVaHlmaURRNWVaMkRuaXpnbEVOUjhoUlhWUEFuWFhWaDF1QmpPdzN1a21YSlJHNEZHTktJcnBXTnRKLXF6aWtXcFh3U2RGSm9xNEVnRDhlYlo0dE9ZRm9YelhIRkdJRkFDNFJnUHMzRE5hXzllLWtTTDQxMnp2?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796262147,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump",
-   "Blue chip"
-  ],
-  "cim": "BREAKING: Top Dem: Trump allegedly involved in illegal A.I. chip sale to China, interview with Nvidia lawyer reveals - MS NOW",
-  "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZFZtVE5kMkNaTVJBb3E5eUtfa1ZRdS1CdnhxODgzMVV2cld4VExzRjNCYnF3ZndZQVZyZVZyT3U2RTNMWjAxTU81RFBxSGxjLTVqWG8zZFd0ZWZ3QVRPRXBHX0NZYUlpYk9rRU9zWENEMHpMakpUY0FUbm9HUEwyUzRETDZ0Z21zWUx3ZXdYWlhxYVhCc09od2Y3UElpaHliR3o5a2hrZzJ4ckl0TjNrQlNnXzJuUHVkRGUtZ21fUnBSUU9ocWRtZXg3T005aDZ0czZzOEJ1SFhnRHJvWGl1c3ZoeVlXSHlVaUpfWE5STm5ON29WaFZ2UQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796262144,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Alphabet Stock Forecast: AI Spending Weighs on GOOGL - www.equiti.com",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVWFpcjRlUFNnMklqdW1RaS1qT21DV2RCX1FrZDZFRUQ0TUM1MTVaLUlJT2xKSWQyeEV6TGZDNGtMb0l4R2t5SDRHRDhqdkZEYmY4dERKMnVyN3hiaS1BLUF5eWRUeDZuS3lWSm4yQUlkOHlhRktFZlVWS2ptcGw1ZklPVFFfM0hVS1hvUGVXVDRsQ2pvRnRTMG9UX3g?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796262126,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Epstein bill passes with unanimous vote as Trump is left with decision to sign approval - News24",
-  "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxORGdxWlFuY2ZyTUtUWFM5NkVsZTYxMzkySTZSOURMdVBqeDBGc0d0X3h5YnBSVkZqU3pPeldLTXAtRy1iRUFJUUlCVkh4UlN1QU5lRkNuNTdOcHVBbVAwWEwyNzkzLWZVSlpYbHdqRkV3dnMtQXBOX1RHMldoaGtHSUxCQlZqNzNLSnc3STVrb0N0MTZFbDd0WWhvQkVaZHp0d0haSDJTRW05dzRxRmcxR1h6TFBLVW5Id0tiVno4M3FrOXItMVVpWkh5cU11NERYSDQ2R2NBbmZCNUhXNEhnZXU5UDdaNHVnVVZKc2xJeHdEUkhBNG1VMWo3cUtLdnlNblptZGcyc9IBhwJBVV95cUxORGdxWlFuY2ZyTUtUWFM5NkVsZTYxMzkySTZSOURMdVBqeDBGc0d0X3h5YnBSVkZqU3pPeldLTXAtRy1iRUFJUUlCVkh4UlN1QU5lRkNuNTdOcHVBbVAwWEwyNzkzLWZVSlpYbHdqRkV3dnMtQXBOX1RHMldoaGtHSUxCQlZqNzNLSnc3STVrb0N0MTZFbDd0WWhvQkVaZHp0d0haSDJTRW05dzRxRmcxR1h6TFBLVW5Id0tiVno4M3FrOXItMVVpWkh5cU11NERYSDQ2R2NBbmZCNUhXNEhnZXU5UDdaNHVnVVZKc2xJeHdEUkhBNG1VMWo3cUtLdnlNblptZGcycw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796262120,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump",
-   "Világgazdaság"
-  ],
-  "cim": "Commentary: Huawei's Zhengfei Ren thanks Trump for sanctions — with a sting - digitimes",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQXhrUERib2ZIc2w4MjZBS1V4ZjZZcmxBRVY5RGYwNTdQZkptUXJRS3d1ajRETndMOGs3bFR1WWE1d0ZtdTk0eENDanFKOExHeGVaak1KZjEwcksyMk1tbUsyNnpPWE5UckZ3cEZRU3hzcW5vMHhaVlJTMnFNRHBVdzhNcDltRWlNTXJZcjRLOGZDRWFEMHlSNWFJaFY?oc=5",
   "surgos": false,
   "eredeti": ""
  }
