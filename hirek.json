@@ -1,5 +1,50 @@
 [
  {
+  "ido": 1796276709,
+  "forras": "CoinDesk",
+  "temak": [
+   "Kripto",
+   "Jegybank/kamat"
+  ],
+  "cim": "Bitcoin falls under $58,000 as 50-basis-point Fed hike talk resurfaces",
+  "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796275935,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump Announces Posthumous Pardon for Boxer Joe Louis - RG.org",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ0hTeDk5S1k0bG5IQWhUVnBxU3UtX2pjY0Y3SzRUcE55WWdrZ3ozejdlMno4OHhKR05HQWM0WTRrRFp2RHJINHBmYjhRMVljOXAyV3NRZE0xS3hJd0g5V0xXUkU5d2Vwa0Rvc3pTc01fdUFOSExGYWFiY0x0bmJ6d3B3?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796275916,
+  "forras": "Bloomberg",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Razorpay Seeks Up to $290 Million From New Shares as Part of IPO",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-03/razorpay-seeks-up-to-290-million-from-new-shares-as-part-of-ipo",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796275480,
+  "forras": "CNN",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Is Hegseth on his way out? Report: Trump is discussing possible replacements - CNN",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeG1Wci1CZElPU05tMS1ORnRTREZteDdDbmFFTU10Q09oSmV3NE1hTTJxakNZVlUyeFEweG53anIybjNLRVQzODFrMHV3YVNPR2xlOEFFV2NWOExLMlhUcFM2VTNjNkVhXzlIVW42NWloTDEyWFREdWxVOHdlMmdheDIwbHd6aUdfNXBMaWhFaVRGdmtEemV0SUFUSDNwbWUtOXJVd2hMaERSSWJRZnowZlpfMEFWdzlXMXY0UmtBblR0Sjg?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796275274,
   "forras": "Bloomberg",
   "temak": [
@@ -65,6 +110,17 @@
   ],
   "cim": "How Xi Gave Kim Jong Un the Same Red Carpet Treatment as Trump",
   "link": "https://www.bloomberg.com/news/features/2026-12-03/how-xi-gave-kim-jong-un-the-same-red-carpet-treatment-as-trump",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796274180,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Jim Cramer flags a 'very tough call' for Nvidia stock investors - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN01VQURZcmFCVFlHWnAtbWFmaEFSb1dGWFppVTJPcnFWNDNHYkZta3R2NjJSQUV6bDM3U2pXUmY0dXdTQTRaby02angtRXkxQ3g1V2VKVkNyZzhHckhmZE1pdlp4WGpCajVyTTRzSFFtNXFnbnl4a0pIeHNJcElfTEVXYVBiMTI2Qm9iRFFzeWp5THFPRHBn?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -139,6 +195,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796272204,
+  "forras": "Investing.com",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Australia stocks higher at close of trade; S&P/ASX 200 up 0.61%",
+  "link": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-061-5063292",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796271960,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -184,6 +251,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796270905,
+  "forras": "Investing.com Kripto",
+  "temak": [
+   "Kripto"
+  ],
+  "cim": "Beyond Bitcoin: These large-cap cryptos are at heavy discounts heading into 2027",
+  "link": "https://www.investing.com/news/cryptocurrency-news/beyond-bitcoin-these-largecap-cryptos-are-at-heavy-discounts-heading-into-2027-93CH-5063265",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796270900,
   "forras": "Trump – háború (Google News)",
   "temak": [
@@ -191,6 +269,19 @@
   ],
   "cim": "Marjorie Taylor Greene Pushes Back on Trump's $1.5 Trillion Defense Budget - Benzinga",
   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRkdJaUhTZXZPdFhrNGVZVjJtS2tWYzdMQ2dxT2U3MUJiYnhPOEtOcTFQbVlLRHZqTVFnMXc4a1B5VVBvdGlKMGxodlhjalROUUdEUExfZHhGenpPM3YyY3NmLU5Fcy1oYXdEblJFVHBja2h3MjUybFpueFdMYVY5RWxKdE1wYmlEYnhrajc3N3BTeC05QWs3LVcxQUVQZHFhai1OWmk3STlmekZtMlAtNWJDUU1vZVVCNzBzTm5sUjFPMjFmNUtZOQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796270710,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump",
+   "Kripto"
+  ],
+  "cim": "Bitcoin Climbs Above $79K on Trump's Iran War Peace Signals - CoinMarketCap",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUEV6by1ucjB0endBMlFpZlY3UGh6QkxRdWJ0cU4wNlhBWjJKZW9CMzl4ckt4SFJaNkxzUmdlU3JFeVhWWDZHeG1UWWRveHB5eTN1TlRiNWx5WnA3VF9uZUVmek5RX2puOTNuUjFXb05sakphUnFxZjJMX3JoMjFMcktoU295ZmlYQ3FabzQ1S2c4bFdBTlB3blY5Q1c5UDI2c1NRVGVnUDY?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -292,6 +383,17 @@
   ],
   "cim": "How Democrats Can Deliver on Their Campaign Promises with Trump Still in the White House - Jakarta Globe",
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeW93MFA5c1NCTFdsTTZLeTB5dWxfU1h2TFhyaFNKSTR0UWFvX0NmUGg1clktdXdiejRoaVpVd0R3ZHZEUG1GMm01THdIUmVJcjVhQ0dfbHlWX0lveEVtTUVNcEptWkQ2X3prTFpiNGJCVzdmTHAydEV6SjF2Z2QtdVdPblhSYk1TeGJDSGlXSm1GZDJ5Nnh2WnM1azBxZVhEXzlIbWgzWnBZMk1kb0NoMGk3WGNHZTBfb29ZQQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796269020,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Can The S&P 500 Cross 8,000 In 2027? Citigroup Joins Wall Street Bulls With A 12% Upside Forecast - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQS1EV1hiSXhsT2t3ekR5OEhPTVd6WXNlc0NNN3kxR3BQUW80TWVtSk14ckg5UTdERDhJM3JnMGJVSTFyMXV4bXl1VzdHOENZWXZ4T01BcXJ0TV9ncW1xUXNjdnZuXzQ1N2RFcUhuc1FDdnMzV0FVcVVlRHZ0X1dXZ1M4emV6Q1psRGh3YWRYdElOQVNOS1cxcG1NTE5PNVBEVmJrMjBRcnBzSm9NRXBTUWVNMFNOZ0xWQ05feHpKbW5WS0dLTkNIMDltRlBmWWtMUDQxXzR4Z3RWVTZLR05uSWY5ZnZBVXdadWxNSA?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -739,6 +841,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796264580,
+  "forras": "Wall Street Journal",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Asian Stocks Rise as Tech Rally Resumes - WSJ",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSkRTUVVycHNyX2JzRDdyZExjem1neTFubEZndi1EUEV1T2RveVk1alByNDIwMTRDV1RSSUdsams2WDV5OEJhYUNmZE1mMTg2aG03ckRveXFMcGVlSDBUTUxPUEFwOFRqMk9HYVJuQUJBZ01IZDFSQU55U0hjdmJBalVRbDNkdUNmWEp3?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796264121,
   "forras": "Trump – döntések (Google News)",
   "temak": [
@@ -791,119 +904,6 @@
   ],
   "cim": "Rocket Lab (NASDAQ: RKLB) Sits 62% Below Its Peak, But A Record $3.57B Backlog Points To A Different Story - Foreign Policy Journal",
   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPalpSTWxZSVNmUmUyRV9rWkE5VzFpOXh6Q09GbS1GQjU0akV1eWRDYnhMUnA4bDlyYjFVejFCRmZQcWR3cHUxVUdobjR6YzJmeGl6SU5aaDJDSjA2bUJBOFlzcGoxZWY2ejJBMHV1QUtUWlU3WmstVndnMHE4M1ZfNlRPU2dEVlpUZzBXSmp0N2VmQmJTV0I5NklZd2JlZ2FxWUtVdjNHaXItWXVmV21taEE5ZTF3U3lvUWNzRFdHN0dCUWQyRk5aLU5QX3pBSHN5Tm0zV2lKcHBNLXlNRDI0dTRVWQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796263600,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Jensen Huang discussed Nvidia job for Alice Huang during Trump China visit, US lawmaker says - The Economic Times",
-  "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTnhvRjk1VmZrSE5uQndMNjJQUHhHWTBxNXc2TmVYMWh6UkZjaFpjSXhPNkhWeVJjQzU3VUtDY1VPd3JLb0V5RWh2YXJBTXBOQ1VrYVR6RkpkaHRBVncwckRoOXd3OTBJWWRsMHJPYzl5S2ZWbU8wT0FRbzdXV0tGYzBsZmphbUg2eklCVWpjY0s1Y0JwUGdCdFR3WnB5cHFsZmc4cll1ZVZDVmF2UVRid041TnMwNEpSZUExdDNEZXJUQzJqWWVBWTlUcHByWGp4YzRheEh1Nlp6aW9GVWZpSVJjX2Nzb0tjZ0t6T0VjSktNckhiSzRkVWk5TkFZVk9YRlhOUGpB0gGLAkFVX3lxTE1kY0ZBQ042RTRTU2Iza2Y0Q08tOWFEX0pDUzdDUGw4Z3Q1eEhnalpmNTFxekNMUmhFOVZBRlRPZ3BVTjRuOGdxaGVvNHcyNTZKemNncE1adE8xM0JKVHlRaDVRU3JzMTYwZndxaENLSkM5T1BEbFdfd1daOHpLM1FxUXJhUklvYzE0WFM1T2NDdUlxb082cUF2WTg1NU5zYWdYd01aX0hNZndUY2kwV0pqcmJ6VUN2aTkxcFc5NkFvbUd5SWZ4V1Ywdy1GbFprRzQ4RnZqYmxnWFBZMTRmYjlWRGkzZ0w2WXBOUDZQSnhTa3pfOGg1YnRwRWwwdW9kVGZTZEJZYlRZOEFFSQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796263573,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "PHOTOS: Xi greets Trump as he arrives in China for APEC Summit - KATU",
-  "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOMEc2NlhaT3F0WkNQY2prb0pudVB5MEw3LWpaemRWWjN1bUhySDU3YnB3aHh3WjdRNVhnamJtN0VoOFRYX2QzWjdjS3NJemNzUlNpSjAxWVBfVmJ6cVgydHJmT3N5aWZYS0ItRW9YeHV2NjdGUDU4azBKNDBZeE96bWpnSjJBcnBJWFExT01RSFhKUlRhS0NUdXBRcjFRUkVFckFWWDY5ZGl3WlJ1cTJSb2NMb1l0dmxKT0xuMEluZG5TNzBYMHdicmx2alZ6UjBwQ1pHU0ZwRG00S3ZVT0h0VENfNUU3dnNIWlQ0RFlZVnh0OGRocHV5anAxSHZMRTNJTXdrV1pMbmxMTG0yM0g1M0lIb1htckd4dlVtdktFWHliX2FKTERUMHVCX1UzNGxUT2tTS0ZET1ZUQzZKTndJ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796263433,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "‘Magnificent masterpiece’: Trump relishes gifted rug bearing his face - South China Morning Post",
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeThqVDBOdFVWaTYxS1A3S3poLVIwbUIzN1Fma2FnUFZvelRRU0FlR1RkZnVfZGVEaFo5TndvbUUxT0J5T3dROG9FZFdlV2MtS1Y2X01MVTRCX1U3MldsWEZSeW9FX1FUYW4yY3djdnBSQURWbl82TWVQTTNXamxDZS13bS1tWWRpeEtMUzFULVZIbGp4a0NDLTREdk1GTDNJYVNrd19aSVZXVkdyTkEtQm16dFBaejRyY3FKZGtMSjZWaG9MMG9uQ3ZkTW8weUhm0gHQAUFVX3lxTE95OGpUME50VVZpNjFLUDdLemgtUjBtQjM3UWZrYWdQVm96VFFTQWVHVGRmdV9kZURoWjlOd29tRTFPQnlPd1E4b0VkV2VXYy1LVjZfTUxVNEJfVTcyV2xYRlJ5b0VfUVRhbjJjd2N2cFJBRFZuXzZNZVBNM1dqbENlLXdtLW1ZZGl4S0xTMVQtVkhsanhrQ0MtNER2TUZMM0lhU2t3X1pJVldWR3JOQS1CbXp0UFp6NHJjcUpka0xKNlZob0wwb25DdmRNbzB5SGY?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796263346,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Cathie Wood Trims Nvidia as Chip-Smuggling Probe Draws Subpoenas: Ark Also Dumps Palantir, CrowdStrike Shares - Benzinga",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc18tenlsQ0JfN2czRkI2REE1NjZqb1hsbjJvd1hUWlNfY3B2d1NGOGFQVVJlcUhvQ0F3TUJDcERvUHoxTXRKZFNZLU0xWGoyRnpJRGRDazVNRVpZZGhjSElmRkRQdV9oUm9YYmd5d1B1THh2NUN3QklFTHhmNFhJVjJQcE9tN3V3N2lveDFaMXR0SzdFQS1jeXpOcURPbHljaU02eFpreU5oSThqdzFEeWtIcjBWQlBON0w1ZVI0b0poRE5mczBfTF9fS1ZuZXdEOFJz?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796263200,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "James Carville predicts Trump will resign in 2027, receive pardon from JD Vance - New York Post",
-  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNXy0yQS13YWNWVHRuOFA2UlJENnZjMVhHUVlCRXVRT3lXM0VDdFFaVHdFdGtXSXU1cGx5VHpBWU5QVTdxcGlDX3QtQlhsbllBRTNxdUprbGZDcmlZNklFdVNFNUV6Zm0xdWYyd2g1YWhyblBYOVpHOUlaWS0xcUJtcUtoX2lDQ012MjBuMGFCNGVGWkJBMDJwMFdObEpWQXViWXNwU0Vaeml2NkRHaVZJc2FPbWYtc1VsSmEtcHlzZmNFM0pISXN2dDJNcDc4bzFlek4xYmdURWcwSURWOUpZcHFYbVN6VXh5Y3NN?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796263099,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump Pardons Joe Louis for Decades of Unpaid IRS Taxes - Limapagi",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ka09sMFFFbTJ5NjF5ZkVpX2JURHkwV3FIam9UVDZqUGl1MVRWSVlqOTA3cUppdWtxYkxJbVF2bGhQS3BFbUhlcUZIUjVNUm1SdGFTTy01WFhuYjJtc2FQZi1MZUM3MGt3bjM0?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796263067,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Warren Buffett's Final Stock Market Prediction Comes True, But Barely - NDTV",
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWXdrY0JGTDVNM0l2VS0wSG9vcUpiU1hvWldnampHVDlxaHdMS3FCZXhVZnE4Y3htbk90THV3MmJYOVloVENQVUpzQkZMODhYYjZ2aEVtb0xfeUVYX01zTXZqVm5CalBOSUQ0Uk1qSkNJbTVlNWxVbGNhVWFUNGFYeTNpQmZpUjNpSUE5b0dTNW1Sd0hOeEQ4WVlLQXdONEhZdS1HbWRnVGJrTXZxdENCNjdGTTFYVXpNbi1MbVVsdkozQnZ3WkhNRERB0gHSAUFVX3lxTFBmY3dCUE9Ed2c4Tm5EcWZoZkVnRjZJa0JHQ2pGOUdyUXAtd0IyM3NkWEJCN0I0U1VCamk2SjZBTEZKUmw2Z1FnUS1GNHdVR0kxcldSYm43RHNOdWc3UHdTVVpKanNaN3JOSUx4UXAyVkJmTDAyNkVYQUZXMWhBR29LcC02MW5nZ1VQbDJrd1hkd3phaTQ1YXNRLVdPUUZBdFByVkg1ZXBwdHdKcmQ3cEY0ZXVsLUVvSUtoOUNvMUFuN2lLdk11cFdtWWJvQ205b2ktUQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796263007,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump administration announces new rules for school lunches - NBC News",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX3NxcjBlUGNhTGpvTFVhRk1INUZEMUJwYzdRWTNpWXJReENic3RxclpkelRRZW5TdGVYU3NReDNEdnNUSXRLZkxuclhYWi02VUFnNk9qczZvM1VuUGd4S3B1OVc0dlhfOWt6SlZCZkl4bU1QSWFIeFZDVXp2bThXMlBNc2dhRm44aVdxS2VBR0ZEcEVZaUdUS0kwQmppd2NwS09qMk1aTGZra2xnTnc?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796262897,
-  "forras": "Trump – beszéd (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "BBC dealt BRUTAL BLOW as appeals court rejects bid to toss Trump’s $10 billion lawsuit - News24",
-  "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQTDhlamtmTTJXNnZ4UmRETXh4UUZjY3gtbmp3VThaNDV3eTNJQ19LdWhhV0taY25KSktMRVEzZ2pLV3A0aU1xZWN6cUhRTWF2OUhwUFF6RXJsQWNXaXhQSjBIbExQaVVhU2dfeDBnN0wzTktkSFJ1VDgxU2dqb01HVjM3SkJmcHg5QjZFeVB5NGZpUmljWU94aFlqYkdHdW5DQnd5Nkg2OHZhSTBZQXR0S3lUY1ZJY3NVLTB4VTAyMksyRVZJeUtUODRqa3pBaS1EbGlCQUEzMHhla0xqRHY5UDFZSnFBemhVZXdxZFdWdE1aSE9DRXM0bS1SMkFPZENibTN6YdIBhAJBVV95cUxQTDhlamtmTTJXNnZ4UmRETXh4UUZjY3gtbmp3VThaNDV3eTNJQ19LdWhhV0taY25KSktMRVEzZ2pLV3A0aU1xZWN6cUhRTWF2OUhwUFF6RXJsQWNXaXhQSjBIbExQaVVhU2dfeDBnN0wzTktkSFJ1VDgxU2dqb01HVjM3SkJmcHg5QjZFeVB5NGZpUmljWU94aFlqYkdHdW5DQnd5Nkg2OHZhSTBZQXR0S3lUY1ZJY3NVLTB4VTAyMksyRVZJeUtUODRqa3pBaS1EbGlCQUEzMHhla0xqRHY5UDFZSnFBemhVZXdxZFdWdE1aSE9DRXM0bS1SMkFPZENibTN6YQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796262729,
-  "forras": "Bloomberg Politika",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Nvidia's Teter Contradicted Huang, Lawmaker Says",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-03/nvidia-s-teter-contradicted-huang-lawmaker-says-video",
   "surgos": false,
   "eredeti": ""
  }
