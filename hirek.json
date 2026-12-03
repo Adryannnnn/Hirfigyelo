@@ -1,5 +1,39 @@
 [
  {
+  "ido": 1796273285,
+  "forras": "Trump – beszéd (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Pres. Trump Remarks at National Christmas Tree Lighting Ceremony - C-SPAN",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZzhsRlZxa05yeG44MU5ua1ZLZ1p2NWh1dENXOVZ3VWI3NlE4azNBYlFyc3NIVDdJX1JWSmI1czd2TzdwVC1xUkRJVXVPOXBELXZGUjc3YUcwdnJyOUdWc21aZUszT3NDUU90ajJHenNoRTNPRUxvaFhFcUxmRXVnRlNIZjFwOXJLV1J6VnlUNmVzMFNVNUhuV0pDcUhMVGUxX2RrbUxYd0VQRFB3QzRXNk1Bdzc4ODZR?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796272986,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Trump Declares Syria Eligible for US Military and Defense Aid - Enab Baladi - Enab Baladi",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQWpfZGVYNEJlTUpzUWc3bFY3NFhndllXeC1Eb1c5bDR6cDZ6Z3RKc09oNHB5UG1yVWV5MExtcGVRNG13VGZPVi1lVXd0MkVhVnFVa0RHQWhBci1jQk9qeklYQ290aXdUSjRjOEJ1Y19rUS1zdjduZ2IwVTJpeDlzTWFtd3lRVVpzNEhFY1VOR2RXbTl4N053eVdPcEV2S2YxdnYyd1hzdVI4YzVxNXhv0gG0AUFVX3lxTFBETDFaQ0k2TGdrZ3VWV3dRNHFncExSNUZnR1F4QVVUN1FDTDhKaFRIRERMcm9uck5XczZmaUQ5WFZheW91RmZaSzllRXMtTmRmMlBRTndZd0Ztblo1WVpqQTk3Tk5BVVZlVWlOTk1IQmZrcktncUtpc3lhME5FLXhUV0FDbi1kMWNnX1cxRzJkTjNoV0gxTUJRMWdIcXJMaGtqQllqSHctb256eFA0OGw4S05BMQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796271960,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Dem Rep. Ro Khanna falsely claimed family trusts that traded Nvidia stock were created before he was in Congress - New York Post",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbWh0WS1JZUswRmxwajhVMXF1NGpHaUhVOW5ESENSOU1rdGZzUGlvd1JKdzlrNWgySjE1d0xTWWVsRGdOY0ZfTndIR1NYUE1tTzFaU1JiOGVSREZhWmpEeld6MzZvREpZTTR4bDN1clgwanBxcjhBeF9HMGxEaHIxUUlrbXdVTG1YSEJWdDRMaVowcXBscTJ1MzZldHEyUDhGbUVRdW9TZ2UyS1ZmeTJCMnhHSEpMVWlBdndxTklDbW5iVG1KcFUzU1BkbmxjYm05Q012N2lmWFoxdFJmWFF6MUtVM1o?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796271626,
   "forras": "S&P 500 / Nasdaq (Google News)",
   "temak": [
@@ -109,6 +143,18 @@
   ],
   "cim": "How Democrats Can Deliver on Their Campaign Promises with Trump Still in the White House - Jakarta Globe",
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeW93MFA5c1NCTFdsTTZLeTB5dWxfU1h2TFhyaFNKSTR0UWFvX0NmUGg1clktdXdiejRoaVpVd0R3ZHZEUG1GMm01THdIUmVJcjVhQ0dfbHlWX0lveEVtTUVNcEptWkQ2X3prTFpiNGJCVzdmTHAydEV6SjF2Z2QtdVdPblhSYk1TeGJDSGlXSm1GZDJ5Nnh2WnM1azBxZVhEXzlIbWgzWnBZMk1kb0NoMGk3WGNHZTBfb29ZQQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796268863,
+  "forras": "Investing.com",
+  "temak": [
+   "Forex",
+   "Jegybank/kamat"
+  ],
+  "cim": "Dollar hits 20-mth high on rate hike bets; yen on intervention watch",
+  "link": "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219",
   "surgos": false,
   "eredeti": ""
  },
@@ -854,51 +900,6 @@
   ],
   "cim": "Congressman Makes Bombshell Claim That Trump Allowed Chip Sales To China for a Cut of the Profits - Yahoo",
   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMjlMZU4wbzFOQ1R6SGhXS2IzX3FhbEdaUmtKbHRxbkNaNG4wamR5MjlnTkpBaVBIYjlLNHJka0R2UU9yNERNVHNNSWMxM2otQno2Y0tTMmVWSnI1Yk9tN2RUc2pjY0NaV1Z2Y0ZBSEhVSzdCbkQxal9FazM4YjdKSVV2dE5jT2JVcDRDclBJTF9iQlRiMlR3bGpXQUtqUjM5?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796260324,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "ASML Dec 2026 1375.000 put (ASML261204P01375000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XMkZiMGJnNkVULTJZSzVDVkV5V2w5TEpGUncxM2ZiODRPOVpHT1g1X0VZRlAyWVlaMnRQbVdoeFRqenNZSXpCcTNQRHpySE5rSTlzWUk0cXlRZXpUSU1hMV9ISDVhdw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796260260,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Is ASML Holding (NasdaqGS:ASML) Getting Too Rich On Cash Flow? - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWC1iQTd0X2RoaTlnbFh6Qm5peTFJbmF6VTd4eDZ5V1d1N1Q1anUxRVdNc3VTMkdCNGZubkFIejE2Y3NtdEhrVkphR1RlOTRPdElMTGhRTlRFbS1HelUxSzE1U0lDMXZROXRNeS1tUjlVcHFRbUZjV1pJM0JZRVB4YlhwUkJRU0JVei03VHoxNDQwdGV6S2Z0VEhxSl9na1hD?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796260080,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump announces 'full and complete pardon' for long-dead sports icon - Raw Story",
-  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpcTNUa2xfdEl4Z3NOaVdCci1tUmpZYXhEWFlmR056VkZPSGZ6d25fcjI4Qk1GT3AwYjZkUnhvSjlqczZZc0pSTUVQaVFTczlQUlFEcElwMGRVdWd6SGfSAXBBVV95cUxNakhaZENGUHRfMFEzX0FEMlpzdTlfc29YbE5XVENOalpzQU5BOWJKbGR1T21HVkxIeGFCZHh2UUsySldOaURTTXF5bFI0X3gwMWFXa2FjVTBiaTRjcXFwM3A4a1dTM01fREVzWmtYeEU1?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796259984,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Trump Urges Congress Not to Cut Record $1.5 Trillion Defense Budget, Citing China's $4 Trillion Military Spending - news.sbs.co.kr",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sVUl6cjFCN2JEQzBYNmFIUUFweDJyTFVvcmJfZGhSZmVfYW1FRmNfRVdOTC1lYkZIZ1lSN0tWcUlaZURqZ1FXMDY2Y2w5c3F4TUEyaTZCbGlyT1J3eXlFbEZOQjV5WVBHQ2syX0hR?oc=5",
   "surgos": false,
   "eredeti": ""
  }
