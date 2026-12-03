@@ -1,5 +1,29 @@
 [
  {
+  "ido": 1796256805,
+  "forras": "Bloomberg",
+  "temak": [
+   "Jegybank/kamat",
+   "Világgazdaság"
+  ],
+  "cim": "Gold Holds Gain After Soft US Jobs Data Eases Downward Pressure",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-after-soft-us-jobs-data-eases-downward-pressure",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796256604,
+  "forras": "Bloomberg",
+  "temak": [
+   "Jegybank/kamat",
+   "Világgazdaság"
+  ],
+  "cim": "Bank of Canada Too Hawkish As Tariffs Hit, RBC’s Lascelles Says",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-03/bank-of-canada-too-hawkish-as-tariffs-hit-rbc-s-lascelles-says",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796256433,
   "forras": "Trump – döntések (Google News)",
   "temak": [
@@ -878,29 +902,6 @@
   ],
   "cim": "Syria welcomes Trump decision on US military assistance - Operativ Məlumat Mərkəzi",
   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQalBkTHZxeFRFZUJjbkpXREd3WEozVFB1R2RPZEtqTkZNZEU0c0pqaFdVV1Rfb3hBUXAtQS0yTGdiTnY2YkhCcUtRaC1IZWE1aExTWjdXRVlEZ2xzcXJ0SXN0eVB2VE1pb1doZzljMHRlendPWnhxWlBIbHVSVWVud1ZwbFc4SnhpUmx3bUh5emNCWmhmTEE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796248621,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "Stock Market Today, Dec. 2: Amazon Unveils New AWS AI and Cloud Products at re:Invent - The Motley Fool",
-  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSWRJTmxzSU11UW1JTENDNFM2TThMVkNuQUFLYXVDXzNCVHFTQV9EcVMwYmR2QWZZVGhvYXUwQUU1eFBvd25RdEY1aTFLdS16V012WFdLT19BcmduMkRpYlJCeDZUYThtR1dCeXpqXy05bDdxeU5KNVV5STV2WnhaNDNGUDlkWGFzay02TVdiRlAxR05KUDFkYllPT184a1ZDcXMxa0g5emNsbjkwWDNacHZ3NlJqRFZnQUtKYXdlTUhhQm5sU3JOZG5Wd2FxNWJ4WTZSWlJBcjRDQQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796248609,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Anthropic Shares Rise 16% After Record $107.3 Billion IPO - JournalArta",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9sRlVPZS1qR0NLNkpJNXJIS2NGUFJyOS1sUlNOWEdFaU4zQTFkSXN4cUtPa2F0Uko1MVEyMEFJZS1WcmdaaFlvUTBxZG1lWnE5LWtRbmVZN21POXdabE81SUFxZEVTWGppRE54S0doOEVSZURMYlBIY2tYUGQ?oc=5",
   "surgos": false,
   "eredeti": ""
  }
