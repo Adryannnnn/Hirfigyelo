@@ -1,5 +1,49 @@
 [
  {
+  "ido": 1796279160,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Világgazdaság"
+  ],
+  "cim": "Három évtized után új gyárat nyitott a Hyundai Dél-Koreáan",
+  "link": "https://www.portfolio.hu/befektetes/20261203/harom-evtized-utan-uj-gyarat-nyitott-a-hyundai-del-koreaan-880934",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796278729,
+  "forras": "Bloomberg",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Seoul’s Record Housing Rally Ends, Offering President Lee Relief",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-03/seoul-s-record-housing-rally-ends-offering-president-lee-relief",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796278260,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "ASML Holding (NasdaqGS:ASML) After Micron Capex Buzz And The Valuation Debate - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQmIwUWZqdkEzYjBpNlJSSEJVU0RMdDh2QnFVZmIxV1NucW95T0tyYlFKSWFrMTFjWXhwaG9tMndjYXpDY3BZUkFpWnZQY2F5Wmp6MG1IMFVlME9QTS1fSUJXRXdzRndxWGtSTFA5YXJ6QnpDcHdvVkx5amN6UUczLTFLakRSSEMyelhudjh3b0JaWnljYlZhdThfWWVhbjg?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796278260,
+  "forras": "Negyedéves jelentések (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Diamondback Energy (FANG) Lifts Dividend And Beats Estimates, Is The Stock Still Undervalued? - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWW9YN2ZlTUljN1hSWFhIVWlGQnp3UU1NeVRJdDkwYXRCbkdLdzRqWlpTT3pfRlVMZVBfeHpoQmlCWUdrMEN1dXV5R2V6ZUZwRzM2MFdSb0xLaDh2SGdhVnFDazdpVE9hVkVuMldTVllxZzd2ZmNiR1NTYVRsRk9BVXBKSURnNUhjV1dVcktJWFhpalZMRjZYUFhBdFFtSkxVQXJPbXZn?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796277761,
   "forras": "Trump – döntések (Google News)",
   "temak": [
@@ -34,6 +78,18 @@
   "eredeti": ""
  },
  {
+  "ido": 1796277612,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "EU and US revive China talks with roles reversed under Trump - South China Morning Post",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWDVIcEpvR19zM1I0Z1ZFQUlTZzB1Rm90UUF2NTlXdHBQOTFVblg2TEFOWlZvTzFUSHJkR25nMUxkRURDX0dCX3BVSFhadGhfLWhmWWoya2VwcGR4NkhxbGtfWW94a2VwTWJzcHVRWmh5ZXBObU9Hb0s3VUlyQVFKcWhTM3hOVExOQ290ejhNd2VsVXB2NDRqU3JLZWpKQzNhTEJGMExoNUN5WGpEcnBGU2RUNNIBswFBVV95cUxPSzQ3MU1DRThYS0lMckIzSzh3YmxCQnZEMl9oTDJPS1plaUY5VTNnNnc2STJmTHdPc2prYmJLc050MzFyb2Y2VERZc1RSYzVQblUyMW1zMmg2ck1laDFUUlBaODM0cm1LQ0lMZENqNWdHMDdrZ1diZTFYb3NUS1E0WGxlTDZzUzk2aFZ3LTRibmNGTmhqQnV3NkFmSzNaLUxGdXo0SFJTNjExOHRLRlRwaWZkUQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796277600,
   "forras": "Portfolio.hu",
   "temak": [
@@ -55,6 +111,18 @@
   ],
   "cim": "Javul a hangulat a tőzsdéken, de már gyülekeznek a viharfelhők",
   "link": "https://www.portfolio.hu/uzlet/20261203/javul-a-hangulat-a-tozsdeken-de-mar-gyulekeznek-a-viharfelhok-880928",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796277300,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "China-N. Korea Summit: Motives Aligned ahead of Xi’s Talks with Trump - The Japan News",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVjE1WnRMa0NCNjNIdVU0T0gxMWFyVUtuTmF4R0RCZ0tqbVNTYnNncmxDNk5kNE9URjJEaVVxNFRPVHhTVkY2OGlJT0hwX2lrN3RRamNHS0ZxbFpDWUdBeUg4eG1VdnR1YmplV1dRODN2QmhxNk5ER0ZSRDNOYWFUMzF3?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -277,6 +345,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796273306,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "WP: Trump Sounds Out Allies On Hegseth Replacement - Kurdistan24",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zakc0eW9DdGFjUnpIaG1lc1JlS3BnSm5pYmFfWXFibWNUWHVCUUVkaVh6bHZuakxuY3d4enRRNl84V0J1dWM3Slh1UnpnNXo1cEJmQ3BB?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796273285,
   "forras": "Trump – beszéd (Google News)",
   "temak": [
@@ -296,6 +375,17 @@
   ],
   "cim": "Trump Declares Syria Eligible for US Military and Defense Aid - Enab Baladi - Enab Baladi",
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQWpfZGVYNEJlTUpzUWc3bFY3NFhndllXeC1Eb1c5bDR6cDZ6Z3RKc09oNHB5UG1yVWV5MExtcGVRNG13VGZPVi1lVXd0MkVhVnFVa0RHQWhBci1jQk9qeklYQ290aXdUSjRjOEJ1Y19rUS1zdjduZ2IwVTJpeDlzTWFtd3lRVVpzNEhFY1VOR2RXbTl4N053eVdPcEV2S2YxdnYyd1hzdVI4YzVxNXhv0gG0AUFVX3lxTFBETDFaQ0k2TGdrZ3VWV3dRNHFncExSNUZnR1F4QVVUN1FDTDhKaFRIRERMcm9uck5XczZmaUQ5WFZheW91RmZaSzllRXMtTmRmMlBRTndZd0Ztblo1WVpqQTk3Tk5BVVZlVWlOTk1IQmZrcktncUtpc3lhME5FLXhUV0FDbi1kMWNnX1cxRzJkTjNoV0gxTUJRMWdIcXJMaGtqQllqSHctb256eFA0OGw4S05BMQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796272434,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "ASML Dec 2026 1620.000 call (ASML261224C01620000) stock price, news, quote and history - Yahoo Finance UK",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TZVo1TzhSRFBQbEFYQWpidm41Z0pzYjc3NFRFNktfRVpwRlRVcklTYlloUXJNYjdjLWhzcG5semNDM0NxUzBxVUYtUjdYN01CYWtITWxIYW9MZzlyc1AwaDVrRV94dw?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -817,95 +907,6 @@
   ],
   "cim": "Dow, S&P 500 Futures Slip, Nasdaq Futures Gain Amid Focus On Huang’s Congress Testimony And Fed Policy Decision: BB, CRM, SNOW, MDB Garner Attention - Stocktwits",
   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOdzVac18zRTFOTlFDcHhDenNmMmQ0TF8xMnVHOUd6NFp6cUZlY0JRS09GeGlzQVN2N1VoNUlUeWRGem05X3NTUlNLdW5CRWVMUjFJb1EtWnFTR3F5dEhEV19ORXpQYlV1dEctZTVZZkJDTTVEeTFpbkVUcUtJMTUtR1NXdTctem1EUVpRc29qME5GNExtdWNnNGd6QWNXUDQ3eWROYTUwaWZtd2x3Zm1ROVBtS2d4UFFSTllrdTNkRUE4SUVjV0RJNlZTeEZaRk8tS3J3c2JzM1p0TjVGckR4WDljZnA3a3FxS0hnSkM0NW5pcEZyc3NHV2dHRml3RzNHaWhTUlZrS3Q2bVUwejA0cGh4b3RkYl9lS09PNjV5M0c0U0RrYW92bndDckdXVEFXUzZjVw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796266177,
-  "forras": "Wall Street Journal",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "U.S. Stocks Mixed as Nvidia, AI Rout Continues - WSJ",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOFdEWUhGNDRFUGdCb3hwQ0E2a3g5QTZsUUp3aUQzYU0zS055eUlLdXBfeFI1bUV2elNXMm1najVWVGhaR0owN2lwUlRIZWtqbWZXR0JkVXdNSGRzbVBEbTZjQVFFRkpWZ21SZS1BTlppZTcyQ2gwakZmaGFvOWZMdDVWOW15REZraEZWeU5YenVHdw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796266107,
-  "forras": "Wall Street Journal",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Rubio Sounded Alarms on Nvidia, but Trump and Huang Persisted - WSJ",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUHFZTWpGSktsNlhzdy0zNG1YT2Z6WU1WcFFpcWQ1SG1JM3hNVUdfa2RhdDFMcEZpVzBvNm5HQnpRRGRWUk9DS1M0Uk1ua1Q0ODNqTFBIblNHb1FCdlFHWlRBV1hhdXNZN015QlppRUNHSEhTM1VNQWYtZVpQcXU1WjM0dnN3ZmUxSXp2SDUxS0oweEMyMC1WZ1I3ZUI3V25sd0ZGc1RURHE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796266036,
-  "forras": "Wall Street Journal",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Treasury, Eurozone Bond Yields Rise - WSJ",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOby1pbWxYT3lPeVBsNGVsUFNBVFNxWURxZWxKOVduVEpPODdES1pDdkhxU1F4ZHdidlpEVnBfSC1pbk5TNTBDMnkzMTg3VTY0Q093S2JmYkpncFNhYURzbkZoWHdmdEhkcWktYi1HVFhkNVFUNEY3VEJiMm05SFRsLXNwRXdjQlhuV1lVaVlOWHRLTG5pdEpvOVQwWFhLQ0p1eVViakFIMm9xZlpx?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796266020,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Warren Buffett Warned in 1996 That He Wouldn't Buy Berkshire at That Price. A 70-Year-Old Who Bought 20 Class B Shares Anyway Just Watched the Stock's First Day Without Him, and Her 1,000 Shares Are Worth $576,000 - 24/7 Wall St.",
-  "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNUTBCREkwTzNjdHZNRUM5TWZOVU1kYVgzM2lEV3BnV3VyN2lYR1pmdUlaR2xSUWlMSHVnR2JDTUt1Ml80dUNXQ0NDN3ExRGJIMnB6OTUyUHdPcnhkWkZWZ0p5ekNsS1Q3MDdYN3otdkxQMmZQNGU5NmRXMHdIN0dFMWhLS1lkV08yVXo5bGNXYWxRaEgtaWRFckt6RWFmVVRZemNZcUFIYmlPcnlaZ0Q3REF3YzdkRS1vbFNLaFdWdHM2Mkw4NklKcUVtTXpNMmYtRjZ3ekFTbHNvOUo3NEV2VUZWU3hNQTZUUEgxRm1FbGZweDhaVVI3dnNXa01icGlxLVZpVU1sdllwMEY5SnJSbDB0OUNiYnRQNDRvdzgtdnJSUTlZcW5ROFE4bFIxZGhuZ2hBSDhTcDFvcEdVWXhQZlRKSkw1NnFscXFVWlVWT0xoQnFZOFFleA?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796265936,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Is Hegseth on his way out? Report claims Trump is discussing possible replacements - India Today",
-  "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNamxJaXhjMl9CdlduVTZhOHc0TEwtRHBkSzFDdkVyTTJKZnpyRXQ0QXZHSkdXSTlhc3g5V2ZjMUs3U2ljX1lUb2Nic3drdGY3QkhXdHM4ZXc4Tm9QWDdfMWtSLWQ3dy1DaDBwQ204RTMzUVBjR1NZMV8zbUlhZTlOQ0cwazVYZ2RtY1UwSG53SXJiUlZnZ2Q2UnBnNVhQNEpoUU9XcnRCbkgyc0h4NThSM19SYVVQalZzdkdOeHIyUTU3OW1HUXBtUExmM1VuNllwRVlPQ1ZaN1ZoYndfSlE1eVZadEJNb1dSTWRFM203NHA5SXdVdE1rY1ZvTW80LVYwVWd1MXU0eFVGcGktcnl1M2JUaEJHUlBGWmpiRGNRS2NsQQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796265660,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Ukraine war briefing: Third tanker of Russian diesel allowed under Trump deal shifts away from US - The Guardian",
-  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZEtwSEJkQ3lZWEFDR1VGNXRFdUx6MFlKRGpiS1RxckNiZS04dnFmSnF2bVhZeU1GcEViQ2xyeVV4TFNZYk5pYzlZYUc4SGZMTER4Q05RUWZJRTV3ZTdlVk1RSjVSNkhHTFZIZ1hkZXY0RjBBb0c3QTFfLXVKUE42ZzBZR2t3MExVdHZUdmQwSHRCd25JSlpoTTNsUDJyamo5NGtVaVpvamlWSzRhZGVjMUQwV2laNmFCaGxHLTdXOVp3dXdaSTZOTEdzMlcyV1lFMWdPVXNiak9WZw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796265480,
-  "forras": "Bloomberg",
-  "temak": [
-   "Jegybank/kamat"
-  ],
-  "cim": "India Share Sales Pick Up Despite RBI Rate Hike Fears",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-03/india-share-sales-pick-up-despite-rbi-rate-hike-fears",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796265420,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Indian Shares Seen Higher After Two-day Selloff - Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTzMyVVVISzdfeHR1U2FlV1lUQTJVbGc3V09jemFsaks2dDlHYkFGS2ZseTh3OGdHRmhwdkdqbmhvQ3d1TllhQkM1ZWNBM2FiTFhiWTV2MDlfay1pN2IxdnE2ZVFRb3ZlTXlqWmpSbnY4dDQtbW9fUlhkYXNMSDR0aWxwTVF4Zw?oc=5",
   "surgos": false,
   "eredeti": ""
  }
