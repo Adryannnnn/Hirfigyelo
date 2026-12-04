@@ -1,5 +1,27 @@
 [
  {
+  "ido": 1796403611,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Nvidia's November 2026 stock slide compared with two earlier drops - qz.com",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9OYWd6YUtxdmc2SmltZ01qeGY3eG1EVGVJMUNTNi1nR1lmMThFMHBaRlpEVENXdnhKWWFEemJDYjg4Q19BaElmWWRtNHhyeHhRc2Q0?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796403371,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Nasdaq Dragged Over 500 Points on AI Selloff, Jobs Data - Schaeffer's Investment Research",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWGVRSHJTak5teG9DSl80V3BSUFdVN0JXODVLSmQ2THRWQlF1YW4ybEROdXdVR20tQjRUY3o4bnJvZVVsbTFjYWRYNjRzSWVLSS1tRTdoVVFUZWFWelBIdzRkSmxtSlVrUGtPUDZQeEtoN1Z2QXJmSlJtRm9NR0dyT2R1bEFpblNJTXJtaE1xbUh4MWdPUlZ4UzJ3SlpsR0pYa0JXNmJLRjBZMEhWemRFQWN4SElKUQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796403371,
   "forras": "Trump (magyarul)",
   "temak": [
@@ -30,6 +52,17 @@
   ],
   "cim": "Elon Musk's Terafab Talked to Intel About Making Tesla AI Chips This Week. Today Intel Is Falling 7% as OpenAI's Revenue Report Hits Chip Stocks - 24/7 Wall St.",
   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQSHNmRkxFZFB5azgyM2p6dnhFSVFVQXRpYmVnZ013RHpDYmJnUXM2YUloR3UzVExOLTRlNjFTbDdGc1JNeV8wdHNPUFJPa3dMN3dZNkI2N2J1eGduS0VDZWdmTFEwSTBGYzFZaTlrSm41VkdaTzNKUTFQVlBTNHF2YjF6UVQzdVFHZV9hRkhmRTVCLUc5Sm5Xb2VwVnJtck1vb2RqZ0dnSy1WRWFKNGF0TFdTRmpBUTF6bjd3YTI3UEhDN01qWnNUWVM1ZWExM21DX2hzMUEtcV9keDVNWkYza1RSeXF4a3duYi15ZnZTSENONk5HWmVBQW11VlR2ZEhWbms4MHBVNmszZjNiSmdTLUZB?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796403274,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Heads-Up, Micron Stock Investors — This NAND Memory Rival Just Filed For Its US Listing - Barchart.com",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY3ZmOXQ0RFZ1Y1hRM3hDUTNlb0ptS0FIOU95VmJYOEtLN0lMdTBnNURBZ0hGSjZHekhtRE5zdEJfQ193elY5eTRKUTFNUjZNY2hkeXZYQzFlSUVkUVBCWDZ6dVhmd1FwVkRvWUJBYzdJeHFyWmEyWkpQZy1XMEY1a3U2VVR1VHBzdk50aHpqT3UwN1l5VnV3SV94SmQ1NXpqcVJ2dTlDNDJjSkMzRG5DZFZiXzNVNlhzbkxlWHNzbTVfLU9md3U4?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -704,6 +737,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796399640,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "AMD Just Sank 9% on a Report That OpenAI's Revenue Fell Short. Here's What It Means for a 63-Year-Old With $150,000 in AMD - 24/7 Wall St.",
+  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaFM0RlVBQi1jWDRwSDEybDNOX1d1WjdVU3Y4ZGo0Y1Fsb19ZU0R0alVKbHJxWWRLNVg2c0ltR2gta2pBZnA5LUhIS2pweTFXZmxJdzg5YW40S1F3NURYdF9tS012dXV5NklpQkZvbmFHdG9lQ3k3clFYdEZRUTM4aEtkRFl1MXBwRmI5bVd4UGpSUDFKT0V2V0h0S2V0WGRrcWEySTVPTXlIV3JlOE5JSmlnYTlZTno3ckx0LXdPM3lrQ1VJd1dPcFRkRFk4SUNZd0NKRV81dGo5LWR3VkZUa3p3RXIwcmpFN2RNODBiUzUzQQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796399605,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -859,51 +903,6 @@
   ],
   "cim": "Trump signs measure to speed federal environmental reviews - VernonReporter",
   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSUotVzFRTzBCTUdJOVQzYV9nMzRIaTN1SlNKQ1J6dC0td05vcFJGOERtMm1sanhCSmlJLVl2eHhwWEI4UVhPNnpHWGdyOE9zUmZYLU1fRTVTX2RkQ1VaSGl3cGhuYlJiY2FOSlptNXk5ajY4Mk0wSUJoUGwyYTlwaV91bTdwcTFnWjZFaXMxQQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796399029,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "CoreWeave Stock Slides As OpenAI Revenue Concerns Weigh On AI Cloud Demand - Benzinga",
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVlRWMTc5VEx2Ylc0bGs3YUhWQ3dRODZGTVBqa25CbTNCTGVPaVBwdDNwWnlreC04Q25FdDZGQy1qQVVGd2dQd3JwQjB2RmY4N0VjSFlnd0Zqb09taFM3eUR3eURWLTlFX0gtak9wa0VZWHNpVUVqZFZXYkJic0MtOVVadzJad3RvUTYyZmdWbHN1cTVoSWlvNjRNcVphTDNjSGdpR3QyMTRRSTZlVzBvaE4zTmxhTWlQdktJelpUU1hkVm1zeEQ0aFpKNzFNT19E?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796399004,
-  "forras": "Trump – beszéd (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump again hints at possibility of meeting N. Korean leader - Yonhap News Agency",
-  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1Q2RXR1dNRXIxakp1MnE3cHhQRU05TksyTndyRmFZNFFvMEVobHJrV0tFRFdwN3pxMk0wZ0tUc3YtSVMyTUtoWVRYZkpsMWJYenpjLVQ4NGVqdw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796398999,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "AMD declines 9% amid a broad semiconductor and AI-stock selloff (AMD:NASDAQ) - Seeking Alpha",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRU1QYzBQV0prOXNYM04tMFFhNWh5cTJOYk5wRC0zcl96YXliUXFwdDc3S0taOC0zSjhGUTByRDFZT2ZXV0tLc0ppQ054Mi1qejZwNUxwWG5PV1RnMkppT1h6Vmc3NDFmQlg5SWlpS3k3YjhmTG1WSTRUVUlWQmtyLUZyaE5ScnBmdTAyWHJNZU5LaXo2UmRrV3o4OWRXSGlwdTNKRTg2R2E0OHJW?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796398965,
-  "forras": "Investing.com",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump backs Nvidia’s Jensen Huang despite bipartisan grilling",
-  "link": "https://www.investing.com/news/economy-news/trump-says-told-republicans-to-do-what-they-want-to-do-on-nvidias-huang-5067465",
   "surgos": false,
   "eredeti": ""
  }
