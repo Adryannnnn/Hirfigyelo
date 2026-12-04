@@ -1,5 +1,84 @@
 [
  {
+  "ido": 1796370900,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Gyorsított eljárásban kerül be a Nasdaq indexbe az Anthropic",
+  "link": "https://www.portfolio.hu/uzlet/20261204/gyorsitott-eljarasban-kerul-be-a-nasdaq-indexbe-az-anthropic-881256",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796370840,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "Why are stock futures down today? A report says OpenAI is missing its revenue target - Nacionale",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYzNDRmpwYUFhcVVKWHZKTFdkaTVyTnJVNEZuczdTdWItcUZvQ3E0S200dXdsRWNBWVhvXzExTkxsbGRUMnFyaXR6UFlVbmlFaHFINkp3cUJUM0diRW1UdEdQdlg0cDR5WWFnWDNvMkpZbXItcjFKUUt1SnUzbzZ2UmgxYzJoLTl0TlVnSGJZd1hZSVFQSW95Y2EtMFQ5UTFOVkhaS01yUXpWVlprSFdkZ0RHeWV6dw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796370838,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Dow Jones futures slip as AI worries return ahead of NFP data - www.tmgm.com",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRmxRdVdyczE1VmNGY3VieDRLMHNqM1lyb19qSElRRDJyZExtYTY0c0VVcWtpWDJla3llXzFZN0t4OFVCVXFLc0R3UmdlcUtjOEFBeGFONEo1U3ZIZDhHLWV2cGFwc1N3TTl5N2NZN1dWUjFISFpYTWtVUTBKcGhZNENlckhCVnhrR3ZuR2ZoZWFPSXBteTM1VFZzS2dzS0dFY1FzcHJhNG83X29oY2VTdzhRN3d4bzRqcF9kMXp6b2Y1Z1hTYThEZEp0VQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796370837,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Dow Jones futures dip amid fresh AI jitters with NFP data on tap - www.tmgm.com",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTGhjT3ppWVRpTERoZktWRF9kT3RESk5ZWkEzSmlzQjg0S3BtOEJvdzByaXAtdF9SOVRuZjZndWQzZE5EczVraUN2WC1jOHAwRVhJVm9Ib1c0Y292aVZtMmpaVmtMYlFyWDVpMXBzTnp5OGRwcEstNG0zR043SDhodjdhTWRXMVpXWHhDbFg1b21LZ21FMjE2MFZ2a1pnaVoyWF80Vk1YZkFybkNyM3hja0tDcFhTQ3p6MjhxaW9mX19hRjBHbERwV3Z2ZGdPdw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796370752,
+  "forras": "Cointelegraph",
+  "temak": [
+   "Kripto"
+  ],
+  "cim": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+  "link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796370573,
+  "forras": "Bloomberg",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "Singaravelu: Nvidia’s Governance Overshadow Fundamentals",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-04/singaravelu-nvidia-s-governance-overshadow-fundamentals-video",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796370476,
+  "forras": "Bloomberg",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Huang’s Knowledge of Chip Diversion Concerning",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-04/huang-s-knowledge-of-chip-diversion-concerning-video",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796370084,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -79,6 +158,17 @@
   "cim": "NVIDIA shares largely shrugged off Jensen Huang’s hearing! The options market presented an even more puzzling scene. - 富途牛牛",
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdGRWb2h6TThELUJzaUJETVVyeDJ3YmZqa05ITE9kZG54RnZlVWF2ZFpQRjc5M1YxNERmeHNuT19jV19GQTAwemlKMTBHTTVnMnBpbi1pWHRlelJLUUtDNHpmcjZNN1MtaUlmVkl3S2R0UFNldEtNMVhlRk1tWVU5Znc1UzF5T181RjdhY2tTSXlsYmJKSzAxVkJ0TzhsRU5LdFI4UEhmYw?oc=5",
   "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796368923,
+  "forras": "Trump – beszéd (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines - ABC News - Breaking News, Latest News and Videos",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS3NRR0ZzalhfSlVwQzJEMG9jOFdvaW8xZG1rdXVvaGw2NVcwZzl2UDBpSkJ3VHRmTExZOXFaWnpHMlNsbFZMVERYblhiQ1BmVjktRHhZZVVvYjFMbnllOXlXTVhkX09qZmVCb1VlTmNTRjZKX1dyQVJrVm5NLVZlU1lQeGxCaVBLZGppVm1rakp6elRX0gGaAUFVX3lxTE53QkFoRUI2ZlhWSi1NMjFfaE05OGx5UVRFSG9XaVhYUGdsRHNuREE5MEFLcTRRWjR4MzNjM0h6ZWxWVTBqWUtGVHFqb1ZOdGRycFJvNDUyZkx6Q1BzVlV4SG92NkU2blQ3OFNHYlNSWWNIekl0TWZ0T00xV1JmQVFXemlsdW8zWUQzWVVObTd1LXJ2V2V6dkF3NHc?oc=5",
+  "surgos": true,
   "eredeti": ""
  },
  {
@@ -240,6 +330,17 @@
   ],
   "cim": "Dow Jones 51,157: OpenAI Report Hits Futures Before Payrolls - FinanceFeeds",
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM0x6MjZsVkotWjM3NC1SMlJZUmRrVXF2M0tOaFRjdy1xMlhIQTJROHJPYlh1NE1lS19XZ2lyc0tUdl9iT255bjdVUmlTSWJQYVFNcjBkYUlMOWJZbGRMdVFYX3ZVaFI2NTFsb3JVU0FLeWhjdGRaUlY4WHdFYzhPSGtTZElhMVJmNEtaaXRvd1lqNnE3d1ZGbE43blFvM29LLWwxSXFHSXBtUUhKZkZKblVabllwUE0?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796366999,
+  "forras": "Investing.com",
+  "temak": [
+   "Jegybank/kamat"
+  ],
+  "cim": "Sweden’s flash CPI rises to 1.9% in November from 0.9%",
+  "link": "https://www.investing.com/news/economic-indicators/swedens-flash-cpi-rises-to-19-in-november-from-09-93CH-5066383",
   "surgos": false,
   "eredeti": ""
  },
@@ -806,107 +907,6 @@
   ],
   "cim": "Indian Bonds Drop as RBI Surprises With 50-Basis-Point Rate Hike",
   "link": "https://www.bloomberg.com/news/articles/2026-12-04/indian-bonds-drop-as-rbi-surprises-with-50-basis-point-rate-hike",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796360528,
-  "forras": "Investing.com",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Why is Samsung Electronics stock sliding today?",
-  "link": "https://www.investing.com/news/stock-market-news/why-is-samsung-electronics-stock-sliding-today-93CH-5066210",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796360468,
-  "forras": "Investing.com",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Apple general counsel sells $841,530 in company stock",
-  "link": "https://www.investing.com/news/insider-trading-news/apple-general-counsel-sells-841530-in-company-stock-93CH-5066208",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796360460,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Will Trump Betray His Caribbean Best Friend? - Politico",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZUwwcERUbXpEdnNjZFJMa29uUzRTbzdqWFJVLTJBeV9iTEhRMWlMb0ZQNENCek8tQklBa3FKQnM4SjNMa1oxbWNYOVN3SnZOMktZdEVhS1pkaGI3eEpzYlYzbHdCRHJ0dG9vR0R0VTZZc3NvalF2ak0yX1BkbU1MNFZVc1ZfbEYwQmc5TXdxWTZZUnVuQVVZbw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796360402,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "This 1 Projection Could Be Why Micron Is the Best-Performing S&P 500 Stock of 2027 - The Motley Fool",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQU2U5MzVjZmttQnBpbFNoczljZFE3MFV6SkF6ZzVwYlNJaG9ZOENFTjg2d3NWZVdqRjEwanZUUm1NYkJCZWhSZXl1a3hQTk9iQjZPRDVqM3JySXVQc0otSWRpM3BKRENRYlZDTE5faXZ1ZFFSYmpMSml6U0dFaUpLWU5iUUloX3VXYjUtT3ppTmdYeDN0VlE3MVRhQnBleUpSXy1ubjZ6NTZMUUttMlRaVHd5eHNkZjF6cEVwQjhER0pIb1gtbkZKYw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796360280,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Farmland Partners Inc. Initiates Process to Review Strategic Alternatives - Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNODBPbTYyc1E2TzBRb0RBMzMwTDF0bzZCQlc3c2ZQMGFMN2h3LWFIUEdaRHVwcld3S21zZ2gyOUJ4VFptNmtuYWtNLXJ3RXkzMFBlWWZncHYtZ21nMDctb0taUEI3ODFOSlB1RUdCd1c3cHowb0pYcW8zb1Z1ZTg2amhvZlpfMEh5OVRtT3JQTjkwemtaa2VVVUJLZlBwUVBRdW5z?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796360035,
-  "forras": "CoinDesk",
-  "temak": [
-   "Kripto"
-  ],
-  "cim": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
-  "link": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796359979,
-  "forras": "Cointelegraph",
-  "temak": [
-   "Kripto"
-  ],
-  "cim": "Satoshi-era Bitcoin awakenings hit 2.3K BTC amid ‘cryptographic war mode’",
-  "link": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796359924,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Republicans signal willingness to limit Trump’s war powers over Iran - Pajhwok Afghan News",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONllWanYteHNTdWNGTTdETTZmVm1VVUdmY1lDTWZNU0dHWXVNR00yaDhZUkRadG9pZ2dVZGVDY2ZtTEJubktJemExaWx2QkdyRUFLOVlXa1pGRHFMZmV6V1FfX2Jvc1JSczRNOFFnbm9odUpIbk1KYktiUkpvV2RXY3J3UDB4R2ZLa2dqeDk0S1FER3V4dXpQYVhLaGpSbl9R?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796359825,
-  "forras": "Wall Street Journal",
-  "temak": [
-   "Jegybank/kamat"
-  ],
-  "cim": "India’s Central Bank Surprises With Outsized Rate Hike - WSJ",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU2NkM1JYaHpQRjJXbF9qLWxEaFJTSDM3a2N5Qng5SU5EUk1Xc3B0RnFmZXFGN1d0MEo1NVpHX3pxbEtZT2NPRXhUWlM5MXZqVE5XWTlPdHBzVGNZODNyNkRlQXd6QWxYN2tyOThMMUthMFhHSXA1NUdpbk53Sjc2RWRxRVMwS3lmTHpqWDRCZ3M3ZjRVbDE5WXlEVGJHQzBhZWs2N2Y3MjFiZw?oc=5",
   "surgos": false,
   "eredeti": ""
  }
