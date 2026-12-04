@@ -1,5 +1,50 @@
 [
  {
+  "ido": 1796357238,
+  "forras": "Bloomberg",
+  "temak": [
+   "Jegybank/kamat"
+  ],
+  "cim": "UBS's Zuercher: Rate-Hike Cycle Nearing End",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-04/ubs-s-zuercher-rate-hike-cycle-nearing-end-video",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796356801,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Trump's Gaza force offers Israel an opportunity worth testing - The Jerusalem Post",
+  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wX09ldFNFNlJrekRoMDFzVzBIZ1hvNUFTLVlmOFctUWsxMFVGaGtKMncwRFNnYnY4YTBqQXNRa1JQc0NrVnZ1T1A0VjlHM1BpTlJtaXo4QQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796356800,
+  "forras": "Bloomberg",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Tycoon Dangote Set for $1.24 Billion Payout After Refinery IPO",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-04/tycoon-dangote-set-for-1-24-billion-payout-after-refinery-ipo",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796356519,
+  "forras": "Bloomberg",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Softbank Group Shares Drop After OpenAI Report Sparks AI Worry",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-04/softbank-group-shares-drop-after-openai-report-sparks-ai-worry",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796355521,
   "forras": "Bloomberg",
   "temak": [
@@ -7,6 +52,28 @@
   ],
   "cim": "Copper Falls as Wider Market Selloff Ends Bright Start to Month",
   "link": "https://www.bloomberg.com/news/articles/2026-12-04/copper-falls-as-wider-market-selloff-ends-bright-start-to-month",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796355480,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Highway Holdings Limited Announces Special Meeting of Shareholders - Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMl9aanFKVjBPWTFwSjN5a0wyNy1UemlOa0NEbmZGV3B2SlNISXpjeTltWmRndTNCWnNWRVY3SVRTQm91ZlNrb3NFZjA3NnpuWGRieVNuNXVBY1Zua21vN1o5UU9uRzByR2Q4Qm1ET0tNNi1iX3llSkdQVHBkdDZsS0xya0haSkgtckRPeTVuT21oTDk0RWl4TGZQSQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796355480,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Lifeward Ltd. Adopts Exempt Compensation Policy Following Shareholder Vote - Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMzhkM2VmUUE4MHpxdHMwaDNTenEwb2NLd2xtYWlhdWJRc2ZHRjVtek55ZDJneXJ6WmlRZVlhRVV4cVhNNDZIUGN2SEJIS21kWExBU3JBbzREbDlqbzJTX0VXTVc5SDY2Y2NiR3F4R3dBZzVYXzVfVkg0QzVqdE5wU3VqQlkwaDdHeTExY1pEVmFBcXQzU3RLaGltdGpSOEZOdDR1SHd0UG8?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -161,6 +228,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796353212,
+  "forras": "Investing.com",
+  "temak": [
+   "Világgazdaság"
+  ],
+  "cim": "+107% since picked: AI’s IT services pick doubles ahead of the jobs report",
+  "link": "https://www.investing.com/news/stock-market-news/107-since-picked-ais-it-services-pick-doubles-ahead-of-the-jobs-report-5066081",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796353200,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -195,6 +273,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796352804,
+  "forras": "Investing.com",
+  "temak": [
+   "Jegybank/kamat"
+  ],
+  "cim": "Philippine CPI eases more than expected in Nov, at lower end of c.bank range",
+  "link": "https://www.investing.com/news/economic-indicators/philippine-cpi-eases-more-than-expected-in-nov-at-lower-end-of-cbank-range-5066076",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796352540,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -225,6 +314,17 @@
   ],
   "cim": "Nasdaq Futures Fall 1% as S&P 500 Futures Drop 0.5% - www.tokenpost.com",
   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hV3IwMk5fT3duWmNpTldFSDBFU3pyQnJVOXV3azFZaVFqWE5FS2dHVkg4OHZaX1FNMVZmTy05LWtsLTNwZVlPdzRqSkZpYTd2RjNJVmZtNFNWZw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796352113,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump Signs ‘Monumental’ But Controversial BAAJA - West Virginia Public Broadcasting",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWEllX1cyWGc4YlBqX002dnVGdjhOdnkxQW03VjdSZ2hranRpWHZRWl94Vnl0Y1YwTnYxbG5zYnU4S0VQLW1QZWY5cjN2MV9CUFRRQUFBdDlYR3A5WFJmNnNRN2dReXFYOTZCN0FXckU3dXVuM0tCdC1paEFpR0xNSFdScUlQMnBjWjQzbDZ3?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -806,106 +906,6 @@
   ],
   "cim": "Trump Defends Nvidia CEO Amid Senate Hearing Over China Chip Smuggling - Deccan Chronicle",
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdDhtWmJ2eFVabEpRTmpwTERpQVpaa1A1eXRpV0d2U0dNZ3pneFJHUm1lOTRRMnNVZ2xKb3ktc0hoZmlYb09wNG5pNTlIRkV0cVRVZUtDZVBVeDRCNHBnOWtVZmFMdTZtb3Y4VnhPVEIwWVhkMF83V2JsakQ4al9aeU92NWxWYW5lMUZaT0xMRGpYalo3VU0zbzNjQWtETXdGNzZZSjNrMi1Fa1FJOTFnS29lWkFrYnpUcEh3eUEtRVBjU0HSAcgBQVVfeXFMT0w5eGhMcm9WUG9YZDNpS0pSRk54Qjl0QlIydHZRUG9FQWcwWV9tNnNlbnZEcUotMnM5OTRJd2tyS0FjeEFOWGFlZEZSbTRyczBDV3FQX3o2a1B3ckZkQ3FtNTQ4aHJiOURQcTVhR1RTOV9OX3FzWnUyS3Y3M2s3X3hOX1J3ZDVHUFNrQWRURjBMNjgzLVJCYXl3cDFDTXVUcTJnSU9BS1JCMjVyQjBnOU5wakZZaWQ4V0MyUFF5QjRNTS1heGpPRE4?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796346840,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Nvidia’s sinking stock takes a toll on morale among employees - The Straits Times",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ3pHTWNVbHY2WFp3Nk1VMEw3cnhsbXRlcmlVNUhZbEU1QTZLZDBSQWdFeW91LTNKak1oVV90M3M4SldpcTR5VUM4QldrT0ZKZjFGY3FZU1ZvTXk1bVg2UzlyMHBDR3RjZGhWdDYxNm0xYzNtaHRQR194alcyZG8xaURVWTVWclV0c1ZaZERROVZid2JuSW9KempMTWg1SWNjMmU2WlBzVUk1VTJBa2c?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796346600,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "'The old guard is dead': Why Young MAGA influencers just turned on Trump - AlterNet",
-  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tOUp4UXpMUGV0Q0dTVGxsbWhmc29RLU1TemlOX3hGWDVSZFFYX1ZTaWx5SUJrUXgyczFlYjJsM2hDa1lWaFBVMnhhTUptRzNNUFFfTnlDNE9kQQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796346547,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "ASML Dec 2026 1395.000 call (ASML261204C01395000) interactive stock chart - Yahoo Finance UK",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80MEZGTUQzQ3VDLWpqTmpyd3MtVHFwbFctNG5mYzEzOGF3RUE3LTZLWWRKeHhFS255QTVKN0cyWm9Md3l1OVk4bzFPVFM2UFNJYmRjMk5OZkxqNFVybnZZV3BweTYyakZaa0FEWkFR?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796346540,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Galaxy Payroll Group Limited Received Nasdaq Notification Regarding Minimum Bid Price Deficiency - Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYm9KQS1OZ19YQjRQUC1idTRKbm1nMmNkeEtUejlNYWI4X3RNSEZfVGRJUDFDa1IxSVJXT3BMRVBaNWhOSGMyandTZ3NkZGMyTFFXcnY1bVRDYnZiRW5mUG43b2NEQ2NnV2RDdklKRXpwTURSOWRwZ0d3ZGJXLUxnRkVUSElwQnVNaTVLWjVJQnVyRzdsYVlMODR5XzNPeUx2aldzb0QzOWhmNEVMWWJlZVNnRG9icHA1?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796346540,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Oracle (ORCL) Stock Looks Below Fair Value on Future Cash Flow - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLXpLVE54RG1BeERJZ2pmRUo2U1YtLUNEenlQa3VTWGNnN1B0bS1Lam5NRjVZYk1ub1FMQmd4cFFKMmtMcWhiNDBKUHNkcjU4SzBoTmVRZGlscHFEbnYyN055RlEzV0sxUElFdDZ0SmpVWXhYcS1SY2VlWUs4X2xVUU43MUx1QnRvd25IeG1NTmZpa25TTDV4US1B?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796346495,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump signs bill to develop energy projects faster - nny360.com",
-  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZFN0RXFXdnh3TGV6MmM1OVkySFVJX3J5Mi15QXY2VnJ5WnJCVmh3RE5YUzdMTjBpRmltUHYxX0I0S2xjRGNVdWRsQTZXOWU1ZUc4c1N6Z01yMmVhMC1xaldhNk5OcHlaVlhPSzdBQkp1WVZOQkxFbHpTRC0yVmVjbnJZN3BhTDlQTFJDMVZsQk5VaHhKc0M5V0g0Q0stYTR3cTRsSzhhMGpDa2RKdGhjTjBoZmxab2Y3bHpmbmxtdklqTlFLdXgxSjFDWnlwSmVHVjJJcXFkQnE5c2xYNUNF?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796346465,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump signs infrastructure law including Colorado Rep. Jeff Hurd's geothermal legislation - KJCT News 8",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdjBHSzV4bVJrMFVzaVhIbGZlenFzMGE1UnZqRUY1eUxpM0RJWmFQZm8wS2JCcFRQOUdqcHNtdjJRMWFYV3d6SGFDWHVTZzV1bGw2RER2bDVZTUVrbFhqRkp2V2ZVdGhiNXFuTTFMd2JmVWlZc2xkNkM1bVFzZkpTSUo2U1UwNFRnYkd6S0hPcF9TWF9zTjg5cjkyLW5xVDFuX2o1Snc4WVpNYzFvdFE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796346420,
-  "forras": "Trump – beszéd (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Trump says US ‘kicking the hell out of Iran’: Could Washington end the war quickly? - Gulf News",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOWJodGZSbFNlZTM2NTlvUXN2OUpGZG5pZk43M1M5WVhkaFFTaUw2bjZZSS1QblJWVXZiaWNGQWU0YkNTd2l0bkxqVVZJcGJ1bUwyVEo5SnpfTVpWODVUbkJKMHVSdFVkYV9samRJRWJpcXpHSlFYR1RYamI3aUFHanlqbFhWdEZPWlpHNzY3UnU5Yy11WmVVa1BEVzh6UnNhaXF1YVBJUm83UnMxNTBOX0xmT3pPaGR5UXVpbUxCeHTSAdMBQVVfeXFMUGFpRmZZc2N5RzNwLTJQQWlsZ2pqSllCM05ILWtHUjFCemdrSmFBSHdBeEdDZTl5bnpiSkx0dUh1T2dOczU2eDU5VmJKZHNGQzNlalpnNVRUd3RQMkFHRXNaSDNpUGdyWU9zS2NkVU9ZLU43aTJSNHN6bHBuUHhybUhWMXdBVmJEcFM3b1psRE5MRmFiUmxPUFhKalhPWHZ1OGh4SDFGZ3BiazNWRVU1bHZlRDZNMDgxY19NbEpBTWt5alhoZ2ZGMVVBVHpiNXdWU1lvZw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796346300,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "After Stock Slump, Nvidia Moves to Retain Talent: One-Time Restricted Stock Units Said to Carry Just Two-Year Vesting - finance.biggo.com",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tMTB5M0szc1Ewc1ROVkk0bDV0TmpBLVczd1hWeTRkTElLOW4tMmVOZ2RpSHY0ZlpKZ3p1LWY0Vi1DXzhRU3BjWHZRUGFWa0VQLVlTSEVZVmZqOElOVF8zZFhiNmp3NTh1ems4QjFhWlc0MkxTMEE?oc=5",
   "surgos": false,
   "eredeti": ""
  }
