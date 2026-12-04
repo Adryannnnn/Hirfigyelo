@@ -1,5 +1,27 @@
 [
  {
+  "ido": 1796400553,
+  "forras": "Bloomberg",
+  "temak": [
+   "Világgazdaság"
+  ],
+  "cim": "US Jobs Unexpectedly Decline, Extending Stretch of Choppy Hiring",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-04/us-jobs-decline-extending-stretch-of-choppy-hiring-video",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796400000,
+  "forras": "Cointelegraph",
+  "temak": [
+   "Kripto"
+  ],
+  "cim": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
+  "link": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796399762,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -875,30 +897,6 @@
   ],
   "cim": "Nvidia and other AI stocks drag down Wall Street, even as most US stocks rise - Boston Herald",
   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9BbzNjbmo4dW5MSDZwcERoWlFPU3owRDlNV01seDdMbkY5WlMzSGNiNFR1OFRTWVpRTWdGc3FkdFNLTzhTbDBDZkZkbUN5eVdjQnVwUXppUDVoeGZjN3ZsTEdfTnNiWGRLd2F3QVNmbHJtekhwMktGLQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796395581,
-  "forras": "Bloomberg",
-  "temak": [
-   "Világgazdaság"
-  ],
-  "cim": "Jobs Report Is All About Productivity, BlackRock's Rieder Says",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-04/jobs-report-is-all-about-productivity-rick-rieder-says-video",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796395369,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Kripto",
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "SpaceX shares fall 2% as Tesla chair says no merger agreement yet - Crypto Briefing",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRDFLMjIyLW1IMDVtVXNvVDdSd2QyVDNmSjllZnJFbnByLW5CT2pkOGNkR0RVM1dTTF9qRWVHMVk3T0xmNmt0b3VBOWFfMklzT09NbDdfeGxTSWlKTThOUUhETzlIZUZURXFrWnhVTGNNTVZNYm16ZWo4QnBTOGJsVDZYaE1QWHlGeXRvazNzSlhMRE1DUDBz?oc=5",
   "surgos": false,
   "eredeti": ""
  }
