@@ -1,5 +1,94 @@
 [
  {
+  "ido": 1796393100,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Donald Trump beállt Jensen Huang mögé",
+  "link": "https://www.portfolio.hu/uzlet/20261204/donald-trump-beallt-jensen-huang-moge-881440",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796392980,
+  "forras": "Bloomberg",
+  "temak": [
+   "Világgazdaság"
+  ],
+  "cim": "Unemployment Rate Is What Matters to Economist Dutta",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-04/unemployment-rate-is-what-matters-to-economist-dutta-video",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796392980,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Nvidia Isn’t the Only AI Chip Stock That Could Make Investors Rich - 24/7 Wall St.",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWkZMNVZRaDAydkpDSUhRY2tfd3A2NTJ2SkVxSHVyTWRCLXNKN0tIbFU4a2I0RlZnMHp1MVJoOUxCLXVVSE5TTGowSy1ZSGRGcF90NTFOSGZkUnVrRjFsbGlOcEIxZ2NsWjNwNDhVeHVTREhIVWVOR3MtRk1ZalNkYkEydy1NdWJNSWdMTm1NR1RrWHNzZmVHTjVkZ0t0cUVQY2JPZl9HanBSWl9pSWc?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796392816,
+  "forras": "CNN",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "‘New avenues for corruption’: Democrats want answers from Trump on Venezuelan oil ‘gift’ - CNN",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX2xEcTc2Vk9RaFUydVR6QUs4NEpUMW9ja3EyY2pJclFMSzZYejBNN1BzSUJBODd1bElWRHIxLURHdWd0R0ljN2xjNF9RYmdtM1NDSGJOSlhrOUhFSm0xTVl1Ry1BSzVKdm9sQWsycEotakNvLVM0QjU3VlNaYnJJU3FMYzU?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796392816,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Nvidia vs. AMD Stock: Is the Balance of Power in AI Chips About to Shift? - Coinpaper",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV3NKbU15UTFabGo3UHRsN0dJUGdFZnI1ZjZ2eGxpOWEzVHJvNHJENEJEVVFiODdHRF9XczZ3X3BGdy1zS2JpQy1MR0xqYnFpVkJkcUZ5bUZLckNqcHVPSnBjQ1dXU2FIeEZNZ05QZTBHNmtZN21Ed212ZWltT3h3eGpXR3FtV1l2dWRiMzlzMzRKM2NsMXNaRVo5U0M2RHJBYTF6cGtPN2REaUR5d0R3cQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796392800,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Hétfőtől nagy változás jön az amerikai tőzsdéken - Mutatjuk, mit jelent ez a magyar befektetőknek",
+  "link": "https://www.portfolio.hu/befektetes/20261204/hetfotol-nagy-valtozas-jon-az-amerikai-tozsdeken-mutatjuk-mit-jelent-ez-a-magyar-befektetoknek-881276",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796392770,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "'They don't have a plan' — US senator delivers blunt verdict on Trump's Ukraine envoys - The Kyiv Independent",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU2RaV3Z3TldReDUxanlRWHR0MVN0LVc4a3JLT0kweERCcXFrUWdHZnlybFpPN3ZWaDFnYWpfUHJqUmpXVjBDRjFVQk9lTTlMTlVWUXdKTHZoVVAyZlkwWl9QR2dQZGRDbVZvME5KLXFFZm1oNjZfNHFrQnVXTnN3eG9QYWxEVVVaMEdUanFxZUh4aGY3OG5WMGFjVndRWXpOOGVQbDdvRXNPNnlFN1E?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796392541,
+  "forras": "Reuters",
+  "temak": [
+   "Világgazdaság"
+  ],
+  "cim": "US economy unexpectedly shed jobs in November; unemployment rate falls to 4.0% - Reuters",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejN1dEFoWUNaY1BhWFBsMEluWEowUXI5STZYYnFwblU3TlpHR0pXWnBxSEpWT0xhNXNqam1IMEZvZ0RYSmFtRlpCcWI5Z0RVNTdlNEFJMVR4dnQzTnZnb3RYdzZ6dkkwdHBLTkNpTXVlVm1OSGRrbDdaVFdYMW1HVlB2Z2RoRHNCdTIxQkRmbmNoTW5ycmRtb18xOFp6RGlGRVVIX1hZUkROUUJCTFZQRzZacXQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796392413,
   "forras": "Bloomberg Politika",
   "temak": [
@@ -33,6 +122,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796392204,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "US prosecutors seek 5 years in prison for 77-year-old ex-Trump aide John Bolton - Türkiye Today",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUHpNU2JZNUIydDFWWjhhS3JqU0JTU2wyR1hHR1B3MnpuWjJhdUM1d2thQlgxOTBTM1NhUmZ5TWFCS29heTFaUEtqbVZpZFlzZFFGbk9lT0VJTUtqM1c5SnZfcXdQdWgxV0hoR3l4ZWZuUklQUGlPTXk5RWV4MXE4ZXJzcXZ1Vk10MXRjSnpOY3RKQnJOaUROQVBQcFRoNEVHUjF0NWRFSXhSeldzeHZQYllnaGNqYUJ6X2ExXzdyNA?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796392140,
   "forras": "Cointelegraph",
   "temak": [
@@ -40,6 +140,18 @@
   ],
   "cim": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
   "link": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796392126,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Trump says he doesn't expect Putin to attend Florida G20 summit but Russia will send a top official - Bozeman Daily Chronicle",
+  "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOdE1vQm5VTUlZbEdUR3ZKYndwQkd1WGVvNFcteWYxTFBwZWVIN1NpRS13UTY4cWVxZ25mM25WV0FUdUstbDYxQlV0eE5RV3oyQlhqM0NtUkZFOE1PMUpLVk9DeGdXbl9mcU1qanJsZVd6bndWMzk5UldRdFhXZFFvRTNsOE1sZERRSUVlWl80a1JOUXFNOHVlM1l5WkVhODU2cWR6Z3UzMmhTc0hpSkNkNS1BS2VyRGFZZW9fMTNCUzdVZ25MQnNaY0JFdk1yV1BUa3dQMFp2NDdTMjlyVlFVcUFXOHZhNGVUNHVfbGNMWG9zOWhOOHlta0NwOXlLZzlqYXo5X0g5eTVVTEwxeTRNblRqWQ?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -67,36 +179,25 @@
   "eredeti": ""
  },
  {
-  "ido": 1796391925,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "The Latest: Trump signs 63 pardons and commutations, outpacing his first-term clemencies - WKMG",
-  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLTBOWURhXzhKVld5WS1LbUVpVUlKODRXb1lJeG93bURIbGRZQWVwUlg5b1dmQlFQRnRDUXFSY3JjVF9zbjBIUldUZkMtd0tsZVEwSWM4djZPbE85UDZFVzUycGFhQ252RFp6bk4ySmhXdGotQnVXSnlhVFN4WjZUckZVTThZQXhSZ0hKRnlKeEJ5eWVGSzQtRHh3RFl2UnY5N1V6YzJvLUZlVlhmU2JiS2U5Wm1QOHJpMC1DR25HbV9mb0hsYkxFSzBRckx3VmtZOERXRlpIVXg?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796391826,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Is Anthropic bigger than OpenAI now? It brought in more revenue last quarter and is valued higher - Nacionale",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdHdfZlR6QzNrN1I3UWRpWll6S3NSb1RzTV8yM3Q1OXRLMktyVnBmMkxRajBIYVNMV0tLdEIzRmVNek83NGUzMG14ZDJ3ejJWdmNVWHp6UllMLUUzUG01X0F4OU81MjFyWUZEZ0lfbkRaWTIzOWlxZUFhV3RHRWlDc3hfdEpzcGpjaHFpODQ4VDVXcFVjQzBfRHdZN0Q?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796391720,
+  "ido": 1796392020,
   "forras": "Trump – háború (Google News)",
   "temak": [
    "Trump – háború",
    "Trump"
   ],
-  "cim": "Trump says he doesn't expect Putin to attend Florida G20 summit but Russia will send a top official - Audacy",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPckFxVjh4VTNZcDVsMXhOQ1lHdzBzVTV3WWN4S0E1RTVpTDRvM2U5SG93eW05Zm83WEFyY21OZDZoZXRIZ0xndm5nY0twT3EySzBJLWJHM0ZGdmlhZXExdzkwMVhTVm5vVTBuc1NtcHlQSHg5ajZTN0E3SHJfby1YREJ0eXI4UEIzX05VU19BLUM4NnVLQkZSaHFn?oc=5",
+  "cim": "Trump confirms China and Russia for G20 summit, says other nations will attend as observers - Business Upturn",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ2ZvR2NEdUtRNUF5dXUyMFM5Y1dvSG5xZFJPcWdzU1E2WmJJRGhLc181T1pET1BhaTRhRm5hVUpSZWR3WW5OUUdHQ2t5QS12d1Z5R0tFMlZmQmtVcDNCX0h4aGszaTBEaGRHQlUyUUFNcnJBem80QUc3YjNrcElzVndWWnVwU3Y5OVhYSG9yS1hJYlhiS01lREdRM3A2VTFHNkRrYkxRSnQ1ZmdITzlEcnNuQnYzTm1qZkhPLS02WHAySkVpU2c?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796391926,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "The Latest: Trump signs 63 pardons and commutations, outpacing his first-term clemencies - OurQuadCities",
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUzVxc1VmTENXN1BvX2ZDQ3dIVVZwQnhaWHN3TFg1TVpacnlBcEJpVFdmZzRCSEFYZGxSZEtjQkdlVjRqVzdxNVlHRlNoclNfZEtwaHRFRFB5dU1WM0ZXaWdZaEZCTkNZdE9xNXAwY3pGck5UNy1BYVRJQTFnUzdCZjRMbjhZV2RSVDAtWXRUUHRQTE1aSmk0eFYwaDVKYVR2SWZ4T3NaRTE5MWtySnVVR3FmSXRCNk1CN00zOER1cUdDaVZYX2g2Vm9VY2J6c0FqY0VvcXB30gHbAUFVX3lxTE1YVUY5UFk1UzlYZ1BIRU1GRXFaN0NwWUUyNEg1Z1pwMkdhX2RxaUFvSldBazV4N0R4N2RuYWNNTHJPcEV3ckx3cUd4aXlYM2g3cXVORU1yVFIzSmN5ZXNRX2JxSmdBMVRSWml1c0FST0lHaERkVGJpUTFiZl9RQ3JJVGxNREpwWFJBOXAtcllJT0pCSUo0R1ZEbndkb2kyWEFxbkRVRnA2M0J0X2FlOVhtZlJRWkdDLV8xX0VPcFF6bE5aVE9jZVVITml4RVhCUVh0WmRld2FYVkZ5dw?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -143,6 +244,28 @@
   ],
   "cim": "Air Products and Chemicals, Inc. Announces Chief Financial Officer Transition - Nasdaq",
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU3NBeTRkc2pWYUw3ODBHWWdZX1p4WXUxLUNqVTV1SGFiZ1NsVWRMVHZhSGxMZzBVZWlhLUJGc1ZFWnZ0eTdvUG5hQnpWNUZrVThKSkZPSnh1eWtzX05VTmt0dzhycUktSFlpM1d5V2VFSVBjQnVhZ1R1ZFY0cVBXVDJza0hOYmFHZ29XcnNvZUFNWlV2SzgzNFRFMVN3VnRkZnNCMjlwdTY1ZHM?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796391530,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "SPCX Stock $136.04: No Tesla Deal Yet, Lock-Up Ends Tuesday - FinanceFeeds",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVjhCUWcxQXFpSG9LVmtnQTk3QXlrdUs5bDBvYjJDSFJPa1R3TXJxOG03VWhScTlrS0ZNUFc1WV9uZ1RVYk5UWV9pQk93V0xmLVVWZExZX0dzTlNoT2RzaVlFZ1FVSlpHTWhDV1dJVWlpZEQ0dng3bGtzNVdRVVh6MTMtcU1FbzdINmgzR3BiakdiNmNoa3VNdTA4cDktY1lxTTZyUy1QWmc4N2Ztb3k5Vw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796391509,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "GOOG Stock $286: Alphabet Holds as OpenAI Report Hits Chips - FinanceFeeds",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSUY3SzZ5UHUyXzZNNGhwdGc3SkdkRllYaWFZQ05UQ1p1Qy1oN2hpaGUxMlJiSkhUTGVITktYRkdjcW1QaWx2OWhSakpkVDBtMXlQalFlVzZ6aWRNbG95ZWFKZTktb0FIUjdsc1AyTVNnclpfVGRjVkQ4NDREOV9yVGpqd3BoREUxbnB5TEptcEFaU0dqREh6T1JpX1phTVRHOF9wSmtuWmVqWU4zOXNqWQ?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -341,6 +464,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796389914,
+  "forras": "Bloomberg",
+  "temak": [
+   "Világgazdaság"
+  ],
+  "cim": "Malaysia Says Some Palm Oil Mills Halted as Storage Runs Out",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-04/malaysia-says-some-palm-oil-mills-halted-as-storage-runs-out",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796389776,
   "forras": "Blue chip 2 (Google News)",
   "temak": [
@@ -439,6 +573,17 @@
   ],
   "cim": "Broadcom: The Risk Is The Shift From Toll Booth To Lender (Earnings Preview) - Seeking Alpha",
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUEp6QUpPcktmR0ExVnZ3czdSaVVsTHR0TE1ZS25YVGxfMklQYTc3WXNDbXFFR1ZmbU5HSzNIdDNuOWJieDhyUFltSFg4dFE2OEhjc1YzY1ZEUE1WdUkxR01ULUE0c2RrUi1rcldVb1VKbWN2ZGtMME03Smh4eThHQVlIWEhFYW1oWGZOTEItV0FMS0owX09ZTjQ0MWhfa1lUbkY4WmhVdzk1bzJtMzNrUWJSQQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796389187,
+  "forras": "Trump – beszéd (magyarul)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "A Trump-korszak legrosszabb része még csak most jön – figyelmeztet Bill és Hillary Clinton volt tanácsadója - | hvg.hu",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaGNaTndocDZ2VnRpWUZwN2c1ZmRmXzg2REFQUlFRbXhCQ3FaeC05U2NSWmd5cEFQUHBfYlFSb3hqLTFkcnB0NnVXXzVOdzY0cW1FUTl4WlM5LTAtN1hYMWt3YnZOY2ZpaTNfYm93WE5JUjVRTF9aakxTY0lEVU90cTFaTQ?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -778,132 +923,6 @@
   ],
   "cim": "Semiconductor Stocks Rise as Micron Climbs 5.8% - Gotrade",
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONFpmVzNDSElndEdyRFRzbEZ4NGpYUnowYjlueFZBcmtvT0dlWkdHVWFjVzZ5UWdCRWd2UEdWQlN4enI3a3Z0LWRkd0xlNXNGUGRSbFFJTnB1RDd3NUhCVng5LWR0eDRZRVV2YlJPc1A3WUtLSHpYY3c5R1Zaa1J6RmdITm1UMkpVWHZKVVRWOWFSbVZfUktDRw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796387385,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Why Did Anthropic’s Shares Drop After Nasdaq-100 Inclusion Announcement? - Disruption Banking",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTkZNWFU5UUlyNlc3Vk1QTWpSaXJmWmxEcU9iZVdNc3ZLbzNjVmJfZUFvQWFUamwtaVAyX1l2dkRZSUNfRVJGWlh4NXA0b2VrdU5qUFQ3SjlzWE9Eb1ZfaUJVMjZRRXpSVzVnZnJhTkkzMmI4MUpCeW1FSzVlbDJxamhIS2VqMkNlY09PTVYwckVDRWd4YWg1cE9OWW5pZlFySFRMSU50ZVdmMnVBWXpONkpSZlF1ekU?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796387340,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Opinion: Micron’s stock tends to look cheapest right before a bust. Is this time different? - MarketWatch",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMVl2dGhwbnlDSzJGMVdpeGNEQUtKaVF1a2l2RndYZFpnZDVnRURWT0MwTHdMNUc1MDRJVkVha2o5R18yZmZuMGQ3cGpfbTB2X19jUERTNTMtd3dKRU01NmN6d0VrZGgyZTdJLTJhQ0JVU2NfX19vWGRfeHRjbWxETDFuQVF2QXEtMFpMUHhRbTBnc0h5OHVRU3dJUlQ1SXM0M2liZFViUEhJdWtrYzF0QUk2SEp0UDRLeHczWkN6SQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796387340,
-  "forras": "MarketWatch",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Micron’s stock tends to look cheapest right before a bust. Is this time different?",
-  "link": "https://www.marketwatch.com/story/microns-stock-tends-to-look-cheapest-right-before-a-bust-is-this-time-different-7d1e5b85?mod=mw_rss_topstories",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796387280,
-  "forras": "MarketWatch",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances",
-  "link": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796387166,
-  "forras": "Bloomberg",
-  "temak": [
-   "Jegybank/kamat",
-   "Világgazdaság",
-   "Blue chip"
-  ],
-  "cim": "Futures Slip on OpenAI Revenue Worries, Looming US Jobs Report",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796387040,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "What a Threatened DOJ Probe of Jensen Huang Could Mean for Nvidia Stock - 24/7 Wall St.",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMzJqWGZqTTFqUVA1RGQ3SlloS0tibnhJcF9xRnlGQW81R0NHSkI0dDJHdXR1SWlEY3NwS3BOVHc3U2tHTjlEVjVKVVVIR3RhSGxOZkdLejdycWctTDcwbTBRTDFJOG4xb2ZoM0ZQWUVvbVM4cFlvQmx0enBHMVhkWEVxTWppbF9YOTdTbVA2R2xSRXpXRDhUWmpqQVFJZmNfNzJqOVhwYkxTdVFwT2gtTUhUWlNLdw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796386969,
-  "forras": "Investing.com",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Archer Aviation to cut workforce by 20% following recent acquisitions",
-  "link": "https://www.investing.com/news/sec-filings/archer-aviation-to-cut-workforce-by-20-following-recent-acquisitions-93CH-5067375",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796386957,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Judge Extends Block on Trump’s Arch; Trump Announces Pardons - TODAY.com",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcGFqVGwwWHo3V21YZnRRcmFmRk9NZmhDek54THc5bURDLVktY280aWtHa2ZqeDJFSjVrMFdrY29NNWhYcm5vZWJveF9nOVBEbXR5ZEZEem94R1MtR0w2QXpsRVEteldLSTZReVlSdThNQW5PMF9VNUV1VGpoX3B2MThwOFdvNkxzYzVhMnVOLVNYbzl0Z2R5NjdBZDZJVlgzcEE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796386800,
-  "forras": "Portfolio.hu",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Közel 26 százalékos osztalékelőlget fizet az Urban Plaza Plus",
-  "link": "https://www.portfolio.hu/befektetes/20261204/kozel-26-szazalekos-osztalekelolget-fizet-az-urban-plaza-plus-881396",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796386755,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "US stock futures fall on Friday; focus on Tesla’s annual shareholder meeting - 联合早报",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZERUcEtZQkJKeUJzZVBqMU8wNWRQOG5HX3VlVlFlM3dKUmRHbEttNUYzeVlhZHhNWnlWNHJQWHNnb0Y2Vm9kNko2dlVMX09fN2VQcHhaV0dDb1RIQjIwOVZmNDNEeHVvb2lFa2l4TTRGU2N1TzZDdHhqalFsUTVfSk9ySllUMXVzZUw5V2tldU95MkRTR2EzTGdyY2hkUVhVLVBpaFRyVC14Z3IwNTBqdQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796386680,
-  "forras": "Portfolio.hu",
-  "temak": [
-   "Forex",
-   "Jegybank/kamat"
-  ],
-  "cim": "Nem jó kombó az erős forint az erőteljes bérnövekedéssel – A magyar gazdaságot értékelte a KPMG vezető közgazdásza",
-  "link": "https://www.portfolio.hu/gazdasag/20261204/nem-jo-kombo-az-eros-forint-az-eroteljes-bernovekedessel-a-magyar-gazdasagot-ertekelte-a-kpmg-vezeto-kozgazdasza-881376",
   "surgos": false,
   "eredeti": ""
  }
