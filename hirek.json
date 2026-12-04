@@ -1,5 +1,72 @@
 [
  {
+  "ido": 1796417220,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "JPMorgan Has Raised Its Dividend 57% While Keeping Its Payout Ratio Below One-Third - 24/7 Wall St.",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTFdyQ2J6ZWY1ZjF1R0UwSU1mS1AyNzJGYnRQaDY1S1dZcW9Tbk92M0h5Ui1JWEJhWW83X2RNaHJORUVBb3lBMERtMXhMRkdXSUpiTGF3cnNHYTJfN21kWVY1UXFxdllYTk4zS1A3MzJiTHNJeWYtR2VYZy1VeTJOUkpscVhBelMwRDF6ekJnc2tWZUZuZFJjMEhJb3JaaUwycFc3Y2RLX2NLM090ZXNralpVcThyVll2bTc1VGpuZXRSQW1B?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796417209,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "FAA moves to ‘lock in’ John Wayne’s name as Trump decries decision to rename California airport - Yahoo",
+  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcHRaSXFvZmhJRGtobVloazg1OEc0SjV1VHpFYjJ2TlJhUXlxQlp3eGpNYXluaEc2U0x4TEg2aDVRakdJMmxuR0ZhdlZoRElfS05TZVFkdXVyWGNqUUdtS1RHSzRsaWdRdklJb0FFenhsVjRnSzltWGdHNHFqU1pjZy1VNVdQZ1cwaWR6dngzOWFnNm16VlRXWmY4OHItY2lzd2N2MmtQU25PS2dYcjhXc2wwdC1EVWJydHVEbFN1OHZSVnQwc2FIZXJzX21XMEc5QW56aXktQW1aV0ZNVkN3bjFNTUlqZw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796417054,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Putin set to skip Trump-hosted G20 summit in Florida - South China Morning Post",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV01PZE5vNnVsWTRVVGlVUnVlYXVzUjlGT3liWVpXempjSTRlbHMwTThJRFlDZ1pTcldCM2lreER1ZE1nY3NsSk04dHZYbjlTSFRrWGJXMzltR3FhdHFrUm44WmIzcXlicko0OGZ2X1Q1bnFTbWFMcnQwZW50R2JJM18tMDhpc01VbER3TDQ0M3BQaS01eFZCNDU3cFBndk83ZFhxd3dZbzZ6aWFicFQ0Q2NIRzjSAbQBQVVfeXFMTkZZYkN0UExTOVFNMnNBRndfbTdRdGJhbHZDREpkMG9nODhNM0VienVvcGdUcGtSS2RCVWtKNEExUkZiVW1DZ2cwVVlab0VkYTRpci0wYkNlUVgwWlNWeVVDYnM0VElmMGx4N2JvLWpmVWNUdzliQUhDRzZLakNtRUdyZ3MzYmswaVhHdm5UYlFUdGNWNFQ1OWdYcE56SWFzZWNxQUM5SHJueUZlajFvZUlmSm92?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796416984,
+  "forras": "Bloomberg Politika",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "US Will Let Some Defense Contractors Use Chinese Critical Minerals",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-04/us-will-waive-ban-on-using-chinese-critical-minerals-video",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796416785,
+  "forras": "Cointelegraph",
+  "temak": [
+   "Kripto"
+  ],
+  "cim": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
+  "link": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796416708,
+  "forras": "Bloomberg",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Secret CAMELS Bank Rating Changes Finalized by US Regulators",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-04/secret-camels-bank-rating-changes-finalized-by-us-regulators",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796416620,
   "forras": "Portfolio.hu",
   "temak": [
@@ -75,6 +142,17 @@
   ],
   "cim": "Why is Oracle stock down today? OpenAI's stalled revenue hits its biggest cloud customer bet - Nacionale",
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSTgwaHdPVzYwSlVqVW13V2ZLb1VkcUFGUE1sLXBGaDZreHJWS3NUOEJVWE5KODhsMWl0bDVQdzVyTE9STWdtbEcxQkZRdlFhWXNacEN3OVIwaVM3TEkwWG54b3BrVlZxbFo2TDRXbnp6ZGcxN0s4dXRLNkhKdEF1dUlKY1kyVThIWFh2NEFFODBpOFJjOHJtTlFFUnFvZXZaOFNZM3lRMWhFNm1RNGduY09MWGY?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796416080,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Turkcell İletişim Hizmetleri A.Ş. Announces Project-Based State Aid - Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOUREWEd5YzluaFB3XzgxaTM4YV9nc0M5N2x1Vl9WNVZZR05vOFNGYUs1bWc0cnczeU1NcGFsMVFOZTZFelBpSnBUMnVWTUdpMVItbjRXMnJFWUNkRkRWYzhWbXZOUUV3ZTR6NVI1WHFLeXZJUFd3RTF4TGxGNF9GMVhrcGloSDJkTXFxZHJHekxmQm15dVN1T0ZB?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -227,6 +305,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796414737,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Elon Musk Loses $37B As Tesla And SpaceX Shares Slide - Forbes Middle East",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOVpMMEF2YkpDdUJWUWcxRHQyYzludmFIUG81VUlua05BelpSXzRqVFdzUXdHUDVDWTZlRTNUUTBuOVE5ODBVSWFLX0xlTHpDdV9oRWNoVWFtcTFObkxWOS1UQmR1VVN2eW1VQWNHYmt4MUduYkI5VVd2WnJ1THZ3QUxsUF9lQUpncXVvd3Vrc1d4UzBmYUNSbXMtVHZRSFYyTDFzbEY1OWVudkxqOU5JTnlLWEFIblItT2U0bnJGZ1JUWnNkbnc?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796414592,
   "forras": "BBC World",
   "temak": [
@@ -245,6 +334,18 @@
   ],
   "cim": "Trump's total backing for Nvidia boss Jensen Huang comes with stark political risk - BBC",
   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwMlh3NXdKWnZNV2dYa2ZvcTUyQmpFUE9HM0NyOWozLVlkaThVcWM0Z1JzZG5nU0dGWjhPeVVqcTE1aTFPcUY3ZXEwdFlZb1gteEhaaE1HYlgzbU0?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796414469,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "Why Is Nvidia (NASDAQ:NVDA) Stock Plunging Today? SEC Filing Delay Fears Deepen AI Sell-Off - Stocks Down Under",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9UWnhERWpjNVk4LVRiaXNOS2JOTDVweWlwQnNXTFY3Nm5KZF9LV1RUdV9JcHNfUW40NUo3MWtHcENfS0hwZWVzbFdiSld5U2lFOWlDWHdMcEd3NURFeGlDR2UwWjRoWkVUbnVsclotWmI2dWlTamczNTh6SGo?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -429,6 +530,18 @@
   "eredeti": ""
  },
  {
+  "ido": 1796413361,
+  "forras": "Investing.com",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Qatar’s emir, Trump discuss regional diplomacy, maritime security and Gaza",
+  "link": "https://www.investing.com/news/commodities-news/qatars-emir-trump-discuss-regional-diplomacy-maritime-security-and-gaza-5067958",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796413323,
   "forras": "Bloomberg",
   "temak": [
@@ -503,6 +616,17 @@
   ],
   "cim": "Microsoft Shares Slide as OpenAI Revenue Growth Stalls Near $50 Billion - BigGo Finance",
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PV2tUaHZlZUdaTHVvSVk3Nzg4SUZnNzQyckVmWnAzTVJMM2lwNHZjM2R3T2xHT1ZCM0x6VkFiZGNCNWFFc183Z3BndDVPbGpUOEpaNVJlc21NNFBJZ1lRNnczMkw2OENvZGluN2g3Z09aZkRtRXc?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796412639,
+  "forras": "Investing.com",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Pressure mounts on Lutnick ahead of US hearing on Nvidia, China chips",
+  "link": "https://www.investing.com/news/stock-market-news/pressure-mounts-on-lutnick-ahead-of-us-hearing-on-nvidia-china-chips-5067949",
   "surgos": false,
   "eredeti": ""
  },
@@ -687,6 +811,17 @@
  },
  {
   "ido": 1796411340,
+  "forras": "Trump – beszéd (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Watch live: Trump helps break ground on Arizona chip factory - The Hill",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeXpLeU0zZWJhYmdOd1NqTDVMWlNFY2ExQ3ZmNnlXU1VtenQxRTF2Wm40aVRndE1HSGF5R1dLYUNaNDBUTl9wR3VEY2tWaDZ1OVk0NGthbV9GTllQdW1Qcm5rQ3U0UlhmdDJsTG9PcV9EU3RaY2liYU9pQTBGNS1VRDNRTzd3ZXM3WW5CNlNVYS1nSjVqLWd1YXdEUDRxRWJYcXJyRXZLUWJCS0Y0d2sxNXVGcWg4azVfRi1FSFpn0gHDAUFVX3lxTE0tX3hBV1BsNnRvaHljcmRaWU80U3Y0ZkhHTUhEeS1LS3FvbDlTMUZITVY3Y2QxMnVDVUJyX0hKZ0RFZy1sNjNiS25XQzJpVUgxdzVmX1RZTk5GTGRiVkUyWW14ZE1qVmpBT2t4T1NWaG4yWVN2Ql80blZYS3Z4UzZUZU1nSnVOM0t5NmFoTFdCc1AtYlJPTkRJLVJsX05hc0pTYzBCVkFkQVk5aU5xQ3c4MXluWVY1aGE0eEcxSWpPanRWaw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796411340,
   "forras": "S&P 500 / Nasdaq (Google News)",
   "temak": [
    "Kripto",
@@ -762,140 +897,6 @@
   ],
   "cim": "Trump adviser-turned-critic John Bolton gets six months in prison - Aaj English TV",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRkE1U3RIM3A2bVVUU2RvZ3RiSWtueHhWOUZTc1dfd1BHNm1BMjhCeHlTb1JTX190bzJ2d01BenJfMU9VQXhvMFl5b0N5c0hRNklvMl8xX1lweWVNcXVJd2VHZzQ3a2RsMnctcHBob0pjN2N4Qk03REVVck9LZW4yc2xSZXVtNnBkYzdZUEJoaEVSLUwxaVZYVi1tSHRhd2FuWTY1Mm930gFTQVVfeXFMTk5laWRLYzZfRWdxYjNobU8tM2hEZnNjR3J4QnZoYnNpMDNYcVBUczRlUGNlTDI4TngzYnp0NHB6dl9jU3FESmZzR2RxSlF0Z3hZb0E?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796410550,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Oracle Stock Tanks, Larry Ellison Falls Out of Top 10 Richest in World With $10 Billion Loss Friday - Benzinga",
-  "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNanNGeGpEMGNEN19Db3RCRHlpcjNwRWd1WW1rNGJfMFlCRXA5SWhWM1hMMVk0MXlhdnAzYXU0RGVxX2NMUHZaR21oVHpSVlRoeVdyNWdVSUk3aDVwSUF5Nmx1bDlsSURQQm1SSUhCTGt0aGl1LVJwTC1KVDJuelMxZm1nRVFqX3RuOG56SnpraUhDZmJMcG1LV0x4M1ZNTXNSM3dzRUlpcEY2VXVXZUZQTlpHaGdsTktDMXNQRlpZOHhlT2RFZ3V6ZTlmRUJrUFU4NVgybUN6TkJXSEpfN2ZuMF9MRnRKaGZNTDVFRmF0SQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796410512,
-  "forras": "Wall Street Journal",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump Administration Turns Up Heat on Contractor Behind Nationwide Ground Stop - WSJ",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdGRQbm90eXlVYUUzT1o0cFJsU1JKbnZ1TzNvYUlzeTBERF9CZ01Od0MwN1pweDZnbG1vRGlpcWRnYndnM1pJbUM4d1YyWDFDR01aN3hzbG5zd294OGJjcHJmYk5HLTFTWmI2cThmdThyak5STVRhM0dxalBwMUZLT2tsVml3OE04VmliZHpnVnQ4RWxpVlJtME1uMGhMVjBXYm45cTdUU0lLcGpOaGR2VHd5bElTQU5WUHdhak5LZGpkbzQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796410360,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump",
-   "Világgazdaság"
-  ],
-  "cim": "Trump’s tariff policy has turned into a “boomerang”: The MAJOR THREAT facing the White House… - TodayPress.tv",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVmxaU3dkY0FEMHo4YjJZSWctakFaWGxKT1FORlJmaUhxNzRPZDJucHJKZll3aUIzRzlab3diWTE3bkNPcGExWjU0VWE5U0tPd2JGVEFZTzYyM04xMjFkbWR5RWdzbW5wb1RwMERsUTk5cnBsSEdzTnNaWnBpOFlmWFRxeFE2eWh0bTRuVzNGcjRySXBDN2czUk5NM2lfSkNMaU1RV3p6enltQW96VWZaODVocmFtQjJvbE85VThXcw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796410345,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Watch Nvidia Shares Slide as Huang Faces Mounting Scrutiny - Bloomberg.com",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZjlDUG1JMnJQaVFRSGFtMmlLclFEc0VhM1llb05NbmtSN1JjT3RVUi1peE4xVGhmbjVzUWI2WnlvY2pOTUdlTHlTUFFEdnF2V196X3daTm1OeU5SWk9MNUQtMVEyMnpWRm9mbjZKLTdIb3FmNGtCNnBsOWlyaWpuX2dyOU13SHM?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796410320,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "A 64-Year-Old Who Bought 1,000 Micron Shares at $234 Just Watched a Report on OpenAI's Revenue Send It Down 5%. Here's What's Left of His $493,000 Gain - 24/7 Wall St.",
-  "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQOE5vaGx6RWJ1Si04Y1V4b0ZLNlhDRDRpSkUzRGRMSDNUSFl3RUdGclJNcVNVUm9kN3llSE1yYmhaV2F1MDR4RHFxLXJteG1KQnlqbWl2MTVEU2QwVmY0d3psRmRPT2xCX3VRX1B3cWdVaDBwMi1QTzJncTMzeEd1TWs5RFpJX0pYVnJQbm9CdF9vaWNkTEFJcjRPSWVnbEI3WUFESWVsR1c4dllqZ2ROb1FTeGR0ZGRCZWNJaXNUenNrOHdfbGwxUmdQeEVzc2oyX0JhRTNDeFN0cGZnMnp0SU42QXlYcVYxekRjVXlRbVk5ajVFN000LUotNm02d01rS3owdHdDWThGWVNjeGNyRmtNY2k?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796409993,
-  "forras": "Reuters",
-  "temak": [
-   "Jegybank/kamat"
-  ],
-  "cim": "Fed rate hike seen next week, with two on tap in 2027 - Reuters",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796409893,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "President Trump signs sweeping environmental permitting reform into law - 12newsnow.com",
-  "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNQ09JT2IzYW5lUWZWbDg4Y1RPOFN4bnducHlWX3lCVm14R2VpaDZLWU1OR3BmVGZfcDFhUzhEdnQ0eEJiYXA3bWtzaXo2RWdCWWZBelBvdzltLTRXaDJmbEZ1TDBOU096b19VbXg4V3kwS250QmVHV2VGVlVtUHJSVGVxbVUwSmViTXFvbWpUZjlteXdzSjJsdzdob0QtSEYwYnFYZzdTc2w1c0FRZnNSMF9XNUl0QzBqMm9HYmxIbzVDV1MwUjNZOV9henhsWG1PeU9ETTk3eFIyaFh1UlRCX0NpNk1lc1JrRlFUdERBN3NycUpBQW9Ybw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796409726,
-  "forras": "BBC World",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-  "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796409715,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Nvidia hearings: China hawks circle Huang as Trump corruption questions mount - People's World",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQmtDcWNFN0dJOHRvRnlpdndiUVo1a2stVzU1MWRjTDVUSi1CVEpUbldaRDRTa08zcWx1SHNjeE1xMXROUjFUREhIX09kUzdveXZXdkRyU2tJTXdoYmpUdkVvaVdVY2YzMXlFVHJ0WXdrdW96eVEyTmp0YzREVlhHX1lUQ0piY3VkbjlERGNGRmhaLXV5NmRZcTNJaDZfUmZYdjVqYWtuVDh3cFItM0dUbW9yXzQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796409441,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "The Latest: Ex-Trump adviser John Bolton sentenced to 6 months in prison for sharing classified info - WGN-TV",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcFRmNlJ6WDl4SW1RR2hlNk5RY3gzeXFlWjBRZlRQeUlYQ0ZfMzNCUzBTOWJhTl9zbGM5YzZad19ESlhTVmNvcDNXRmE5QXZMZHl3Q1NsbnRLcWVzWDdqQVpSZ0wzUkVUdDVhb3M2S1p4eEVQc1Y2NWNrQTZPZHJnTDQ0WmZoS212RFVWa0pjRlo0M3ItNFZNTjRCZkFWVU45QnNCSDNVVjNVQ1Jxdi13SjhlRnZXMEZkNVdz0gHAAUFVX3lxTFBEUTlEeUhITE9HQUpIcWFFQUlkWUtWVnhLMm1Fd290RE9hTTlsdmpKeEVCUExiZjdaOGI4QnFqempkWEpSclJaUmNQeDU0VDdZZmo4OC12M040SjVjYldLb2N4cjBVVnJadEZNVWhaTXY1WHJnSDJENkpUMUtCQXU1V2ZIWW8wRTYzaTNpV0hIQlU4ZGhBMFhWMWFnMmVEUnFOakpRZEVFLWwwMnMtZjdGdkdwQWh3c1Q4Mk9tUEZXYQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796409420,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Billionaire Paul Tudor Jones' Firm Cut Its Microsoft Shares 93.9% and Opened New SK hynix and Iridium Positions - 24/7 Wall St.",
-  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOc0VIV2g3NVJVcWRHTG4tRlNaazlUM2pRclJTYi1Gd24tYi1NRk5FU2RNSFpBWGJjWlpiZUp2VmlGaVo1QXZLV1pET0x4YndZeUdTMUROaGJDZ29Vc1hDZl82NDhPTEZEUFVuQmRKdmxZUVZQWGNCTFRneTZfYU9TVmYybVZpTm14Y2lfSE9yblc3LXRkT1A4N1ZPaEdLUEpNWDNzR0x6eGtrVkJBUWlJeWs2RDhPMENrN3FmX0swQndQbHNqa1MtaXd2LWZ6QVdQWWMxQ0J2MldyZ2NFZEtZMU5lZThMSGFp?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796409394,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "President Trump Signs Mike Lee’s Bipartisan American Affordability and Jobs Act into Law - U.S. Senate (.gov)",
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSEoyOVlZUkZpUlZoNXN1QXREbFpodUx4NHJtX2l4aXVzYTFYV3NIV2FhcXo3ZU1seUtXTFFNcE9MTnhHd3I0YmljSmlUTTljbWZMeDZ5Zmo2VGpUemdKcmJaX1pnN3VSOE5kNWllRmhJcWlQQlBUSktGSDEzRWFIVFJQUmowQ3kwVTk2d281a0gyNkZabWlnc19uTUVEcWNwWFVXdldfLWNOdWR2NllBRGNLMWxsSzJSQzlwT3BiMlhkOHZkSUowaGc5b0dnM1c2?oc=5",
   "surgos": false,
   "eredeti": ""
  }
