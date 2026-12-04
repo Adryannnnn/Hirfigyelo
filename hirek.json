@@ -1,5 +1,72 @@
 [
  {
+  "ido": 1796351979,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Kripto",
+   "Tőzsde"
+  ],
+  "cim": "Asian shares rise on tech rally, bitcoin extends fall on encryption fear - The Mighty 790 KFGO",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaXV1WkZpR2RZcTF0bEdfeU5zRDd5QnBSM1lhWUg1OFN0cGFpUHpFQTN2UXZyREJZSE9JeHFXa1d2UU5EYVVlVGROSlE4S2V5SGpXVUkxbnBDekZ1SkFmbEI5amFINGdlbVBDaTA3UGloNGllVjRocThuczdxTUZpMnN1N2RBei0zOXo0S2NHRU92bWppcTlxVGw4bE1XZTUxVUE?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796351640,
+  "forras": "MarketWatch",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+  "link": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796351539,
+  "forras": "Bloomberg",
+  "temak": [
+   "Jegybank/kamat"
+  ],
+  "cim": "India Bond Traders Divided Over the Size of RBI’s Rate Hike",
+  "link": "https://www.bloomberg.com/news/newsletters/2026-12-04/india-bond-traders-divided-over-the-size-of-rbi-s-rate-hike",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796351520,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Nvidia grants special stock awards to retain staff after share plunge - Chosunbiz",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSGZrNHJCdG5pYjZTc0Z5VFlQeDNDNVBFZjZaRTdsQmhHV19lSFV5NjZFRHkzdEw0aTlWMkhZRHJGeHdMWWFhUThhTzRjbjAyZkExelMtR1ZBbFpfMThFNnhLaWJ2YXdnb0YzU1BhYWRlYlZKWHF0cENBd01hMGU2MFQ5elFIdG430gGcAUFVX3lxTE5QNDdQUnhXRWJFR1NSdVhSYmQ5Y2FVOW1JQzFYR2E5LWdzNnRselFuMnpQTVlpeUFTd2dUYVdhUnJuU3lvZGk1ZnNKcGVyWTR5NUxabUFlemlCZnB4VGZqMVNNMWtDNTJGVmVOY3FERHBCazJodFZoLU1MQ1JybVRINHFsY1l4elIwZjVXZldYeVVhVzJKc0c5MXo5Rw?oc=5",
+  "surgos": true,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796351499,
+  "forras": "Bloomberg Politika",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump AI Task Force Sets Year-End Deadline for External Auditors",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-04/trump-ai-task-force-sets-year-end-deadline-for-external-auditors",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796351100,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Global investors cool on TSMC shares amid fallout of Nvidia scandal - The Japan Times",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52OUludzE5VDV0bWloeXZ2MTFya2JKMkgzOWtfUnFWQlRtbzdqNDNINDEwS3ZaTGpodHlqdElldExuYmlSZS04V0hzOWltLUtBZHdJbHJ4RUJrTGNFTjBCQ1c4NDVPX0dSVUpnaWZwS3FzSjB6aENxZUlVVQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796350737,
   "forras": "Trump – háború (Google News)",
   "temak": [
@@ -8,6 +75,41 @@
   ],
   "cim": "'Sex, China, Trump': 'Sherlock' Jensen Huang Grilled At Senate Hearing - NDTV",
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNVMzaEQ1ckRlYTNNSHR4VVBkTVpvTTBEU0FFN2ZOcHgxWWhFMjVPTWE3TE02bm5fc1FDS3BZeU1weFpDMWU4MW9wOU5KNnZqaG1VTXdSamE0WnpRVGlMMXZWZEFobXpHajJfVDdvNlpmTElwdTBLdHg1R2VZTm53UkNnUW1Ocjl6a1FSMHhtS0hHYW9SaDdJUzYzRk1Ma29vQUZXQmtjMNIBrwFBVV95cUxPUEpYbDhtNUVESmdvQk9laGQxUFZuWERwSHR3QnM4V2dtU3FXalJDUVpSQlBLc1ZRdWNicGJSc1NQTG1UTmkwbkV6b2xadW5GaVltdU5OcEJlSUJQZk92NjQ1bGhVOFBQZ2NyVmdQMTVuUnZkVTRrUjctbVVpTXlrempZYjJZQy1LVmN2QlQ1UWRRSHo2WlhieTVVa3VlLXFSQndEUy1sZXRtRkNsVnZJ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796350724,
+  "forras": "Bloomberg",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "Nvidia Investors Ignore Huang Senate Drama With Earnings Booming",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-investors-ignore-huang-senate-drama-with-earnings-booming",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796350699,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Trump dismisses report of Hegseth's imminent ouster - Israel National News",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16TldTMjJRZWZwRTMzVUJmVnh5T0dwZlJzWDdwRklPREJraWc4R2VOZ2F5ajF5TFYzcTkxcnpQeXk3UklPbXZCVGVmWThGa3dWamRreF9ZQUhPZw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796350680,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Zumiez Inc. Reports Fiscal 2026 Third Quarter Results - Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMnYyMGp4TzNQUkc4N1JqeXRaN2hHak0zRTBuTXBqbm5MTUNHY3d4QXU2S3lmZlRBb09NRTFHRzdxQ21xNmZReVUyYVF2TG1vSDNMUjBXT3lHa2hneTc2NGZGcFdkbWJCTENLaVN5U2N4cHE0Z2NCXzlNLS1JRTFfcFhKYlozVGQxQ1ozdA?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -354,6 +456,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796346495,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump signs bill to develop energy projects faster - nny360.com",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZFN0RXFXdnh3TGV6MmM1OVkySFVJX3J5Mi15QXY2VnJ5WnJCVmh3RE5YUzdMTjBpRmltUHYxX0I0S2xjRGNVdWRsQTZXOWU1ZUc4c1N6Z01yMmVhMC1xaldhNk5OcHlaVlhPSzdBQkp1WVZOQkxFbHpTRC0yVmVjbnJZN3BhTDlQTFJDMVZsQk5VaHhKc0M5V0g0Q0stYTR3cTRsSzhhMGpDa2RKdGhjTjBoZmxab2Y3bHpmbmxtdklqTlFLdXgxSjFDWnlwSmVHVjJJcXFkQnE5c2xYNUNF?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796346465,
   "forras": "Trump – döntések (Google News)",
   "temak": [
@@ -451,6 +564,17 @@
   ],
   "cim": "Trump signs bipartisan energy bill. Why Houston Rep. Christian Menefee voted no - KHOU",
   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQnZnbXQzQ19vZGhYUFNYWnpEbVNpUFVxRzBzVlNUcEVTYmVCRzUwNG5yaVNXWVZUeXNCWDc1LVRJWHoyN3J4Q3Z2NHhsbUVVc3FIR25GdmJhMzdRbDNkeXdJLVFoUTd3QnU3eThKb0JSZlV5NDFwYlJTNW5PaGpvbUg4UkpMQzJxVzhCbl9valJrQ3lJNWhGQXNwdm5fVEtrWk5iVEs4R1JCNjljVklMVFZoSHNvbjk4MDc3UXJ4T2Rwd0lyT2NROWMtZ2dyY1pLaV84ekZ1VXk?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796345600,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Palantir (Securitize Tokenized Stock): Funding, Investors, Team and Key Events - CryptoRank",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrdFBaQUJETWNLMlV4YW41emdQWGpycDV3QmdSVGRUSGtqVjFVc25adjhESEZiSjJzMS1PVnlqY0hMRktZcDBzelpPTU9oc2RNSXotMVUyX3paWmdFRHRNTGxERVMzREo2TUtGWlBNUzc?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -637,6 +761,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796344201,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Micron shares skyrocket, what you need to know - StockStory",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQVpFckdlZ0JETjY5Nk1oOFR4LWhIVEtsXzJUMUJrTm9YMFJDd1lEYXNwYW52aDdKN1pCZVNXZnJHaVU1UklHOVRGWE0tbWVBYjNELV94WkZ5YU1fOUtudGZXSS1aQTY2NzVURU9IbUY0Yk5Sa2cxWG1xdGpxQlVTeC05ZWQ0S0wwR3luaVRLbEhWZWxHMVNnYzBNMldWVEdtZWpfX2otbUc?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796344140,
   "forras": "S&P 500 / Nasdaq (Google News)",
   "temak": [
@@ -769,138 +904,6 @@
   ],
   "cim": "Goldman Sachs Upgrades Micron Technology to Buy from Neutral - Nasdaq",
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONHpMX0dZRU1CV295dmZ2SmJjU0t0c2J2SU5MR0VjejNOb3ZQN2Y4TF9tNm5UdjI0b09Jb2JnQm53eDg2QUZlTkNpZGhETWtiM3NpSDZRNUZCblRFU3FFTXhGSlhZdVVvODFnRDB2R1AtX1RVRUxQNWhGS213T2hoRXROeGIyQ0hqSjVhUQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796343360,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Baird Initiates Coverage of Citigroup at Outperform - Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSkdGRGowU3RRM3FiaGR3VUZ0dDZuMDZrTHhWTnA2RVdyNnoyMFdwM1RhN1IzUnd3bUJJc2sxVlZWa0xyMFlzbWg1cDBzVFJmYzdaY0E3LW9nUnc0ZXB0MXAxazJuc3kwUjNGS3drNTBIRDFoVmo4SjdsbW1MbS1mTzNSTQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796343347,
-  "forras": "Trump – beszéd (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Nvidia CEO grilled over chip smuggling and national security - Cascade PBS",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNG02VkY4Z1FBM3JoOV9KYkVyMzFDbXgxaUVpeE0tS2pTcWpkN1JZNXVaeEl6cVhrVUxjWDA2WnZocFhyVjJiNWR1UzdydHBBc0NjY1FhM1lmLXR6a3BPNmpBTkRjTEszNnNnV2tqZGVkOWJmSTQ1bktkV2xWbmctZw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796343295,
-  "forras": "Investing.com",
-  "temak": [
-   "Kripto"
-  ],
-  "cim": "Cathie Wood’s ARK sells Cloudflare stock, buys Coinbase",
-  "link": "https://www.investing.com/news/company-news/cathie-woods-ark-sells-cloudflare-stock-buys-coinbase-93CH-5065900",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796342995,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump signs permitting bill for development despite environment concerns - Al Jazeera",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV291OHVLblRyQTFaNF9LVkVWNGlXZlQyeUN5b2lsYUJ1VWdaZUhTMUNpNVZVSnNXU3c3cXRxbGl0eEFDem1fdlBzamtuN1Rlb2hmdk5HVGZPdDhReF9FV3d5aGdNeE5kTERBdHM2dHhNVXUxa2xKa1F2N2lxNkZyN2JWeDJxZXZKMkQ0d0c4UjVSUWlnYTNSdlJ2YVpDbHdRck8yRldreFpib2Uta3I4WDBEY9IBuAFBVV95cUxQRU04SVN4N3ZYa0lGQUNWVkZSWDFtSGM0eEtzbmZzWVItSm9rcXYtcGthZ0VYTDhYQ1hNWkVGc3RISFRHdUlJRXdXMTZmLWVnR1J4NGRULTF2OWpucHktVDZwRjFtYUVhY1hSUDlGS3RlZjQ5b0VhZS1VLWYwQlZPY19OLU9weHlxV19VLU40TndjRERySl96TVB2TlNiWGVlOEZaZXI5NUJzX1h5OEN2dlJlcFh3ZWU5?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796342827,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump signs bill implementing major reforms to federal permitting process - Biomass Magazine",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa1NOdTJQWGxka2drZEltZS1SeHVuVU15VC15dTN2X0NvNmdGUG50T0o5UmVzZnNwNHZKNmdGbWNpTkhhZVp6NnNET0pRNlRwb2lfc3BDSUxRT2QyZXBSV0FSMHZBS25nZ2hHbmxBazhwcHdfbUN2eE56Q2owdTlWNVhKck52SUlhWTFiSnRYWnFyZ3NGQkFkYzlYdzlhN3Yyd0dQbG9zdTRKTmRqNmRJ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796342700,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Jefferies Initiates Coverage of Sezzle with Buy - Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tdzRQZ0pkbUFiUF9xZnkzbmF4TzVkS0pJUmtMT0ZrOXVweFdyOV8yaGJUR1hhVk9rODI4ZHFwWmExWTVkSjNFWDNzbGthUDFOS1l0eGd5M3U3enE3ZVNnTVFHOXV6VWwyNjFMM0tFSGF0VHVZakRGVFBlbw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796342520,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump signs BAAJA permitting bill; environmental group says it could ease Constitution Pipeline approval - WBNG",
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUGtSRHR1UDJieHVOeEhtekpkU3BiT1hUTVMxcjJCZHppd0V5dVRJWUl3bnUwVXRNTERUSC03dVM1R194NmVDTWcwUUMxTjdHMndvdHBYU3A2VTF0MXVjVmk0UU0xSGR3eGREVjdmNC12NVNoNEpiMkdZQnk0cFE4Y2dQdkFfWGxHc0F6MTdSWnFRYnF3MWVZMWhZLThHaWpmbzg0NlZ4S0Z1ZWp3M2JJN3RGcXExTzNXRkk4RXdNc2Y3ZEJwTnVkdDJJNmdQU1FWcUHSAeYBQVVfeXFMT1YxQ0ltVVkyejJpbTJxRm1QbjJQQ1dwd3VSUE9JU3kyR3FxUUFCb0hnejh6cUxkOS1PZWpkdWV5TERmTm14TllQNFVTMDY2ZE5RTU5EcWpZYUNQQjNhTUdTckVrdzdJbkJoSl9XWTBxUlp6UExFcUhvZVlVdHdDZ2lSYnJOeEJMdzA0cXhGdTZ4bFRpTzN2RVBfWGhSZkJjMzJIWmNENTdSYjJoNjJNMHl5Y1FIcnlQZjQ0N3pFU09MN0M5V1JrTExRLS14aVN3cjZGLVBlSkNmdm9WTGRFOWN4cE5YZWc?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796342520,
-  "forras": "Trump – beszéd (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump says Fed chief Kevin Warsh called to praise US economy - Yahoo News Canada",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UeUhYVllvMWZLTGRESU1FQ3Z5MFdSYTMtcnl4ZHY4T1VKSzgxc2F6WktDNlY0UE9NM09uTzh0Y1pqWENBdk0zcG9QUEk2Y0dpOFJXb2hCbTlyTk5QNWgxWDNzSVBjNkJTVTVUNU5CbE9laV9BMFE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796342340,
-  "forras": "CNN",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Watch Nvidia’s stock price as Huang faces Congress | CNN Business - CNN",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdlU1M0Z1NDBSQmpGczZIcXRLeFA4TFlJdGgyQkZvTHRyY2R4WmxxTG1zUWVZYmN0ajQzc2NBMnhkZzZvdFRYb1BESEtsamlva3BJMTRuZ0NFVmEyYUFRNGRTcHdtUzVDVjVfaUtkTnhuVWJsYmpXX1lfQkY1UERsVVVPX2p5bURVNFBzUE9mVC04SjNpVDFZQkx3Yy1UMGlfbnhKSGQzckJtS00?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796342301,
-  "forras": "Bloomberg",
-  "temak": [
-   "Kripto"
-  ],
-  "cim": "Crypto’s Crisis of Faith Deepens as AI Threatens to Crack Code",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/crypto-s-crisis-of-faith-deepens-as-ai-threatens-to-crack-code",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796342227,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump signs bill to boost energy projects, target data cente... - New Hampshire Union Leader",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeEpsaGUtSTdEV2tqRUNsUjhrLXA0elBCOXZuZURKUUlZQllZY19JY01NYVVJZE5MLTQwRTlQRGdWZnNPUnpzSGhUNGJ1ek54MWdRZk5hS05vRFg1X01OOGhYYktnN0tzeXRpejN2R3JzYVVlb21FODRLaC10cU5vRUNVang3U2VXY0dWRUFNalZKc2JkSGxVa2p1bTdBYlhLcUJyblAwaDJnYlRxSUlyTk95YUJETHB5dVNmQVJMQ2VCUVE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796342192,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Air Force Ordered to Release Officer Who Was Arrested After Calling for Trump to Be Impeached - People.com",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVkRxeXF4VnJFRWdVYlZ5VXNmTW5WdDNreDMyYmFJMUJEaVRNd1pPOTkzRnlHTGF4OE85VXhqY2VvUXFqME5kanhId1BObWFrYm1zT0YtQ3FyQVBMZ3hlLU1vaWRjOXlsZThrSVN2SVJVbHVXb3RmbndVNHNuaWRsOHEwS1RHSXg4YmpYaUVtTTNjVUE?oc=5",
   "surgos": false,
   "eredeti": ""
  }
