@@ -1,5 +1,38 @@
 [
  {
+  "ido": 1796362560,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Kripto"
+  ],
+  "cim": "Asian Shares Fall After US Stocks Zigzag, While Bitcoin Tumbles Past a 2-Year Low - U.S. News & World Report",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOamFyMDFUSUhXQWlYYXhLUFI4aVFDNFJSNEtweHYxQVNGYkpmR3gzbU9NMkw1M1ZvZlp4N05iTF8zZjdkN1A2emR3cUZxSUJ6cUJIeGtFUk5WeXdDeV9sQnpNNGZfcElLWk1mdU9DLTU1RVBVMFctTjJxUktiam12RFlmREhlSld2dk9QVWt2eXRiMXkwSlYwcVNycUJXSjdETl9Xam9EWE03dy1WRGRSZERJZU5oc2h6RmVud0JfMVZQX2NHS3NZSUhUdUswRjZTMkU0?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796362436,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Anthropic Set to Join Nasdaq-100 Weeks After Record-Breaking IPO - Dawan Africa",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRmFscFVIclZydGpXbDQ0dm4wUFRkUGQyQzRhTUNTSzdwS01uTEctN21BeTdRZUNlMFJsbkxISUt1Nno4MHRLYnl1dVlycWV0N2Zta0tkVkhkTDJQNmVuRERMLWhmTUZtXzhUaDB1SzBTQ2VnOEExTXRyTk9kU2hUd013LU1vN1YzdU5sNUFMS1N5bW9yeWUyOGR3?oc=5",
+  "surgos": true,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796362333,
+  "forras": "Bloomberg",
+  "temak": [
+   "Jegybank/kamat"
+  ],
+  "cim": "Indian Markets Weigh Surprise RBI Rate Hike, Firm Growth",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-04/indian-markets-weigh-surprise-rbi-rate-hike-firm-growth-video",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796362183,
   "forras": "Trump – döntések (Google News)",
   "temak": [
@@ -8,6 +41,28 @@
   ],
   "cim": "Importers seek $31 billion in refunds over expired Trump tariffs - PRESS Insider",
   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Ed3R6VXctWUJoTExPNFI3WVRqUkRZMzhsMWhzU3lfdmZaUnJXQUViRVI4bklVblByUjBuUm5mZWgyX0ZNalI3eW55S3E3OERjS0NBd2FjbzhtT1F3d05FbVhIck8zbkNILXNpaTQxTllJU2twNFB0a2lJdklBdw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796361480,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "BlueFlare, Inc. Receives Nasdaq Staff Delisting Determination - Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ1NDaHhLdEF2UUZiYkJoZFlsTkpEdXNSc3JDanJNT3VjRUtpVlRKeFRxczk4MVVGU0IxZldFcFhRcW5LY0dvUENCRzFBNFRibG1sd3BuLXI3ZEZ3OEdpZDRTUHNIOUJ2d3RYZVpiTWpBeVc0WHZ5NHd1UWtXNW0wN29qdmZiU0RucThkbzZ2Zlc2dXBvbnc?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796361480,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Templeton Dragon Fund, Inc. Amends and Restates By-Laws - Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX3IxbDYycHVhSm52ZW5UZmhneC1WTlV4Qk02Slh2dzZrX2VoWVhQVFlsY2l5cGVPMEJtRDY4QXUxQ0NBLTZtNmRMRFhnRG5YSDRIeVVLNWhudTR1bW1wV3FMYk81QUdTZTJYNlc0YVNPNDZCQUJwb3Z2cm9oOWY4LXQ3VGFoRlM2cFE?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -114,6 +169,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796359825,
+  "forras": "Wall Street Journal",
+  "temak": [
+   "Jegybank/kamat"
+  ],
+  "cim": "India’s Central Bank Surprises With Outsized Rate Hike - WSJ",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU2NkM1JYaHpQRjJXbF9qLWxEaFJTSDM3a2N5Qng5SU5EUk1Xc3B0RnFmZXFGN1d0MEo1NVpHX3pxbEtZT2NPRXhUWlM5MXZqVE5XWTlPdHBzVGNZODNyNkRlQXd6QWxYN2tyOThMMUthMFhHSXA1NUdpbk53Sjc2RWRxRVMwS3lmTHpqWDRCZ3M3ZjRVbDE5WXlEVGJHQzBhZWs2N2Y3MjFiZw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796359680,
   "forras": "S&P 500 / Nasdaq (Google News)",
   "temak": [
@@ -137,6 +203,28 @@
   "eredeti": ""
  },
  {
+  "ido": 1796359375,
+  "forras": "Investing.com",
+  "temak": [
+   "Kripto"
+  ],
+  "cim": "Morning Bid: From AI jitters to crypto nerves",
+  "link": "https://www.investing.com/news/economy-news/morning-bid-from-ai-jitters-to-crypto-nerves-5066181",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796359360,
+  "forras": "Investing.com",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports",
+  "link": "https://www.investing.com/news/stock-market-news/openai-trails-internal-fourthquarter-revenue-targets-wsj-reports-5066184",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796359263,
   "forras": "Trump – háború (Google News)",
   "temak": [
@@ -145,6 +233,17 @@
   ],
   "cim": "Iran-Linked Ship Sails Through Hormuz; Trump's Naval Blockade Challenged - The Times of India",
   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcUtEa1A3akR3cGc5OUJGQ0RjcVNUd3pUWjY4cGljYlQwV2FXaWlTdUZXRVFWdE5CcWcxOTBNY1EzWGZjdG94OGZvUnkyc24xMm5PcUlBRkpDUkZfTk0tdDBJZHZxTDZqSFB3WXp4VklGQmc4aWF1U3JpN2ZlbURSVFIwUGIyR2M4amVRbEV0Y09BWmc5VGk4Z1QyUTZ6YWZ2SDExdUc3U3lQM1BsUllqZ2tqSzZWaGxTbjhLQlB6UE1PWHdJU0RZZUhVOHFKemE2eVR2dXZjaHBNVUhFS3o0VEsyYkJmQdIB6wFBVV95cUxQMmV2WHhiQXhpT2hzVE9HM1lwc2hzOXU1eGhNY2s5alVJdjVvVmJaQkJCcFBzVm5DUDRaME02SjUxQjMxSVdaTFdxWjJTRV9uWTh0NTdwT0xYZzdZSEVmYlNxZWFkTzRUUkt5V3E0X2lLbkZPLUYySzdxTVhYXzRBRGMybHBRbXVFSEYzQnRRTi1KM3NqcVF1R0FlZHNuT3ktTmEwdzM0MWZ4Vlo3ZEEwTkdDOVNsbzNSUUUwVndGTHRHa0JCR2p2bUdoSzJzWVdhem5EVlVGell6ZnhMYWhyWTFyTkVXbzNzbWZB?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796359080,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Cerus Corporation Announces Retirement of Chief Medical Officer Richard Benjamin - Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaXZDeGh6YWtjY1RSVVdtMG5CUnJ2TVAyaXlId19oalpDd0dSTzEycnEzemVyQ2lBTWZoUzJzdkd1LUhOX2VpLTlIMC1qNjBKbk1WTW5Gbzg2RnZiRnpzZ3NLMUFXUTdGaGVMTXozQVRWYjB2c1RiVnVkR1M4YjFsUXN3QXNENHZMcVktVVdXcEx6R2NFLVRYS1FRWUo2Ui1GUFAwb1VJZGhiYVZscUE?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -307,6 +406,18 @@
   "eredeti": ""
  },
  {
+  "ido": 1796356920,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Pete Hegseth points to unprecedented military backing for Trump’s defense budget in appeal to Congress - primetimer.com",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQlVnSVY5SE9PV29OTkQwb3pEZFl4THlwdENyNFpicV9TTEFSMXRGNHdMTXRlenRVMGg2RTBEN1EzeUZPWXJyRWNERDVJQm10cU9IQnVXZWxaRUhUbWRsSmZZb2tMZHVlaVUwVktFMGFFT01OdWtST3hmTEVmd1gzRjQxcGhEb2Z0YnlrZnlxYTgyQjg3NWZjUEptTUJQZENLOXVsWVJkaWRPdmpOc2NYUVc2dWI0RjRBYWhoV0dSaHpJdl9mVGR4bzE5VmFueEhxTHN3eQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796356825,
   "forras": "Investing.com",
   "temak": [
@@ -450,6 +561,17 @@
   ],
   "cim": "Asian Stocks Fall as Investors Weigh Nvidia Testimony - WSJ",
   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNWNObzZJMTluRTBqM0hueUNScWRfaWxxY2VTeWhvWFNGcTJ6NEZEN25Qc2Vvd0x1S012QXBwM3liaENEWnd0VEhKal9NUGxjWlUwTHVuQUVtZWlRQ0E4OVB0Rk8wS2VFcFY1dUczOW9sMXNEY25oZHZLZXIySDNZV05jZUtzOE54eFpIWU16cmVaTl9fQ19ENWdCSENuUQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796354827,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "ASML Jan 2027 1600.000 call (ASML270108C01600000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yZ29oeWNybGZLVEVCX1hnc0xvWkJfZVYzRmpieDIwVERnelNSVHBYVjZjX2h6eUNXTzdKYTNybzJtTlh1NjdtRm9DcnIxRTE5Zi1TZzRvN0Z3STREbHZfdjdTZ1NyUQ?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -736,6 +858,18 @@
   "eredeti": ""
  },
  {
+  "ido": 1796352504,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "'NIGHTMARE': Trump cozied with Huang as China reportedly used chips to help Iran target Americans - MS NOW",
+  "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPN0Zyb2VmcjhRNlB2RHk1M21NVm4xeGdUdkxDcjc1aENqNDBobTFKVUlNdkJVVExtLUVaQ21EUmdGZFBuOElndUFFdi1NeTVxMXZ2U0ZHaVV6cVlkT1lZS1N2R0N1dEE2emdyODRwU2EwNFoteVpyWVg0SmVtQjFHUlFtcF9NT1Vjd3RTS2VIV01IQTYzTm9pUVNCYzYtMW9taTA5aXRHZWlXX1pKWWY1R3duRFNMVmxYVjBUdlZSRG81OENmWThDY1pNVk52YnY1MEx3SlRvTWRDa0FNTjZ4T2NBbnNuTGFSbHlnTGgwS2ZDVG8?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796352480,
   "forras": "S&P 500 / Nasdaq (Google News)",
   "temak": [
@@ -765,141 +899,6 @@
   ],
   "cim": "Trump Signs ‘Monumental’ But Controversial BAAJA - West Virginia Public Broadcasting",
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWEllX1cyWGc4YlBqX002dnVGdjhOdnkxQW03VjdSZ2hranRpWHZRWl94Vnl0Y1YwTnYxbG5zYnU4S0VQLW1QZWY5cjN2MV9CUFRRQUFBdDlYR3A5WFJmNnNRN2dReXFYOTZCN0FXckU3dXVuM0tCdC1paEFpR0xNSFdScUlQMnBjWjQzbDZ3?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796351979,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Kripto",
-   "Tőzsde"
-  ],
-  "cim": "Asian shares rise on tech rally, bitcoin extends fall on encryption fear - The Mighty 790 KFGO",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaXV1WkZpR2RZcTF0bEdfeU5zRDd5QnBSM1lhWUg1OFN0cGFpUHpFQTN2UXZyREJZSE9JeHFXa1d2UU5EYVVlVGROSlE4S2V5SGpXVUkxbnBDekZ1SkFmbEI5amFINGdlbVBDaTA3UGloNGllVjRocThuczdxTUZpMnN1N2RBei0zOXo0S2NHRU92bWppcTlxVGw4bE1XZTUxVUE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796351880,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Alset Inc. Reports Results of 2026 Annual Meeting of Stockholders - Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZVhySlc0SmY3MUJVSzZVY3hlQnVZcXVpM1R1anVfaF9MNjRFZ1B0RERQeWloM2ZMNXNJLWpPVER0VnhhemFoZ0JqaWcySl9vVmpZNk9YazBKemZyc0JIUlVEZG5FencyZGdIZnFramlpSkFNcS1RNUNZZWJTUTMtRl84ekV5V2dhTzVxTVJ1NEdCX1g3?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796351640,
-  "forras": "MarketWatch",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
-  "link": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796351539,
-  "forras": "Bloomberg",
-  "temak": [
-   "Jegybank/kamat"
-  ],
-  "cim": "India Bond Traders Divided Over the Size of RBI’s Rate Hike",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-04/india-bond-traders-divided-over-the-size-of-rbi-s-rate-hike",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796351520,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Nvidia grants special stock awards to retain staff after share plunge - Chosunbiz",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSGZrNHJCdG5pYjZTc0Z5VFlQeDNDNVBFZjZaRTdsQmhHV19lSFV5NjZFRHkzdEw0aTlWMkhZRHJGeHdMWWFhUThhTzRjbjAyZkExelMtR1ZBbFpfMThFNnhLaWJ2YXdnb0YzU1BhYWRlYlZKWHF0cENBd01hMGU2MFQ5elFIdG430gGcAUFVX3lxTE5QNDdQUnhXRWJFR1NSdVhSYmQ5Y2FVOW1JQzFYR2E5LWdzNnRselFuMnpQTVlpeUFTd2dUYVdhUnJuU3lvZGk1ZnNKcGVyWTR5NUxabUFlemlCZnB4VGZqMVNNMWtDNTJGVmVOY3FERHBCazJodFZoLU1MQ1JybVRINHFsY1l4elIwZjVXZldYeVVhVzJKc0c5MXo5Rw?oc=5",
-  "surgos": true,
-  "eredeti": ""
- },
- {
-  "ido": 1796351499,
-  "forras": "Bloomberg Politika",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump AI Task Force Sets Year-End Deadline for External Auditors",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/trump-ai-task-force-sets-year-end-deadline-for-external-auditors",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796351338,
-  "forras": "Investing.com",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Earnings call transcript: Lexin posts Q3 2026 loss as stock swings sharply",
-  "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-lexin-posts-q3-2026-loss-as-stock-swings-sharply-93CH-5066047",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796351100,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Citigroup Sets S&P 500 End-2027 Target at 8,300, Sees AI Rally \"Evolving\" - BigGo Finance",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDNUtLbEVQOVp5N1BaOW5FWVhEeWQ4WFlBMTVGZGl2ME9nRFlPUWlmYkNwYzk3dXZXY3YzaFR6S3M5TENDVWFoRGJkUUxHMkZ0RXZ4QVI1ckt3ZFIxdlJzY3MzeEprYWpCRGdTS0NjZlNoYTlkQmc?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796351100,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Global investors cool on TSMC shares amid fallout of Nvidia scandal - The Japan Times",
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52OUludzE5VDV0bWloeXZ2MTFya2JKMkgzOWtfUnFWQlRtbzdqNDNINDEwS3ZaTGpodHlqdElldExuYmlSZS04V0hzOWltLUtBZHdJbHJ4RUJrTGNFTjBCQ1c4NDVPX0dSVUpnaWZwS3FzSjB6aENxZUlVVQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796350967,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "S&P 500 Forecast: SPX rises, extending gains with AI stocks in focus - StoneX",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTVJBcG8xSjBOTGZWTjU4MUpNRWljeWQ4cXhtWWFsUkFNeEJTQUZOdk93Y3FLUDBETDRXUXlZWXE3QXM0aTExMXdMbmxHTmpyMVRabk5ZQkhhNGNGVDNDMFFuU0VSUGFUTENmUWRFQ1NBU2c4X2l5Z3JGVFk0LVF3R1FSNEVLdUo5bTUxYU1vNHpGc1hpamZxV3RpS01tMnlRQi1aZXRjQnFHaVZWNWZpNXd0YUstTGM?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796350737,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "'Sex, China, Trump': 'Sherlock' Jensen Huang Grilled At Senate Hearing - NDTV",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNVMzaEQ1ckRlYTNNSHR4VVBkTVpvTTBEU0FFN2ZOcHgxWWhFMjVPTWE3TE02bm5fc1FDS3BZeU1weFpDMWU4MW9wOU5KNnZqaG1VTXdSamE0WnpRVGlMMXZWZEFobXpHajJfVDdvNlpmTElwdTBLdHg1R2VZTm53UkNnUW1Ocjl6a1FSMHhtS0hHYW9SaDdJUzYzRk1Ma29vQUZXQmtjMNIBrwFBVV95cUxPUEpYbDhtNUVESmdvQk9laGQxUFZuWERwSHR3QnM4V2dtU3FXalJDUVpSQlBLc1ZRdWNicGJSc1NQTG1UTmkwbkV6b2xadW5GaVltdU5OcEJlSUJQZk92NjQ1bGhVOFBQZ2NyVmdQMTVuUnZkVTRrUjctbVVpTXlrempZYjJZQy1LVmN2QlQ1UWRRSHo2WlhieTVVa3VlLXFSQndEUy1sZXRtRkNsVnZJ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796350724,
-  "forras": "Bloomberg",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "Nvidia Investors Ignore Huang Senate Drama With Earnings Booming",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-investors-ignore-huang-senate-drama-with-earnings-booming",
   "surgos": false,
   "eredeti": ""
  }
