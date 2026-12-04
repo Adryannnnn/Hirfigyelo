@@ -1,5 +1,50 @@
 [
  {
+  "ido": 1796427480,
+  "forras": "MarketWatch",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+  "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796427300,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "Prediction: Nvidia Will Be a $5 Trillion Company Again. Here's When I Think It'll Happen. - Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdlppeG1pUGF4Sm53akVvOGNYNVB3NDJlTU1aTEtNTWs0RDFFQXlTOGQ0V29raXhJMVhBYm1oZjNsNHlyWDRmZ2Z4UDBDTXBhZ0xOUVRBWVdFRXlnRmFXbXBtN0tRRmh3YWlPZTh3ZWstLU1qV1NNbDViYVVDZnI4aHB4MHJzaG8yLVZPX1JiLTZtaUZsRkJyZk1vQlN3NkpvS25oZDdoUHZkaVI1X2QyQTg4aw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796426841,
+  "forras": "Trump – beszéd (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump arrives in SoCal for rare visit to speak at Ronald Reagan Presidential Library in Simi Valley - ABC7 Los Angeles",
+  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQaFNxZ01MakZkOVlodDQyODZTVS11QzY5TXFQNjFFNG92cVBuUldmTXJZUER6d2UwcWthd1dSai1yNEIwelFkMlpuM0Q?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796426640,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Kármán András üzent a harmadik hitelminősítői dicséret után",
+  "link": "https://www.portfolio.hu/gazdasag/20261205/karman-andras-uzent-a-harmadik-hitelminositoi-dicseret-utan-881560",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796426427,
   "forras": "Trump – beszéd (Google News)",
   "temak": [
@@ -7,6 +52,17 @@
   ],
   "cim": "It's 'very appropriate' for President Trump to speak at the Reagan National Defense Forum: Retired Marine Corps colonel - Fox Business",
   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PRWF2N2VVdFIyT0dBdVROUzFCZDRCdDRNVXA5WXF3X1BwZUc5VkxxN2xIRzBPeEVVSWpMMlMyZ1lzZUFraXlUYWI1SEZSOFoxVE1OT2RXWjJWOEU?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796426161,
+  "forras": "Negyedéves jelentések (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Did Record Quarterly Results Just Shift Equinox Gold's (TSX:EQX) Investment Narrative? - Yahoo Finance Singapore",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbzBoVmNYdFRHNG9WbDEzVUNmVjNHYm5SeGhLYVFoX2JNaHdhX3h5TnhhbzJrekhwWjBhREo3WXNadkNlVDlPZmFJQlotQjdiaDg4SDdMdFd0S2tRMVVBNWdkVjEydXZhSW9RdlJaMWFRcVMzNVdoSjk0c0N1ek9LUkN0LTBaUTBQQmc?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -41,6 +97,61 @@
   ],
   "cim": "Nvidia Delays 10-Q as Board Probes Huang Relationships",
   "link": "https://www.bloomberg.com/news/videos/2026-12-04/nvidia-delays-10-q-as-board-probes-huang-relationships-video",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796425833,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Brazil's Lula 'very happy' over Trump and Netanyahu's recent electoral defeats - TRT World",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uZk9rOTB1ZEE3UGl5T2tOVFdrVWpjNVkxbzNyYk02ejE5cUhLd2xIdTBlSlVYNEJXTE9XUk50dW5Vb19DREFacTFhYTNMYmdYUjlWcnRsWDM?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796425680,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "WEC Energy Group, Inc. Form 8-K: Regulation FD Disclosure - Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcmRlVVpyR3l1YW1sQkFRZVBtejQ1dk9yUjE3M3JyaWRTYVFVVWtkOUtWY1RjTzRUU1E2Q0tfYWJjd21DcXFXaVFVem4wcnZBNlBfSGVCek9JNGVzcXBsTmxEa3o4X2R0angteDRaa0NLWW9kbUdTRlVNdW9jMmdLci1IMW5oTmxFV3VuSjZNNA?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796425680,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Century Casinos, Inc. Receives Nasdaq Notice Related to Delayed Q3 2026 Form 10-Q Filing - Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUpiZ1QzTkFpLTRxWF90QUZwVUtueHJpUTBnWndBM25HaUpjeHl5TkNIdURESDN2T1pwY0pySUxWcGZwMjFqSTJKaHI0OFRNTEx4U2U0U1lRLTNLVkVZMkY5TmtMcE5xS3ZNQTh5VnExaWM1RmQzdVhldGtPRzRpZlhTc0d1ajVxeWZoVVBnVkJZSkN3UEdKdmJlUFNjQ284RE44Y3NPV1ZQVEFZOUtsUjRaTE9WUQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796425680,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Portland General Electric Company Announces Executive Departure and Operational Leadership Transition - Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcThNSDR3eGpHRnRDWk1wRHBxMkxKMWp4RmZicVA3Rlc3Tm84bjh2Nmx4ak11U3FpZFZmNXp3SzZPZ3BLTWFKa3E0ZU9peXUxeU1CcHZ6djl5RDE1elFXaWY0T284UzExbDRtb3haQ0UyRkJlNWtYZVVsVDNMRF9La0w2b2MyUWFzUGtTVU1YclhjVmRhRm5teGowcjlqX1BHZ3lZOGJEeGRUemRpcWFxZFBlMmZZX19JdXZWYWxLQQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796425560,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Read Judge Chutkan's decision in the Trump arch case - Richmond Times-Dispatch",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVU04dDZDTkY4eXFBVmJfRWtqemhvbFVhdTJuaVJUcDZkZFktaHVvZTJvdk5ST2w4V3R3MzEzLWFZU3QwSHdVZExfUmh0Ykp2cllRcUxVYTJaSGE5ZTJ4TUZYSEg1enhoT0lpZmJHM0ZhMWcyWThTOXpiMjBBOElWUTViYTlGUnFtZXJFejhEQ09aMWQ2T3FnVWFBeEc0S2ZteDN4cWhYNXNFd00tWFRz?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -90,6 +201,18 @@
   "eredeti": ""
  },
  {
+  "ido": 1796425132,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Kripto",
+   "Blue chip"
+  ],
+  "cim": "Quantum stocks' big week runs into an OpenAI rumor — which is still bad for bitcoin - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONHBjaUpLNmN3RzNPeG9yQkRieXpjbjJvME9KV2pwYXI1cjNyLUNmaFFESm1DbjJVZGd3ekY5ekNrbUVlanlQaDlKQ2dBNmxIQ2w1akxkLWE4eWVQUjRwZVFSUG5MbWdQUEpOSy1QWTBWUm5rUGNsYzBEcHdaSTM1Y0lVSk00bFRFZm81N08wektxVHdXTXlSQV9PcmZFTmczZU9rZ2xHeFd0WVNKZXRWWUJDR3J5aEhtcjNFUlVjYnBKNk5pWG9JWkJ4Z2taNFV4VF9ZdHROaXQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796424774,
   "forras": "Bloomberg Politika",
   "temak": [
@@ -119,6 +242,17 @@
   ],
   "cim": "Weak November jobs report reverses strong gains in October - CNN",
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTnlwVW1WMXlpXzBrdl9XcUVlS1l0SUxTamhqZW9obVhLTEk3MlNvdGpROWx1NXNtSVM3X0M0RXJpV0txQ1dTYXlfUGFzUXd6X3dOcHJaNUJXcnlTOVI2cHA2Y2FPelZsamk4cXlJdlo1QjVzWUpzNGFzY25GQm1NbGtrOUhsSXd6d0VPTmk2THIwMjdUbHo5VkI4cVJJMnNiS3Q2RzZCaWdmSUI2NVl1bE52cw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796424540,
+  "forras": "Wall Street Journal",
+  "temak": [
+   "Világgazdaság"
+  ],
+  "cim": "Opinion | Congress Can Make a Deal on Tariffs - WSJ",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4teFBwdjFzQUxCeGRaS1ZBZE1CTWtVNXpleFl5dF9zLWo5cTZzQWZJVG5HNER6NDM3ZjNhTW1jMjhReXRlN3NDelpuX0tvSGRiWHFtYzRiQjQ2UHhydm9OWDJzZ0l2MnUzdDh4OVJrTmxZak1NRU90UHhtMHg?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -285,6 +419,18 @@
   ],
   "cim": "Nvidia Stock Extends Retreat After Company Delays Quarterly Filing - Investopedia",
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORk83ajBKVFhBaTFnMmVRcjVjOUt1OTFValJNay1XT0xvYkszYmxvUE9MeEJxMkxpQ3AyOC15VjlQS2VPNDRNNU55MFZoa3pyb1FqRG50WXZQdkl4ZVlYb2Z2dWd2UnNlY2FnckM2NlVpaTNhYUE0U21yaFlUelRKWGZ4T0t1SWxEcF9hVE9NcmFwTDVleFhyRjRmYkFmczBXTURBY0hicm90bHV2UFE?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796422629,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Trump says he does not think Putin will attend G20 summit - Tri-City Herald",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMmFkOGI5a2Zpbi1uWXJJT3RqdHJjZ09BVTRCOTRLUl9leVNuSFFjTHVmRk1ncWZmQjNvdTRidHQwSlRBUWlyaklHMmVRVWhYbWNJXzVLenpaX0RRZVBMNkYxZGNTVHVndWxCb1F1NlZiLVB4MjMwSlVkNTlhSEdGNnNB?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -534,6 +680,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796421318,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump awards posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction - Akron News-Reporter",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XS3J1Q2Z5RWp3LWowYXEzWFVEbVBkVnU5RDhwa0kzWEdaMndKR3Uxd0lEeEptLVBWQzhtWHVCSXVMWjl2TEU1RGxoSVEwM3Y3YVhaWEFTMkRmTDlzT1pfSzE0SlJ0RDdDV2w3VGFGLW1Ja3JrQVNNc0F2U3FwVjQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796421291,
   "forras": "Investing.com",
   "temak": [
@@ -552,6 +709,17 @@
   ],
   "cim": "Nvidia to Delay SEC Report in Wake of Jensen Huang Scandal",
   "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796421233,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Why Is Oracle (NYSE:ORCL) Stock Plunging Today? OpenAI Revenue Shortfall Raises US$300 Billion Deal Concerns - Stocks Down Under",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UdmJnZFIxWk5GdjFXdVZZZGo3c0RuVF9HZXl3REI5ZDNDODFCVGpQUWNQVzRGRG9HV0VYVS1fZWs1bUl3U2NRTHNmVUF2dkE1NjV6bVMtOFdsZTFhRkpfVzAxUW9oVXhVWURaVUlfNGlsYV9xcDA3VS1ySFdLMlU?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -723,174 +891,6 @@
   ],
   "cim": "Trump touts AI-driven jobs in Arizona after week of damaging Nvidia headlines - The Manila Times",
   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTnVqRFhlT1VqYUVWTWg3Wjk5SGJMM2RSR3Z0VmZHSHVBZTBoc2wyY1ZVcGpSQmFEQzVjZ3lhdnliMXJRdkxoVk9OMXZhSUQ5LWZFc2x5OXVwcGE3c0YyUFlqNGJCa281NTJ6N1VqNXBUNmdTdlFrNlhPLVBIZmdQajhKZ2I1UC1oMENpN29mb0NvMk9vYjBRZ3lLRUNQbDEzUWFRaHFTZEdvcGFvVDE1bWRUZzZFdVZKM3B4bXkwTEgzTi0tWVpyRDU3bGl5bDk4aDhqddIB1AFBVV95cUxNTnVqRFhlT1VqYUVWTWg3Wjk5SGJMM2RSR3Z0VmZHSHVBZTBoc2wyY1ZVcGpSQmFEQzVjZ3lhdnliMXJRdkxoVk9OMXZhSUQ5LWZFc2x5OXVwcGE3c0YyUFlqNGJCa281NTJ6N1VqNXBUNmdTdlFrNlhPLVBIZmdQajhKZ2I1UC1oMENpN29mb0NvMk9vYjBRZ3lLRUNQbDEzUWFRaHFTZEdvcGFvVDE1bWRUZzZFdVZKM3B4bXkwTEgzTi0tWVpyRDU3bGl5bDk4aDhqdQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796420529,
-  "forras": "Bloomberg",
-  "temak": [
-   "Trump",
-   "Világgazdaság"
-  ],
-  "cim": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/trump-loses-bid-to-sell-seized-oil-tanker-in-sanctions-blow",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796420519,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "How OpenAI reminded Wall Street about AI's concentration problem - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSkJsVENLUWFsZjRvaXFuOUdLeGpyenlBSU9NdTJ3Zkk5MEV4Wmw4N04tdEJBLXJrSHZiNHRkRGNYeE5XYmJMOUQwUV9KTWlGal9oU0laaTVJOFl2S1lUcUlZMWplNnJPV3ZVeWw5Vkk5d0tpS25PaktEZmN0ZWlpX0pkalVoZkRqQWFNeExhZUdzVDhTRjdWMVdKWExlN0x1eUViaVFBeDF2V3daMGZR?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796420340,
-  "forras": "Trump – beszéd (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump Denies January 6 Speech Remarks in BBC Lawsuit: What Videos Show - Newsweek",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZU1kLVRsdTlUYVJzVHVKS1lKVWlpSTNmekZXcmhoMlJmeVZJMXNfUUpTRC1ZNzB6RTc1LUh6UDRuampreFh5NWNfX3JyeXQzWF9RN01lYlBJdXpvN1UxRkl6SDlZdThEbDRXWEs5dHVxbmExWXVCSkRBSG9oMWQxVTRXRXNPdW1Ec1E?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796420231,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Howard Lutnick Praises Trump For $500 Billion Taiwan Chip Deal - Yahoo",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUFFYT2RUQmZJVk5tX3NGTXhiUkduTV9HMGg0MExVQVUzTGUxMFRnUkFDWnRNeVhaRU5YUDA5ZFJ4RkpmZWNxRkJiZmg5THktVGtENjFNMWpucDg1UWRKWm43Zi1sN1haS05YODRTX1pmdWNtUFB1S0Q5bTFseDYzRlVvRHhJdG1S?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796420220,
-  "forras": "Wall Street Journal",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "New York Sues Trump Administration to Block Immigration Detention Facility - WSJ",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPemRIdmRrZThSX1lKSUxvSFR6TGxTd0I0ZHliMXRYUjZ2NlVFY05zWXlLakxjeW01aEtsN2lWR1ZKMk5oMGJsZ2Y3Tm42QjlqRHNPaGhyakV1QUQ4SEZjNlI3eDduWnNFdzhGVXhibXRibXlxMjFPZEFCZU8zMVhKYnh5Z3VaUVAzRHRXdm44VmpfdU1nVnA4MUdwbm1YVUE0Q09jWnc0eHV1eGtmNjg4Q1BqT2FtWENCYVhJ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796420220,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Boeing Co. stock underperforms Friday when compared to competitors - MarketWatch",
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSlFyMWRCX2l6SXk1eWRKNHpta2E5b3RrOFNIcXh5bkRzVVR3MkpmS0NJMFY2RkhNdWRXVHZiQU1aZmJQTHhTWm15Z3I0R3JsSmJjcnpYOWZsTjctQmJvaTJwV3dILXBJTG82NjVIbWlhdUpHa09WdHZSS1VxTWFHVmpHX01KZ3NicnkyS09TV1FfSVE5X3hsMXhkc1hRWjJMSm9RNU1JTVJvTnkwbGI0SXB4THZLVjBLT21yd2tVNHZzVlBDVVFacHRXdDVOY3NGZmZQU205VEQzcUk?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796420211,
-  "forras": "Investing.com",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Innventure to be delisted from Nasdaq following Chapter 11 bankruptcy filing",
-  "link": "https://www.investing.com/news/sec-filings/innventure-to-be-delisted-from-nasdaq-following-chapter-11-bankruptcy-filing-93CH-5068243",
-  "surgos": true,
-  "eredeti": ""
- },
- {
-  "ido": 1796420192,
-  "forras": "Bloomberg",
-  "temak": [
-   "Világgazdaság"
-  ],
-  "cim": "Hedge Funds Add Bullish Oil Bets at Fastest Pace in Four Months",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/hedge-funds-add-bullish-oil-bets-at-fastest-pace-in-four-months",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796420160,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Jegybank/kamat"
-  ],
-  "cim": "Dow Jones Futures: S&P 500 Breaks Support On OpenAI, Nvidia; Fed Rate Hike, 23-Hour Trading Ahead - Investor's Business Daily",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796420158,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "‘Monumental’: Trump signs bill giving California tribe prized piece of ancestral land - San Francisco Chronicle",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaFNVcUExTmF0RzFmU0FOTW0yUEpxcDc4STF3Y2w5Rl9HdE9QcXdLSVVKM2Y1OTBGZUhtMVFRNy1JZWpEYW54azYwU3lFUGdUelBGYjlWR0FBaDZhbE42VHlTTi1SWWFvTHZSSXU3NnBoTUprQld2U0lFUkhidVdZZg?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796420148,
-  "forras": "BBC World",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump posthumously pardons jazz legend Billie Holiday",
-  "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796419990,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.78% - Investing.com",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbHZ0MTNmRFVFY2hCTVlHanhRei0wU3VYUG41Q2JGd2hHMVd4Y3ZxQm5MYm9OWEZZNUl4SmlVT0ZaWnVOb25DUTdTQ2JPTHo1b3pwMEFDNHdmd21zLXhtNVo5ZHJRNUl5R09kSl9icEFtOFFCQnhtWE5XTW1DVTJ2bzBSWW5CMUcwT1lxTFJ5ZkhDc0ZtSU91NGtkcEwtSFdTZEJvVjhSdElhZW5jd252eVAyV0d2eHpKbG8tYWxBWndxSTk5ZHJF?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796419861,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "President Trump Signs Bipartisan American Affordability and Jobs Act, Ending Federal Permitting Stalemate - Forth.News",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40dU5JN2FGUXVDZVRZclBOQjhsVmg0Zk5qbmxKRGs5bktDcFJDZE9oR08tM1hjUHZmLXJmelo1MXhqLVNFdG9CNTZrQWp2dTZ6ekllX2gyOENkb2N1OFBHaU9B?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796419837,
-  "forras": "Investing.com",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Nvidia delays quarterly filing as board probes CEO Huang, export-control practices",
-  "link": "https://www.investing.com/news/stock-market-news/nvidia-likely-to-delay-its-quarterly-financial-report-semafor-reports-5067539",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796419800,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Intel Corp. stock outperforms competitors despite losses on the day - MarketWatch",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTWp2a3pfWlktLUZTbjdreTUtdFU3ck9ZRmxPVkVMUHNoa2lhMExaUlZRb1pOOURqYnBzMXh3YlFWY215RUtiN1ZyaGRjcUNxdTMtT1l6THhHMDF6UFlyTjRQMnByb1VaX2ppU2xPRDVoblFCVjRlWHRHZEtTRmtKOHZQT3NMWktXUVJfc3J1aWQ5aWNmVGtBcUsyd2xpV01wd25yamU4c0RjckJ2ZmljZVhXMC1WdC1oOWNidFFIM3JHcDZH?oc=5",
   "surgos": false,
   "eredeti": ""
  }
