@@ -1,5 +1,18 @@
 [
  {
+  "ido": 1796362996,
+  "forras": "Bloomberg",
+  "temak": [
+   "Forex",
+   "Jegybank/kamat",
+   "Világgazdaság"
+  ],
+  "cim": "Aggressive RBI Policy to Lift Rupee",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-04/aggressive-rbi-policy-to-lift-rupee-video",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796362560,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -270,6 +283,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796358521,
+  "forras": "Investing.com Kripto",
+  "temak": [
+   "Kripto"
+  ],
+  "cim": "Bitcoin slumps to 28-mth low as AI security risks, rate fears weigh",
+  "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slumps-to-28mth-low-as-ai-security-risks-rate-fears-weigh-5066163",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796358510,
   "forras": "Trump – háború (Google News)",
   "temak": [
@@ -402,6 +426,18 @@
   ],
   "cim": "UBS's Zuercher: Rate-Hike Cycle Nearing End",
   "link": "https://www.bloomberg.com/news/videos/2026-12-04/ubs-s-zuercher-rate-hike-cycle-nearing-end-video",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796357032,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Xi Hosts Putin Days after Trump Visit in Display of China’s Balancing Act - Politics Today",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTzhkV0N0MGJlU1k4VXlvLUlTN2xWUEd0MnB6dG5UMk5MMDYxQUdYNjBhUTB0aS1FRlBMVVlqWHZIWWhPa1BtMDFKRUdhbGY1Z3RCTzZBVFZuMHdILWpuazI2MzRScVRjNEFidGhrTFVXekY1TkhZN1VWX3lJMFBBX2tTMG5EVkJsOWoyVF9ncG1xTlIwbGk2b2lKWndkWkRuTTh1cVdB?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -866,39 +902,6 @@
   ],
   "cim": "'NIGHTMARE': Trump cozied with Huang as China reportedly used chips to help Iran target Americans - MS NOW",
   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPN0Zyb2VmcjhRNlB2RHk1M21NVm4xeGdUdkxDcjc1aENqNDBobTFKVUlNdkJVVExtLUVaQ21EUmdGZFBuOElndUFFdi1NeTVxMXZ2U0ZHaVV6cVlkT1lZS1N2R0N1dEE2emdyODRwU2EwNFoteVpyWVg0SmVtQjFHUlFtcF9NT1Vjd3RTS2VIV01IQTYzTm9pUVNCYzYtMW9taTA5aXRHZWlXX1pKWWY1R3duRFNMVmxYVjBUdlZSRG81OENmWThDY1pNVk52YnY1MEx3SlRvTWRDa0FNTjZ4T2NBbnNuTGFSbHlnTGgwS2ZDVG8?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796352480,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "U.S. Equity Futures Slide as Nasdaq Contracts Drop Nearly 1% - www.tokenpost.com",
-  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16bXAycjhPZzB2S1c2ZUZ2N284NnAtaUlPcGNvcnlXWnZfQ1VHbG1NcXl1QUM0bG52bEtzMlJJaHNHajVlclF4dGRwdmxEMFVoY1hQTE9aNXp1UQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796352300,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Nasdaq Futures Fall 1% as S&P 500 Futures Drop 0.5% - www.tokenpost.com",
-  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hV3IwMk5fT3duWmNpTldFSDBFU3pyQnJVOXV3azFZaVFqWE5FS2dHVkg4OHZaX1FNMVZmTy05LWtsLTNwZVlPdzRqSkZpYTd2RjNJVmZtNFNWZw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796352113,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump Signs ‘Monumental’ But Controversial BAAJA - West Virginia Public Broadcasting",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWEllX1cyWGc4YlBqX002dnVGdjhOdnkxQW03VjdSZ2hranRpWHZRWl94Vnl0Y1YwTnYxbG5zYnU4S0VQLW1QZWY5cjN2MV9CUFRRQUFBdDlYR3A5WFJmNnNRN2dReXFYOTZCN0FXckU3dXVuM0tCdC1paEFpR0xNSFdScUlQMnBjWjQzbDZ3?oc=5",
   "surgos": false,
   "eredeti": ""
  }
