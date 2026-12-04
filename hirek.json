@@ -1,5 +1,50 @@
 [
  {
+  "ido": 1796375340,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Forex"
+  ],
+  "cim": "Lecsapott a rendőrség: közel 200 millió forintot szerzett az online csalásokra szakosodott banda Magyarországon",
+  "link": "https://www.portfolio.hu/gazdasag/20261204/lecsapott-a-rendorseg-kozel-200-millio-forintot-szerzett-az-online-csalasokra-szakosodott-banda-magyarorszagon-881310",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796375204,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "Nasdaq futures plunge 3% as AI concerns spike after OpenAI misses revenue goals - FlipItMoney",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMk9GUk5OZS02MUJZT1J2Rng1X0pDRjVycWJHWFdveEUxdzJnR181clpwTVg5b2RPeHY2YXVRaTdLcUFTRUtyQXRydVIwSUZnSEVSSUZ6eTRnSFM4QkZRZWFDR1RzNWtKUkZiZ2lsWDNsbFV1dzVLd2lZcU0tcUZjdGk4aVhZTXZJYm5SMHZlb3BVUGkxNDN0a01jV3hvRk51R090QThWMUE?oc=5",
+  "surgos": true,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796375102,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Is Nvidia Still a Millionaire-Maker Stock? - The Motley Fool",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR2FGRUJIYkIyQ0hwVDdCSEdXM0JqX3VELVRxWTJsb1VDdi1SQzRwZzBtTkd1aEZQLVZxeEEyMkEzUVpRR21lS0RnQVJGQ2ZObDJqVWlKbzM3UjdUb2dpTkNscXpITlZObVVPZ0wtQjhYQi1HWHkyY0o4dUQ4X0ZyT0lEa3RVcjB2R01YNg?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796375100,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Kripto"
+  ],
+  "cim": "Cathie Wood's ARK Buys $36.7 Million Crypto Dip, Trims Palantir and Cloudflare - BigGo Finance",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkXzgybTNUREhiWTRfZVhXeTVzTzA4dmRYbmFwVFgwR3dteEh4dUNLYkFIU3AzNmpnSW9xUVN4bHZyRDlIT1RjR2ZhYzE2NzJDVUdsbGFuM2JLRk5OUVN1ekI5S1hLb2x3dlZQRTVlaGJwSHlkQUE?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796374426,
   "forras": "Blue chip 2 (Google News)",
   "temak": [
@@ -7,6 +52,17 @@
   ],
   "cim": "Wall Street Mixed As OpenAI Misses Target, European Market Firmer - MarketForces Africa",
   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcDhBQXNQbjU3NC1kMWREcGVtM3NBdDlRU3FlbDRLUW1GdlVobUJNQ1pZa040dlhaQ244bFAyU3VLd0k0NzRyZjJLa1BZWkdGR2lLQk1aUlZFcnR4dVM4QkFYZ0ZzTjM5SzdhN2h2bUFQY3pkV1Z2N2VrRlk0UDQ5ZGhKSWZEMExfTDBUN2RRQTI0UEYyTkE?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796374387,
+  "forras": "Reuters",
+  "temak": [
+   "Kripto"
+  ],
+  "cim": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets - Reuters",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEVabDRsbER2a3VzWDZEYldjZVRUYll4U2xLUEtGZFpSaEhXNVgzT0F1SHVINW5RcWxOVXpYOWY2ZFNsWWNjSmdDc0JBa1B0enh2YVZORE5oMlQxY3ZJdUhQRkF6dVZhazhha05PVDgwR0Nuck04VGhjUWthOXhUaTh2X0ZnTVRKMklFMmwwV19XYk1leExORWFuWGQ0TmJjVGpOYjlLRktidWwyNDBzajFDZl81dXNDbFFqcWpkR2owNTlVUnc?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -68,6 +124,18 @@
   "eredeti": ""
  },
  {
+  "ido": 1796373276,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "Nasdaq Futures Slide 2.6% as OpenAI Revenue Concerns Hit Tech Stocks - cwibc.co.id",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tU3dpQkhtM1JZX1hmLUpwYUI1TjY2OVRoMEdLbWViVkVtRC1ENGVqUzdBSjR3LTNWcEpEelJNVnZuaG10VklzeldaRHFzQk9YenR6LU5IQ1hEVDRKdklBZ0RLX1Nkem5lQzFMUm9R?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796373197,
   "forras": "S&P 500 / Nasdaq (Google News)",
   "temak": [
@@ -100,6 +168,18 @@
   ],
   "cim": "Nasdaq Futures Slide 2.57% as OpenAI Revenue Miss Raises AI Fears - Limapagi",
   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLNlFEOVh6b3B1akRIaFVDOWNqMWFiYzhrM3dENjlFcmJmSnZISHhNOUNSd2RLVXVlSEtVbXFKMDJ5QkgxbmU5VWJEZExOMFlWVHpwTlRZc3RKSXZONEtuUlRnQ29kQXpVMDN2eGl2ZnoxZTg?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796372940,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "Kospi skids 5% as OpenAI revenue concerns derail 6-day rally - KED Global",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqYkk5RVU2S2VKU2lDRnZvZzFjUk9CcTJKUEVKN2hjYlpaOFN6TDUtZWVBT05HcHR5eWt6UTBIb3BsNFNhc21WeU5YTUlXR3NPQkJ1RW9nWVpSeExDUDlmYVVCN25fSVVfTEF2dWJrT0wyYVZ2MHRjX1pR?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -155,6 +235,17 @@
   ],
   "cim": "Egy kivételével emelkednek a hazai blue chipek",
   "link": "https://www.portfolio.hu/uzlet/20261204/egy-kivetelevel-emelkednek-a-hazai-blue-chipek-881270",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796371928,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "ASML Holding (NasdaqGS:ASML) Is Investing €1.3 Billion To Expand Into AI - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdkJNUlZZa0szM1pZbEVnNGVndmNfeDU0aFdfS1VWU2xJZ2VvSlNiOXBVY1h1LXF5VzllRDliWGlyRVJsRktNV1hlZmZKNkFScEk4NWY4MGNtSHh5LVkwOTlUZjZrOVJtZVZOZTBZTGNxSjJPbVh6YmN6UzRsMHRwZDFtbHR6cVJLQkM2WlhVTUJGeW1mY1dOLWI5N2Q4R1RXVmc?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -819,97 +910,6 @@
   "cim": "Global stock markets plunged collectively, with Nasdaq futures falling 2.2%, South Korean stocks reversing course to drop 4%, and spot gold declining more than 2% during the trading session. - 富途牛牛",
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQemVGbTBYbV9tdkVQZnFTUGdBTldSZ3h1SC1vS0paZ3k2bDVTbThlRlVaaDhQUXZUTnlwQWtScy1ZaWRlX3FNVmh0QUlJcHUxcC1yUXhHZU1iSk1aRW9yNzE0cnNWMV9qLTl1NnNqcmZaa3R6UVR3U2FLUXlmdkstZnQtU2VHdmlPbWNkV1pQLVJ6aHFhN0Q3eGNKeHBOOGNVYU5RaG54Q3AwU09JTG16aFdYV1c?oc=5",
   "surgos": true,
-  "eredeti": ""
- },
- {
-  "ido": 1796366792,
-  "forras": "Magyar cégek (Google News)",
-  "temak": [
-   "Forex"
-  ],
-  "cim": "Péntek reggeli túlélőcsomag: időjárás, hírek, árfolyamok, névnap (2026. december 4.) - Pénzcentrum",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRDMtQ3dtQUltMmNhOWhQaW9vSldUS1NXX2Z1bUxHMDN1VF9aMUdaOU5fdTdyZWRzanVURDA2S0s2MFg5X290LTZ2MkZRc1BKbkNmdThMMjQyeUM4c3YycWRkczhGODdIOEUtcEt5SXVNN0ltZXdXbUFkZnJXZkJERVhKUnlfNjRwMDlOTkFrbXNqMHFCblpTZHNUSFZIc3RzVVVJNXZNM3F4VV90SzltbW8xTl92MU5tZjZrbnV5OVctTFBENVVhZXVpcw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796366440,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump issued one executive order in November, a tie for the lowest monthly total in his second term - Ballotpedia News",
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOb3hrMXVzMTZMeGtiY1AySE5JV09VT09kOUFtaXpwcW5hbGR3czJLRzJEWS1pdmxvcEJGazN1ZGI1U0NGVlV4cGIwUm5VOTJXTWsxcU83V0c1RWVzZmVEX0NYMmpBMWFBWWlOdklHXzFyOW8wYU5ZWllDalFsbmhtZ05sTWtEU283RU9BcjNWQ1IxWlJSUDJBdWpmMjl0RXZLYTBkek4wOERObWtHR3U2bEJQbjlXOEVQMnZsZjdfcnd2X3lpTllfZl9za3hOa3U1RnFNUURR?oc=5",
-  "surgos": true,
-  "eredeti": ""
- },
- {
-  "ido": 1796366323,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Trump favours resumption of strikes on Iran by new Israeli govt - Rediff.com",
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaTFlLVF4RUtrclo0Y2tPSmxmQXRlcldIZC1VbEp0MVNKM0tnSEtMX0d2Zi1VQUctT2MzMmNVUDR0cVNPVUZNdHpmdU5nTklTUjFCQS1GSjU3TG0wVXJZQ0pGTjBYRmpaUHZ3cWFJalg0VEdXWWdCVHB0Q19qc3RjazRVajNERUJoa3ZkdzB1WXdSbDZxTktxak5sQ2dweFpfS2d3OW5rTmxsV3RkV1RaTUMycFd6RWlldHdyV3lscTBvR3NzNGMyNFMybHNIT2JJT25lYkxXRW1Hc2JkSzlXTw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796366220,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "ES: S&P 500 Futures in Focus as OpenAI Miss, AI Security Fears Collide With Jobs Day - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMU9RRERFcGwxNnZPenVVTzdkclFwanhwQVkzaUU3cEwwRWZPVUVheHVMd3laMzFrNUQzU2dqWXZ5UVRUUWk1QkYyMWhrYjN6cy1Nejk3bmxJYmFfUUFaTWNsUnRla1BwVm5YOHIxYmwwMW8zM2lGWjRJZGJ6M1JPVUk5cERpc09za2p5VS1BcGRINzRJUzYzUnIwV2o0ZnppX25qeVpQcTRnUXNxZnJSUzdKeWlWRkF6QnZ5eUtfcUR0dDFPc0dOMzZOVEJOdzd1d0ZTcnFXdUFrM0I5?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796366194,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Nvidia Stock Shrugs Off Jensen Huang Grilling. Why Investors Aren’t Selling - شبكة تواصل الإخبارية",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yQUdYYTJLYjY2SVR0XzdnUkFMV2o2V1hENWVYczNrOS1HaWticl8zYW9CSV9OWjYxcW1hUFZNRi0tN1JBUTFYWkhCN0w4eW8wV0Zv?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796365954,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Forex",
-   "Tőzsde"
-  ],
-  "cim": "Nasdaq 100 forecast: Markets turn jittery as Anthropic debuts at 34% above IPO - FOREX.com",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNHk4b0JyaEVmckw3MnJTUTAzYktJX3FrMTFRdngyaWJiRnFYcGFLaDU5OXNpZkJoR3hrQUg0NmVQVWNFckJoc0J4aHBwcjg4dDQ5Z0pEUndlNXhQQjU2cHVxZE5NWXdpY0JvSXJwbk9Ta09tZWw3bkRlNmdwamN2ZUhWbHlPeXptNUVRN1A1SElIRE5BSUtSYi14c2Qzbm5ndGd4YldBMjlxUTJvWnRZMW1zekhWSVAxblJoTm96d3hLOUtx?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796365818,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "Nasdaq futures fall 2.5% amid reports OpenAI is missing revenue targets - FlipItMoney",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZmJ4QzFTb2pUZEdJWS02X1l2QjdKa1lOUVJnSGVMR1BUWXVNckZwM1J6UUNUWEZXWERFeXJnbWZtWGwyZ3RmNmFOMER3dVB4cUk2dDZVaDU1Y0pWZjdCeVRRRE9Vcm9oRnBpYVVkM1pNd0lqUlBod1JiYUpQS29VaE5COHdtcVBzbkNHbEh4Wl9oeXhuZ1dpMjloZTM?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796365734,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Amazon Stock Falls 1.41% to $258.78 as AI Costs Weigh - JournalArta",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQUxBdkRNcVZwWDhVLVJLaHJROXhyM09oNHFDV3hpZ00zNHdRSEJUUHJCNU9sR0o4TWlQZmpwX1pEbUxvRm43VFlEYlJyc1dGTmVnbmxldjdkckdZS3RNdEdIXzBnTFVPaTdTYXEwVDlDVVF5THVnd2tQZXhpT0doMjg1UDNuaGZjeF9CdVVsTWJ5WTd0c21ENw?oc=5",
-  "surgos": false,
   "eredeti": ""
  }
 ]
