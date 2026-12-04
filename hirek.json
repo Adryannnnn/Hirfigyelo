@@ -1,5 +1,17 @@
 [
  {
+  "ido": 1796352540,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "Should You Buy Tesla Stock Before a Possible SpaceX Merger? - The Motley Fool",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOX3BnV2hla19zN21iLVRCMkkyTDZZT0lzb2QwekVweXJxT0xhODJJdHJwNDBmdTFLMWYtM0tycHQySkpVRDVhRVNWaDhmN1JhLWtzdEJZVEluR1VxbEY5VVA0MmY5OEgyUHFsdUlfSkpEeUhnV0JneUgxZ3ozQ1BrbzRscFM2WEpuMGRxT2VrT3RzaThUTUhQUFhaNG9rOTFlTVdn?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796351979,
   "forras": "S&P 500 / Nasdaq (Google News)",
   "temak": [
@@ -52,6 +64,17 @@
   ],
   "cim": "Trump AI Task Force Sets Year-End Deadline for External Auditors",
   "link": "https://www.bloomberg.com/news/articles/2026-12-04/trump-ai-task-force-sets-year-end-deadline-for-external-auditors",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796351100,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Citigroup Sets S&P 500 End-2027 Target at 8,300, Sees AI Rally \"Evolving\" - BigGo Finance",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDNUtLbEVQOVp5N1BaOW5FWVhEeWQ4WFlBMTVGZGl2ME9nRFlPUWlmYkNwYzk3dXZXY3YzaFR6S3M5TENDVWFoRGJkUUxHMkZ0RXZ4QVI1ckt3ZFIxdlJzY3MzeEprYWpCRGdTS0NjZlNoYTlkQmc?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -297,6 +320,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796348357,
+  "forras": "Investing.com",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "OpenAI falls short of Q4 revenue targets amid GPT-6.2 slowdown- WSJ",
+  "link": "https://www.investing.com/news/stock-market-news/openai-falls-short-of-q4-revenue-targets-amid-gpt62-slowdown-wsj-5065995",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796348355,
   "forras": "Trump – döntések (Google News)",
   "temak": [
@@ -315,6 +349,18 @@
   ],
   "cim": "Republican Sen. Mike Lee says Trump 'exudes confidence’ - Wonderwall",
   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQSmVURndqX0UxeEVGN1FtbTFqNXloVFl0bWIzUk1ZNk9LSjhrSEJzeEVKaGF5blJ6UFRoSHREYjk3Y3Y5UHNNeW9TVGRRSkp1RVMwN3JOOEc5U0xpWkpRN1Z3RTQ1SzdKWVR4UTRwOWFua0FLeDRiWDVndWZwMktmaFhmSHVicFhGbFRfa1hmdlBSWEFQRVBHYkwtb0hZd1R2YnNKUjhqRzZRWkt6Q3NCb05QcnFSOHJZdmJKNEdjU29KMHJjLXQ1MHRoNDE5MU8wRVBzajV0VjVJNlFIbXdCelpldTQzaVV0SEY2Nzd1S2U4d2JiNkZ4UDZxc0ZYRzFG?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796347969,
+  "forras": "Investing.com",
+  "temak": [
+   "Kripto",
+   "Tőzsde"
+  ],
+  "cim": "Gold holds weekly advance as crypto selloff revives safe-haven demand",
+  "link": "https://www.investing.com/news/commodities-news/gold-holds-weekly-advance-as-crypto-selloff-revives-safehaven-demand-5065990",
   "surgos": false,
   "eredeti": ""
  },
@@ -658,6 +704,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796345220,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump issues posthumous pardon for Detroit boxing legend Joe Louis - CBS News",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdjRRRHFTYmYwNUFOeUR2SVN5QTdpM1VwZlJoOFhObzYyVXh6Z3BKcEEwUDhSMFpFNHdPWEFBcU5NWkEyOVl6WHQxcG1rc0VuSjFQcDktTThweEN0V0djZmlZZkdtdEVKdVFkWXVhTGQzaTVYLXV1SGx4YXRoQWVKVTlPUlc?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796344977,
   "forras": "Investing.com",
   "temak": [
@@ -849,62 +906,6 @@
   "cim": "DW News. . Nvidia CEO Jensen Huang has US President Donald Trump's ear. But at his Senate hearing, Republicans and Democrats pressed him on a question that goes to the heart of the US' AI rivalry with China: Who's responsible for where advanced chips end up once they're sold? DW's Washington Bureau Chief Ines Pohl was in the room as senators from both parties demanded answers. The harder test is whether Congress can turn that rare bipartisan agreement into oversight that actually changes what companies do. #dwnews​ #dwusa - Facebook",
   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQS254RVdLUHJ6MjhMWW12SFhzMVFfNmF6WVBHNUI4R3E2YVU1Y2RKMERmQUlkbWtjcHRVY2owalROYkhNNW5DdWhucXVIaHlnVWxBUGFkZk9qOGVDM3o4QTkzSUVLU21HSVNOVlhxaVVjS2YtNERVWG5oNGRtSlFualpGVkhaQkRLdHZ6b0pYalYtNF91amhtb2lZT0Y5bW5WTGJwX2JMT1hnMVlDX2dKYmdzeEsxTkEtZmJjbjZVTlB5a3RWNTF3aEtGSzc3Tk1OcHJZMm5JU0hBYTI4ckFSMGtn?oc=5",
   "surgos": true,
-  "eredeti": ""
- },
- {
-  "ido": 1796343661,
-  "forras": "Bloomberg",
-  "temak": [
-   "Jegybank/kamat"
-  ],
-  "cim": "Traders Eye Jobs Data as Test for Rate Volatility And Fed Path",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/traders-eye-jobs-data-as-test-for-rate-volatility-and-fed-path",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796343660,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Freedom Broker Upgrades NIO Inc. - Depositary Receipt to Buy from Hold - Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMjFiek1XR2Y5bmdHd3FrRUFOd1dGR2N4UkhSbmVSOE9wUTdQWFZaUlhCVnB6UDdKNW9FcUZyNEYxNGZ5OEh5QmFISXNzenlTMXh5OEFKUjRUU3p2czY4R05OWjV0VnJLUnhtTlJyZGhrUGNPUjc5TGxzbXJIRk5oSGdTdV9XTXpwUVF5eWRERkJJNGJjMUE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796343610,
-  "forras": "Bloomberg Politika",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Lawmakers Grill Nvidia’s Huang on Naivety, Credibility",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-04/lawmakers-grill-nvidia-s-huang-on-naivety-credibility-video",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796343565,
-  "forras": "BBC World",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "New York City to ban fast e-bikes after fatal crashes",
-  "link": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
-  "surgos": true,
-  "eredeti": ""
- },
- {
-  "ido": 1796343480,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "Goldman Sachs Upgrades Micron Technology to Buy from Neutral - Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONHpMX0dZRU1CV295dmZ2SmJjU0t0c2J2SU5MR0VjejNOb3ZQN2Y4TF9tNm5UdjI0b09Jb2JnQm53eDg2QUZlTkNpZGhETWtiM3NpSDZRNUZCblRFU3FFTXhGSlhZdVVvODFnRDB2R1AtX1RVRUxQNWhGS213T2hoRXROeGIyQ0hqSjVhUQ?oc=5",
-  "surgos": false,
   "eredeti": ""
  }
 ]
