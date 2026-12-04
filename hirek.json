@@ -1,5 +1,38 @@
 [
  {
+  "ido": 1796372700,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Forex"
+  ],
+  "cim": "Fény derült egy rejtélyre az elásott pénzzel kapcsolatban",
+  "link": "https://www.portfolio.hu/gazdasag/20261204/feny-derult-egy-rejtelyre-az-elasott-penzzel-kapcsolatban-881278",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796372580,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Hatalmas fordulat küszöbén a Trump által kézi vezérlésre állított ország: hazatért a száműzetésből az ellenzéki politikus",
+  "link": "https://www.portfolio.hu/global/20261204/hatalmas-fordulat-kuszoben-a-trump-altal-kezi-vezerlesre-allitott-orszag-hazatert-a-szamuzetesbol-az-ellenzeki-politikus-881274",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796372100,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Egy kivételével emelkednek a hazai blue chipek",
+  "link": "https://www.portfolio.hu/uzlet/20261204/egy-kivetelevel-emelkednek-a-hazai-blue-chipek-881270",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796371920,
   "forras": "Portfolio.hu",
   "temak": [
@@ -12,6 +45,18 @@
   "eredeti": ""
  },
  {
+  "ido": 1796371862,
+  "forras": "Bloomberg",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "European Stocks Fall as OpenAI Slowdown Hits Tech Sentiment",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-04/european-stocks-fall-as-openai-slowdown-hits-tech-sentiment",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796371860,
   "forras": "MarketWatch",
   "temak": [
@@ -20,6 +65,17 @@
   "cim": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
   "link": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
   "surgos": true,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796371810,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Buffett's Death and Berkshire Stock: Shares Recover as Abel Faces Key Decisions - Around Prague",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeWNWbE5CbGNaVkhLU3FYcFBXY2cxaUQ2UE5wdWNXVWRIT3pRaV9adWNraFZ3Vi1jcW9TS0tvbE1IQ2ExcmVQaHpzUFVjQ0U5MWFkWHQtQVd1aUVNd1dZc05JUHc1dWd1Qk5rV0VGZGtoLVpBQnZNOTBPMEx5RHhYSmVIaXFDSlNKdzk2dXJfZXU0YlFnSzhzR1huR1BTTlgzYVpKSWU4ekx1WmJVVlpwcjJMZw?oc=5",
+  "surgos": false,
   "eredeti": ""
  },
  {
@@ -57,6 +113,29 @@
   "eredeti": ""
  },
  {
+  "ido": 1796371301,
+  "forras": "Bloomberg Politika",
+  "temak": [
+   "Kripto",
+   "Blue chip"
+  ],
+  "cim": "Daybreak Europe 12/04/2026",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-04/daybreak-europe-12-04-2026-video",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796371200,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "I asked ChatGPT: what’s the probability of Nvidia stock falling below $100 in 2027? And it said… - Yahoo Finance UK",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOWNMM0pPeEVwSmY0cS1nR1k3UVRLN0N1T2ZPZmFnZXBfR3FSa28zQ1JHQldDV2VZX3dESFcxUVJkVDIwa1VrTHcxajdWeU1oUXJjMFltbjlrZVZIblM0Q2dBZzM1c1FvYzg5d0hDd1VObmRjRU85WDIyQ3pLMGZBZS14UnVnSUREYXNnR3N1Vks?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796371200,
   "forras": "Portfolio.hu",
   "temak": [
@@ -65,6 +144,18 @@
   ],
   "cim": "Megjött a bejelentés: így változik a benzin és a dízel ára!",
   "link": "https://www.portfolio.hu/uzlet/20261204/megjott-a-bejelentes-igy-valtozik-a-benzin-es-a-dizel-ara-881262",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796371140,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "Nasdaq futures sink 2.5% as OpenAI revenue concerns weigh on AI trade - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbm5PNksyc2dNTjFUWWUzajRRTG1CZEtKd1FYa3ZnUDFtWW1ybkZLRXFPc2dyamg0aUpNUTlxODhtREEyU1k2Q2pLMGZuSG1uWHBEeEZxQmFqZ2hrMllrOXJhbDNXWDFYRzFuWTFtSmxMYjQ3dnN5TFVtV3dHSzlqLW9COGdMblYtRWhWRzlXeFVGcG5ndnRmT3NBdEZXRE5PeHBoUTV0WXVZaHhXSWtnUHJzaklrYllHVDdYdHhVbHpvOTllejN3ekJRMA?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -265,6 +356,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796369100,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Netflix co-founder Marc Randolph shares his idea of a successful life: 'Staying married to the same perso - The Times of India",
+  "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNc0Y4dU55N19iLXRCQUpESkxRMUprZ2Z5YlRsTFRiRUxweFJ0YnB4NWFmbVJydTR6WjlKNXQtOGlxOUlGYzU3UlY1V3NCWUFWbVdWcy16SjRTRGRPZy10LVY0azFTZ05oTktSN25tMGloenktY1YyUXgzT3dVUTE1dk9PQ2dobnByRHdyN2F1ck5zUjVWWE9kRzQ4OUJaUkJsOFUtRU9xdm4zMWkwT2VKRnBuQmYwSWxKNHhEMlBJb2JxQllsVGR2OUl1ZDBJNkpqRXF2N21LNVRGWjkyVXQ5aG1wY3RnbzRxUE8xRXRYdnVWTm1YZTlWYlByd2VCdGd0d3NfMVF0YXhqQjVJ0gGSAkFVX3lxTE1vaHl2dGo0aHNqcFh5dmdocDZWejZ4X3dBSW1oVzQ5R3Q4WTZ0NnJqQ0daZ0F6MEM3QlEwekRMVDFKSjQzbFh4c3BFRHE2VHpPN2VPRG1rR3pFTW42UHhCQURPRS10QW5nVWZYYmdsU3FGVFpQbWRxR0RMRktGdDVTNmFWVUlkcmYtOG5LMTdhYVZ1VmZfSHdvRVFobHFOUkVHaXlaNzhZZ0w0QURnaFhUaElHX0g2bjlNeWN2UGhtdlUtNDJVZGpDNnRPQXloTlBNZFJYRkxvSDNWc01pR0UwVGpLTlc1cXBvS2VVREFwSHA0MWswWVNsRkVuRW90TDFVbjJ1ajdNZzI1VTZHWl8zeHc?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796369045,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -346,6 +448,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796368366,
+  "forras": "Investing.com",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Earnings call transcript: SPAR Group H2 2026 profit slump eases as turnaround gains traction",
+  "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-spar-group-h2-2026-profit-slump-eases-as-turnaround-gains-traction-93CH-5066406",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796368335,
   "forras": "Trump – háború (Google News)",
   "temak": [
@@ -354,6 +467,17 @@
   ],
   "cim": "Trump says Israel resuming Iran strikes 'would certainly make sense' - Inshorts",
   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUEpTQXFBYnVsRGJ3N1BIdEo3MWM2S1MtRDFtWEVQNGNUb0NTTHpJUWNqekgzREdfY0NNTW5qVlpRNk5nSW9FWTExdklOaXo5aTBtVDFMX0JnaE5YNmVBWExNWVZ1QmFESi00RTJBeFAxVERhX00xNWx6Y1RWWC1CTTNoRnMtOG5Fel94enQyaFNXc2xoMFY2SmJ6Nzc1a3dlQjllbE5YMjNPQTVOcmpaMQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796368244,
+  "forras": "Investing.com",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "European shares slip as AI doubts and Nvidia grilling snap six-day streak",
+  "link": "https://www.investing.com/news/stock-market-news/european-shares-slip-as-ai-doubts-and-nvidia-grilling-snap-sixday-streak-5066398",
   "surgos": false,
   "eredeti": ""
  },
@@ -783,132 +907,6 @@
   ],
   "cim": "Trump signs BAAJA into law, drawing praise and concern in Idaho - Idaho News 6",
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUzJ1NEZZemhuYTlpV3ZuMTRUdHBucVYyRlR0YVJCdnFFV1UtRm1VdVZlUFo2LTZQelkxZ1RCTXVMVkF3dzJXR1dXbWpXaE1pVjNkblpETUlGRnpMcThsckZiNjVoU3ptUkg1cUtpNXV2NmpXT1hrZVU1bGNHeXp3VkhUMEp4aElvNjFBZkF2dXZSVWFMNlU2QlFBR2JlQ0d2VUZ5ZnVHOA?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796363958,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Watch Trump touts '80 Star Letter' as military leaders press Congress for funding - FNC - FOX One",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNzZnS1pvdEVBQTVOWmo1TXF5SmU1WjNkbFJNY2pZSF9IV3BpT2RGanpQbGFwUWVhcDEyMmpLWmJoUkFNa09OY2hnOXc2WDFyM3RXSWZfamlSVUdhVTRmVHF0Mk00d1lFVENUVXJrMGlac2kxVnhCcGlhSjFoUjQ0TGp2NmJ0MnJHVGJPU1VGeFhKRW9CbWNndHIyRGc2VEVrNG1uRzUwOHV3dGZVT1RSUjlBaHA0eUhzUWc?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796363918,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Elizabeth Warren Says Nvidia CEO Jensen Huang Not 'Off the Hook' - NVIDIA (NASDAQ:NVDA) - Benzinga",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMm10S3FxSHlXcnhmOGJzRjJhT3JRR0JQZHE1RVFfTmtVcnB0WlRSbFFHazF5bEN5dzRJcEJ2M2ZvanFEZHlrd3hoYTJDYWw4bTdZUGJTbWtNc2Y5NGlKZmRLcTRnLVExQ3hXQkprZVRibWdUMV9pbVBCTmJOQ1dlelhxdUlqeGJIYno0cC1DUTFSOUMySVhZWS1LbUxuX0N6ZnRsTWYwcG1ObHB2dVRzYnl0ZkVUWkFfeUE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796363752,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Rubio Questions Putin's Commitment to Ukraine Peace Deal as Trump Push Faces Growing Doubts - Modern Diplomacy",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOay0xT2tCNVpPbXhPVVlRdG5zTFQzZWFSMmNMS0lUZk1sRlpwRW5wRGhPd3pXZHlyRFdXTVQzQndMYUJGSnlBcXltZ3dHZWtrSzdVTVhDMk5ZbXVIOGsxaXc2aThBbXg4OGRVVnY2TzRTSWRmNUN0eTVITW5hUzBMU0lsTVk2Vl9BdWFMeUZPdHhFWDQ1S1hSVFJ4QXVXdGJiS2V2MXk2ZW00ZXNlZkZJVkpDY0VTT1RNZ2RDR3VBQmdMQzE4aFhrNg?oc=5",
-  "surgos": true,
-  "eredeti": ""
- },
- {
-  "ido": 1796363301,
-  "forras": "Investing.com",
-  "temak": [
-   "Jegybank/kamat"
-  ],
-  "cim": "BOJ sees rising inflation risks, but no wage-price spiral, sources say",
-  "link": "https://www.investing.com/news/economy-news/boj-sees-rising-inflation-risks-but-no-wageprice-spiral-sources-say-5066200",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796363166,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Walmart Stock Falls 0.47% to $126.04, Nearing Support - JournalArta",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWmNsSy12M3Bfc0lPMEpmSFBEZnZUNUJuamM0QS02YlRGTTBRY24yOE1RQ0dZYjYzVElUbWJFTXJfT0ROU195amJhRTdiQUxkVlo2dlBZR3lZekoyMGFibWxSYUszT0g0UF94MXBkdzFGNXhDeFdteGJGSGM1T1pJWnY3VnlkVjRuUUZPeEVadWR4OFRxajNZNUQ1R1EzQUc0SGdDaHZNOWhCNVZa?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796362996,
-  "forras": "Bloomberg",
-  "temak": [
-   "Forex",
-   "Jegybank/kamat",
-   "Világgazdaság"
-  ],
-  "cim": "Aggressive RBI Policy to Lift Rupee",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-04/aggressive-rbi-policy-to-lift-rupee-video",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796362740,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "Walmart Offers to Buy Flipkart Employees’ Stock as IPO Delayed - Bloomberg.com",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdzdtQ3lyRE1Pck5LM3NrWUV0QWJrRWRITHd0ZlpxSzJiTjJkZzZ4SjZpa1NnYTRiYkJESktWXzNNajItSEdERDgtbTJXaWlQcGFEOXc3RGdnYnl6WFBIQjJ3S3BFR3F5WjVSUVJ2bUs1bDNoZURrd1d4ZUFnYzd3N1pXOGtQcTVjS0JxWHpLcUNCclFHSFN0LXZodGl3RDdyVFowZThXbnJFR3JIMmtZRkF3?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796362560,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Kripto"
-  ],
-  "cim": "Asian Shares Fall After US Stocks Zigzag, While Bitcoin Tumbles Past a 2-Year Low - U.S. News & World Report",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOamFyMDFUSUhXQWlYYXhLUFI4aVFDNFJSNEtweHYxQVNGYkpmR3gzbU9NMkw1M1ZvZlp4N05iTF8zZjdkN1A2emR3cUZxSUJ6cUJIeGtFUk5WeXdDeV9sQnpNNGZfcElLWk1mdU9DLTU1RVBVMFctTjJxUktiam12RFlmREhlSld2dk9QVWt2eXRiMXkwSlYwcVNycUJXSjdETl9Xam9EWE03dy1WRGRSZERJZU5oc2h6RmVud0JfMVZQX2NHS3NZSUhUdUswRjZTMkU0?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796362556,
-  "forras": "Investing.com",
-  "temak": [
-   "Jegybank/kamat"
-  ],
-  "cim": "Thailand CPI inflation cools in Nov but stays above c.bank target",
-  "link": "https://www.investing.com/news/economic-indicators/thailand-cpi-inflation-cools-in-nov-but-stays-above-cbank-target-5066252",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796362436,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Anthropic Set to Join Nasdaq-100 Weeks After Record-Breaking IPO - Dawan Africa",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRmFscFVIclZydGpXbDQ0dm4wUFRkUGQyQzRhTUNTSzdwS01uTEctN21BeTdRZUNlMFJsbkxISUt1Nno4MHRLYnl1dVlycWV0N2Zta0tkVkhkTDJQNmVuRERMLWhmTUZtXzhUaDB1SzBTQ2VnOEExTXRyTk9kU2hUd013LU1vN1YzdU5sNUFMS1N5bW9yeWUyOGR3?oc=5",
-  "surgos": true,
-  "eredeti": ""
- },
- {
-  "ido": 1796362333,
-  "forras": "Bloomberg",
-  "temak": [
-   "Jegybank/kamat"
-  ],
-  "cim": "Indian Markets Weigh Surprise RBI Rate Hike, Firm Growth",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-04/indian-markets-weigh-surprise-rbi-rate-hike-firm-growth-video",
   "surgos": false,
   "eredeti": ""
  }
