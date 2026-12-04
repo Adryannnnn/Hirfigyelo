@@ -1,5 +1,72 @@
 [
  {
+  "ido": 1796380740,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Jegybank/kamat"
+  ],
+  "cim": "OECD: a növekedés kitart, de kimerültek a tartalélok",
+  "link": "https://www.portfolio.hu/gazdasag/20261204/oecd-a-novekedes-kitart-de-kimerultek-a-tartalelok-881346",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796380720,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump signs bill to speed up US energy projects, promising $1.5 trillion in investment - The Energy Year",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQV9wX0RIX3BLT3lCZkRPRGl2TWlLN3VRWVV4OS1VRHB1MTB2STBrY3NSTDRCWlVEY2lRZmtaNlRWN3JfSVdYLUtWcjhMR3NuTjlRM0pmR0o0UHQzVmVDcFVhV2l4YmM3eFMzb0tBZkdvbkRmNHpyeFB5MWZuTHVRZ0xyTXlsQWtJa1NvU2JCWHFTNVFJRXJmTjRmMk4wQXp5YXM0QjkxR05TcnhJRTJhdlNzR3czbWc?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796380569,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "Tesla-SpaceX Merger by Year-End? Gary Black Predicts $500 a Share Deal, But Warns SPCX Stock Could Plunge 20% - Benzinga",
+  "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUUdUZnd6QzRhYXZUcENMMFAtLWdlcGpzZ1o5NmNiX3Q5TlRnYW1oeEsyTlNhNVR5ZzlfbktnVFNJMjRIODNDM0I3cHMzUkVjenVDOTNJZ2Fmd1FhNUhObC16TEpsdzk0bGRoTVdHMFdkbTlzRExfOWNJeHZZVC04YzF5T3c2WTh5WXlVWDc5OHM0WXlwQkhhYXFCNE1aMDFUZ3pWeDM2S1UzWVZDcGxhQzQ3SXExQWZ3M1NLd0dVbS1TbzNTOUgyaE1adXAtYUFWV3V0bHRyXzJoMEViZllUYkVLN2gwRkdXOHphdVN0QQ?oc=5",
+  "surgos": true,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796380499,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Tesla At $425 Prices In Four Centuries Of Profit - Trefis",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOWFCbDIxR1o2VjRYdmQwOFJRWEZzX0tQU3dHTnp3UlF6X0hUMS1aY3BJUVJGdzBKSjdDaE0wYllDR3B4S1ZhZjRDSGdMQzl4OUYtbzhYT2VFQmc1d1hscDhtY0FaYVB0M0tWd1RsdzNLNzgweFMwcXVKMkV0S0xYa2tnTW9FMXhsb2NlUXZKYmI5dUJTUlR1ZUZXR2tjWGdzU1hKeWJTYTVJSDRY?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796380382,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Is Palantir Still a Millionaire-Maker Stock? - The Motley Fool",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTVZndzdQUFRWZHVCa00yVnJjOWE3VkRqc3d4bXJBN1AwdG5pWUFqb3lDbGhiR1cxdnFnRDJ1UV9DZ0doOWs5NmtBZE1DMnRLbTVCUVU0YnNzRF9Ybml5ZU52Ump6bjNyU24wTVNMQ21MOWU3ZjRRbkg0SDM5a0Y0aFhKUVFLN3l0eVB6LTdyZw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796380200,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Jensen Huang's Vanishing Nvidia Shares Could Be a Warning Sign for Retirement Portfolios - FinanceBuzz",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LVV92Zms4ZnpVMUxTQVgwZUZZcFk3Q09RYi1IUVQwMW0yX3NwZVB4NzdVX1ZTc0k1cUYwMGh6MENsMHZDVWNNTjFTcE1UblQtVVJmNnBFYlhDNTJGbzRmc1lZdzBZQ01UazFYSEZLbWRxSUpEVzF5TXEwcTY?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796380030,
   "forras": "S&P 500 / Nasdaq (Google News)",
   "temak": [
@@ -66,6 +133,17 @@
   ],
   "cim": "Komoly veszély fenyegeti a bitcoint: a kriptoszakma már egzisztenciális kockázatról beszél",
   "link": "https://www.portfolio.hu/uzlet/20261204/komoly-veszely-fenyegeti-a-bitcoint-a-kriptoszakma-mar-egzisztencialis-kockazatrol-beszel-881332",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796378802,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Can You Justify Buying Palantir Stock Today? - Trefis",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcXVBUk15T2FvT1M2RTZKZzAwazZlbGFtWXMtV2NYYXJqUkNzczYwMVdVdFVuYWRrLUV0RUthaV9IX3l5am1SOEUtelI0SWFNMXdxWFJZOWc3eUxFYzRjNzY5cTg3WU81Uks2TENDZUFaaHFSMlpOdnp6RnZHeEZob21nY3ZUdzJScEpNZ2ptNUd1Zkk0dUtjWWs0M3BjY3V0ZEUxcUF1Y3dTZw?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -244,6 +322,18 @@
  },
  {
   "ido": 1796377500,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Europe prepared for Trump’s next trade attack. It actually came from Congress. - Politico",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNWJLVmZILTY0TlVCelpZaTgtaWhCRXRTVVMyVHY5OXNNN1FMTk0zMTNpVVBLR00zMzVNRVBuamNyakstQmhhU3lSZm1WVlJWVGQxbFVsTktkcW1JZl9RWlN4M0ctTnZONUdQM2RKc0MxcFVCWHNSUVd5ZEJkbGY0SFVoNkNkUFlHbzZqZVVfbF94N3hBMjI2M1hsN1M3by0xQ2ZvcjdhOVE1ZGlsdHpSNlpEVW9OSXoyZVZiWGJfUk1GREE?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796377500,
   "forras": "Bloomberg Politika",
   "temak": [
    "Trump"
@@ -410,6 +500,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796376810,
+  "forras": "Investing.com",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Why is NVIDIA stock sliding today?",
+  "link": "https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-sliding-today-93CH-5066810",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796376771,
   "forras": "Magyar cégek (Google News)",
   "temak": [
@@ -444,6 +545,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796376576,
+  "forras": "Investing.com",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Why is Broadcom stock sliding today?",
+  "link": "https://www.investing.com/news/stock-market-news/why-is-broadcom-stock-sliding-today-93CH-5066787",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796376409,
   "forras": "Bloomberg",
   "temak": [
@@ -451,6 +563,17 @@
   ],
   "cim": "India’s RBI Backs Listing of Large Shadow Lenders to Cut Risks",
   "link": "https://www.bloomberg.com/news/articles/2026-12-04/india-s-rbi-backs-listing-of-large-shadow-lenders-to-cut-risks",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796376321,
+  "forras": "Investing.com",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Dollar General stock rating reiterated by Telsey after Q3 earnings beat",
+  "link": "https://www.investing.com/news/analyst-ratings/dollar-general-stock-rating-reiterated-by-telsey-after-q3-earnings-beat-93CH-5066770",
   "surgos": false,
   "eredeti": ""
  },
@@ -499,6 +622,17 @@
   "cim": "US Oil Emergency? Iran 'Empties' Trump’s Crude Shield; American Strategic Reserve Hits 40-Year Low - The Times of India",
   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQZHc0UGRzRWRVdlg1QW1ieHlUbDVvdUt5MmhVeS1yS1lheEtFODBuWmlSb21uRXJVQ2w0T1ZXRXg0ZFRPVmh1RnZJY2ZZZGxMSEx6MGN1M1kwOWJuank0aHNKVXUzVTRTb0dqWmtuSW1IUTlhNjdoVlh3VXFiVXZhR0R3ZWdKVnpLVUF4RU5vNGN6aVJPUHp3WVVDR3QxclU0RzVGZkZNZXJqMXZWbkgybDNTMm4wNnFQbnJxb1U3bzNRNDlsTnZDYXlMc0lxNWIxUmlocE9Wd2NmR09tSldIenNFQ0VwQVM2QkJKVm0xU2dOX21FV0RMM3FHNXR1NEhmWk91MtIBigJBVV95cUxNbGhsZnVkQmF3bmdtZTNDRlJYdy0yQk1pSHlEUkVmYTd2YkVuT09IeUg5c3F5Z3JhZ0oySGdaQlZyZ2s1MVlaTTFaU19fWGlSYTl1aDk5OHJmTUx6eXN2MG8teW15MzVwc3dhQnhLSlg4UGJ5U0NzLW1mbHBsUVJOUHY5aHFUeFg4QnQxZVVmR3lhLTE1ZkQ2NWNXYnBjZGtFUXlpWGpNWDZLd09pU195d1pzZjNCN0l0enhRcDJ3TnNfVFJVN2tZeXF1c29ZRERGbzl4Wk5xbEdkLVNaSkFHMXFoWDRpX2E1bEFOLUZ2aE95QXBKZkNFQ1hDSUVQRjU3YVBsOWlXZnBVZw?oc=5",
   "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796375618,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness - CNBC",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FNTl0azRJWkpTSEtaN2RBVzhDRHpmcDdoRkNBb0NKcFc2TTZBTGFIOUlDVkYxdDNSdmo1cHozVDlPU0ktLU5tc3luYklTWFNSOVZGWDdEUkU0Ty1mVnd5eVVua0dhZS0tNW9kYlUxONIBdEFVX3lxTE9aUzhwMjhEM2xnbUhpdGV1UFVzN2g4enNvSWRnVkl1bTZDTndyNGFYcW5VS01MUktJdUlIYzNhUGd6Qjk3OC1pUFlneHczQWthVXd2d1Bic1gtOVVFR1RfZEVoUnJQRjZhMXBxSDFzS1JXS3I5?oc=5",
+  "surgos": true,
   "eredeti": ""
  },
  {
@@ -594,6 +728,18 @@
   "eredeti": ""
  },
  {
+  "ido": 1796375248,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Trump announces Hamas disarmament agreement as part of Gaza peace plan - ABC News - Breaking News, Latest News and Videos",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdGpUUmFCUTRXTlBLTHFSMHgzbkpwaUphbnNWY2Y3MjYtRUpLWUY3YVhPTVIzcnJqdWRMZV8yZVptSXYtNzR6NHpsR1p3SHhvNUJDLUdITVZSUWNCN3JkMEtGdTZKQVdtOTZfWWFHZy16cjJTd2NudDFEdUp1dzRGNVZBQmFLVXdaMDlUSnVQQ1NMT1RQZDMxa2xuWnhOeldreXZmMHpBNUdBZkxkNTdBdlNR0gG3AUFVX3lxTE1FbDB2UGZSY1o3akZpVlhnUS1ROE0wS1dqUUVrQ2I5QXBYM2s0NzlrbkpLWGZCTWpaR0VlT2pjR19HM2xpVTExNGplM2V2S1g5TkkzUXhLbS1Ec3hYRl9NTUZscFJNM3E3d3RqMHlRWTFJaXRaVHRVT2NKZEFFVzdmT2NodHJmTmNJcERZallUcDZwM3J0aWtTZTdRUWNRSWZQekpXODBaYVFQYXBvRnltOFpOWGY1MA?oc=5",
+  "surgos": true,
+  "eredeti": ""
+ },
+ {
   "ido": 1796375204,
   "forras": "S&P 500 / Nasdaq (Google News)",
   "temak": [
@@ -603,6 +749,18 @@
   "cim": "Nasdaq futures plunge 3% as AI concerns spike after OpenAI misses revenue goals - FlipItMoney",
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMk9GUk5OZS02MUJZT1J2Rng1X0pDRjVycWJHWFdveEUxdzJnR181clpwTVg5b2RPeHY2YXVRaTdLcUFTRUtyQXRydVIwSUZnSEVSSUZ6eTRnSFM4QkZRZWFDR1RzNWtKUkZiZ2lsWDNsbFV1dzVLd2lZcU0tcUZjdGk4aVhZTXZJYm5SMHZlb3BVUGkxNDN0a01jV3hvRk51R090QThWMUE?oc=5",
   "surgos": true,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796375113,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Trump to meet with Putin and Xi in China next week, US officials say - ABC News - Breaking News, Latest News and Videos",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNm15SWM2empiOXZGQ3B2dzhqclI5dHNFNU1iSnpKa2dwRkJnLTlTMHZmWHlWQnJCeWtBYnYxLU9pNmNRSzhHR0hSMFZfYzUzOS1oQ0V5eXdUQWUwRFBFMkoxeUY4VnJxSlJNN2tKc2VRbDVsMEJ1UEYxWFhmbnQwUVpqVXlVcGM1a1Qzc1dobUM5SWdNeHfSAZsBQVVfeXFMUG9rMFdQa0lNWHV2MkVISlBWbktMZURzRjZfRl90MXBNTHduS0ZHemtvWl9qdjFUYWhEeXpoSlJpZGlMZXRJbTZxdmdUd0h4YlZnTy1jOFpJeU1LTmNHNmdBMUFJSEJrakhVTTNyNERfdVF5S0NzU3NxQkhqUVZ6WjFSR1ByZmxtY2Zvdkh1dFNUNzJTb3BnemxHUWM?oc=5",
+  "surgos": false,
   "eredeti": ""
  },
  {
@@ -760,166 +918,6 @@
   ],
   "cim": "Van az MNB-nek egy örömhíre a magyar autósok számára",
   "link": "https://www.portfolio.hu/uzlet/20261204/van-az-mnb-nek-egy-oromhire-a-magyar-autosok-szamara-881298",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796373489,
-  "forras": "Investing.com",
-  "temak": [
-   "Forex"
-  ],
-  "cim": "Sterling today: Pound at 19-month low as risk-off lifts dollar, U.S. payrolls loom",
-  "link": "https://www.investing.com/news/forex-news/sterling-today-pound-at-19month-low-as-riskoff-lifts-dollar-us-payrolls-loom-5066644",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796373444,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump announces 'historic' enrollment of 70 million children into Trump Accounts - ABC News - Breaking News, Latest News and Videos",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORHctdldRQzFHWE81MFFOSHFsZmFmRWJRbHN6UDdyMmptby1mVDcwdVY5alJFOFVuU1g2blphRDB1OHA0WjVOamVaejAyMV91YXU5OXNaTVRVT09qbjR6UzdWWW1lekFmTUh5OWpETS1aN0NQRjNlYVFlcW84MWphRHk2OS01Rkw3a3RLdkJYQWN3UWVzUHFEVENTNVprWG9KRGpnRkZMak5zUTlQZEHSAbMBQVVfeXFMUG5vSklveTVSZ1k3RTAzbGlWWGo4cFN1T3NNMkp4R2VpREFzOElQUTBMbENFbHJ1SnM1YlFJV05lMGdYU0JhQ2s1NzBkZGk3Z1pNZm5Pc1VpTDhzc1MzTTdlZVB6by1rNnNPT0s5QnNSNzZ3U0c4d2VGWmgzaTVHbTBBWHFmckJ3c2h0THFFOVo5UVBJRnV0dWVtRXJWbXA1OFhXMV9vOWZCSldMYnp2V1NzNVU?oc=5",
-  "surgos": true,
-  "eredeti": ""
- },
- {
-  "ido": 1796373420,
-  "forras": "Portfolio.hu",
-  "temak": [
-   "Jegybank/kamat"
-  ],
-  "cim": "Fordulat az arany és az ezüst piacán, esnek a nemesfémek",
-  "link": "https://www.portfolio.hu/uzlet/20261204/fordulat-az-arany-es-az-ezust-piacan-esnek-a-nemesfemek-881272",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796373300,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Iran: Trump lacks courage to admit defeat - Breakingthenews.net",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaE1KZHRXYXFqcDFVSVJjb2dkU1pGLVFQZEtDLU82OXUyOE5WaVh2NVBTYzJYYzJrX3RfMG9QNFI0eU5RSmlralBTZk1lUlRQU1g5M1F4T2oxaVRjTzdCVHB6ZVVPX1poVk9yM2s1SW0tN1NDTmw0Z2hhYi0yaVhtbkRfVGg3ZmxyRlZZSWd2QQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796373276,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "Nasdaq Futures Slide 2.6% as OpenAI Revenue Concerns Hit Tech Stocks - cwibc.co.id",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tU3dpQkhtM1JZX1hmLUpwYUI1TjY2OVRoMEdLbWViVkVtRC1ENGVqUzdBSjR3LTNWcEpEelJNVnZuaG10VklzeldaRHFzQk9YenR6LU5IQ1hEVDRKdklBZ0RLX1Nkem5lQzFMUm9R?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796373197,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "Nasdaq Futures Slide 2.57 Percent as OpenAI Revenue Misses Targets - Peradaban.id",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93cV80SUFSOEJJdUczT0xjc3UtNmtSTUlvVXB4ZDJoZWlTeVBrUTJkcldBSXBIc3hDYU0xbWo4SW5jbUlMTjZiZXRrYzdpQlJHenE1a19Kb1pHRDk0VHJFRHktWlUyVnFzSy0wOXFaUQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796373180,
-  "forras": "Portfolio.hu",
-  "temak": [
-   "Forex",
-   "Jegybank/kamat"
-  ],
-  "cim": "Visszaesett a K&H nyeresége, de nagyot nőtt a hitelezés a banknál",
-  "link": "https://www.portfolio.hu/bank/20261204/visszaesett-a-kh-nyeresege-de-nagyot-nott-a-hitelezes-a-banknal-881292",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796373167,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "Nasdaq Futures Slide 2.57% as OpenAI Revenue Miss Raises AI Fears - Limapagi",
-  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLNlFEOVh6b3B1akRIaFVDOWNqMWFiYzhrM3dENjlFcmJmSnZISHhNOUNSd2RLVXVlSEtVbXFKMDJ5QkgxbmU5VWJEZExOMFlWVHpwTlRZc3RKSXZONEtuUlRnQ29kQXpVMDN2eGl2ZnoxZTg?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796372940,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "Kospi skids 5% as OpenAI revenue concerns derail 6-day rally - KED Global",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqYkk5RVU2S2VKU2lDRnZvZzFjUk9CcTJKUEVKN2hjYlpaOFN6TDUtZWVBT05HcHR5eWt6UTBIb3BsNFNhc21WeU5YTUlXR3NPQkJ1RW9nWVpSeExDUDlmYVVCN25fSVVfTEF2dWJrT0wyYVZ2MHRjX1pR?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796372933,
-  "forras": "Bloomberg",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Jefferies’ Wood Calls Year-End Stock Rally After AI Chip Rout",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/jefferies-wood-calls-year-end-stock-rally-after-ai-chip-rout",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796372703,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump Facing Shock Exit? Democrat Strategist Makes EXPLOSIVE Prediction On Vance After Midterm Rout - The Times of India",
-  "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQUkJBb1J3VXAtOHdtemZnZk1jeDV0YlhhdWVrQm8xaTZGUjdtclFSRU1XWDFrdGdYc2l1VkJfdWdSMnZlSU85TFRfODI3VENyZHJJbXBHVlpBNFVKaUQ0N1lQSVItX2d5VjhCWEFmSHFUWTJpUVBSdTdITXB1N1JQMnQwUlR4YmNtdm41VVhOb0pZcVJ1dmpZWUVqYmp1by0tVHRla2dEZkRUd0ZQMk5sRmJ4aHl1YXV0UnYtWDNwRkpDeFVjc3pkZElDY0pteUtPUDNEZk1wa18tNDlCbS1SUkNRdDRQbnEtRGxzMExGaTdSdFZzNzZDX3ZyMk9ISzVMRW1kZ191b2sydDjSAZACQVVfeXFMUDNDdll3ZHh4NTduM0lXY1B2TVUyOG1adkxPaW5zNHk1czJoNVA4WkNPY0l3elE0Ymcwc3E5bVR2UUxNaC04TGtIb1NBNDhKTFoxdmY2MzNBSW4zZTlSSXBGOVhLakYwTC1oVmFYYl9Cd0NmdTgydncyVG1BM3JrYVFqY2FTNjQtb3NoLThNYkZGZEFXRjZnRGt3RmpLRTB1bFN6RjhXVkZVSHJvdG1hTV84NlNRMmZfZl9DZW1LYVYxemRuRG1jNkI0UlZ3WFpvblRVUVNmdXZoVVVqTktrbWZKR0JyRldJVlZEdE16MW4tZGdMR3F4NzRKZVIwQ1NfRkZaanEyS0VEZFFONDMtWHk?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796372700,
-  "forras": "Portfolio.hu",
-  "temak": [
-   "Forex"
-  ],
-  "cim": "Fény derült egy rejtélyre az elásott pénzzel kapcsolatban",
-  "link": "https://www.portfolio.hu/gazdasag/20261204/feny-derult-egy-rejtelyre-az-elasott-penzzel-kapcsolatban-881278",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796372580,
-  "forras": "Portfolio.hu",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Hatalmas fordulat küszöbén a Trump által kézi vezérlésre állított ország: hazatért a száműzetésből az ellenzéki politikus",
-  "link": "https://www.portfolio.hu/global/20261204/hatalmas-fordulat-kuszoben-a-trump-altal-kezi-vezerlesre-allitott-orszag-hazatert-a-szamuzetesbol-az-ellenzeki-politikus-881274",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796372100,
-  "forras": "Portfolio.hu",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Egy kivételével emelkednek a hazai blue chipek",
-  "link": "https://www.portfolio.hu/uzlet/20261204/egy-kivetelevel-emelkednek-a-hazai-blue-chipek-881270",
   "surgos": false,
   "eredeti": ""
  }
