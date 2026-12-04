@@ -1,5 +1,38 @@
 [
  {
+  "ido": 1796414963,
+  "forras": "Trump – beszéd (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump To Speak At Reagan National Defense Forum In Rare SoCal Trip - LAmag",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa2ZWWWFIOGNMUDl2ZkFBVVVjbEJodzdycWZRSmJHWWg4NHBmZE5BMWptd3pLcVExdlZiY2pFenF0YlhHdWl2MjZzTU5WOEdkVjA2bGlFc1pkWXZyb0U3RGxMMzdwTWdkTk0zWS1kUUhoQ2pXdXMtVzJHS1NvN0NfVHpDX2x4T243NnN0VHEydGVUWUcz?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796414592,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump's total backing for Nvidia boss Jensen Huang comes with stark political risk - BBC",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwMlh3NXdKWnZNV2dYa2ZvcTUyQmpFUE9HM0NyOWozLVlkaThVcWM0Z1JzZG5nU0dGWjhPeVVqcTE1aTFPcUY3ZXEwdFlZb1gteEhaaE1HYlgzbU0?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796414402,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "‘Huge Embarrassment’—FIFA Take Decision on President Trump’s Peace Prize - Sports Illustrated",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LQlNCWkxfVXRaSlVhMkxSYnpOQ1E5clhhV3h0NUIxcDhBYkNzc3lHWnhSNzZsVTEyZi1xVWsxY1lrR0ZMVUtkSmxITFplU2hONFVQMzVCN1FSdmE5M2gtZ0F3RWVOaXlTbzFxSHp1VUEzQlpGMHc?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796414353,
   "forras": "CNN",
   "temak": [
@@ -23,6 +56,50 @@
   "eredeti": ""
  },
  {
+  "ido": 1796414220,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Wheat Fading Lower into Friday’s Close - Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iX0ZtVXNfRmd2NU5iby1WazBWdlFuQWRMQmJxMEJzdHdpSEpxZHdYdDdEd3FWTkV6WWNUTDd1d3IzNU5BQW8tcnJYUVp3TmFzTDJSSm1kRWh5RlhzWDk4UDlJUFRIejhLWWFZaVROQmJhZw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796414220,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Hogs Rallying on Friday - Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zZWxXOXhwOVI0MGdHc01LVlNCZkZ4alRBdlRsNV9vR0ZuWGh2ZkRkdXlUVWFmYlJzMkVjUUtVckZrd01GaFFBRWY5YjIyMGJRQlJ2My1COU91Q3hkOHdFcjNpb3I?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796414220,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Corn Feeling Midday Pressure on Friday - Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhMFFiQkw3cmxEUjl3MVBqYjZHZEl0ZVBIYW1tQTlIYzUybnNqVkp5Mllhd01lQXhVMWttaFBwUTNPWnBmcTZRTWctdnlId0RVQnVXdWxUM3E3TnRZOEJONkprRUFVVS10MFBDUXBQM2V6Tko1eEE?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796414220,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Cotton Posting Midday Pressure - Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwcUhZa050T24wS19ZX0NOQ3FkODU3dlVDUnRaSGY3UkdrVnVDTmZUeTFPekxQdUhBV0g3SjZQU1V6dko3amx2TnBSaEw0Y2diYkk4V1hPeUNhR25ORzBKOFFSV3lERmRVelJldVpjaw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796413930,
   "forras": "Cointelegraph",
   "temak": [
@@ -30,6 +107,29 @@
   ],
   "cim": "Token Terminal to acquire Artemis’ crypto data business",
   "link": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796413906,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Does Trump support Poland shooting down Russian missiles over Ukraine? \"That's up to them,\" he says - Nacionale",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT3ZrVjd5QWd5bkZnWDJUZjFIclA5MTJFMGFEcnNUUXNhNFlzckpDZmc0TGM0TFdhUG50eFZNSm9IOFJJTldBdTZ4NUFuTDQ0UWJzdTlxaXZ6RmdrN2dPdXVUdFlQOUJXUUtJbnFpQUZ5X2oyekRpTGpHZkNSMUdReHdBNVA3Ml8yQVR4OENGZnA3aXRTdW44NVRMWDBwNGRIYUtMY213XzZIaHdhM1BoRXhuTEY2OWZMdHc?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796413800,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "$1,000 Invested in Amazon at Its IPO Is Worth This Much Today - Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ2NTcGFzZGE5ZHAtMlpGVDcteDg5M2NCUTVfYVVhbDBya0lyWFZpY1hfVV9qXzQ4SDZ2QU4ydzYyQmxEOGNtdGhFZjdMNm14UWhmMWwtdjB3U0FGOGx3aGRzNTFFeFFDR1EwSW1vQnJQaUp0RTRNMXFfeHk2cHdCeEFQcw?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -617,6 +717,18 @@
   "eredeti": ""
  },
  {
+  "ido": 1796408474,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Warren Says ‘Not One More Penny’ for Trump’s Illegal Iran War as Funding Deadline Looms - Common Dreams",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKQnFYRFVPcC15Zk9IUVc5OEhOM2lXLUtQMXJEMkJyR1Z3TVVwT01CR2NuZERwcHE5akF5bXNwMjhqOTlkZ1oyWmhKWDZjQzNxdmZkVjFOelRMNDRvRmZWRmZyeUNQUTJaWFQwQUNteko2aUZCWGc?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796408340,
   "forras": "MarketWatch",
   "temak": [
@@ -692,6 +804,17 @@
   ],
   "cim": "EU officials and Trump’s envoys to discuss peace in Ukraine and the country’s reconstruction on Friday - Informat.ro",
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZzdxTFAtSngtb1EwbE4zS1ZWR0FwN3VaYngzWEFvUnBYWGRsSGR4ZEFJS21nOUdwTkFmQkFBVWxGVExnZ2dvTllOZzEzams5enhnUGJDWHFXY0FEelNPUWVpbklyTzNSRDN1dkQ1TDc0c2NfSTZCc2xNeGhXRWxwM3dEeV81amNQMkd3R2FvRjhBazBMdWczTGZTelN0S21mY0dGeQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796408048,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Nvidia Stock And AI Platform Leaders Facing New Rules Investors Should Watch - Yahoo! Finance Canada",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYnQ1ODJQejA4UEY2SXBicHFSYWI2aUpXOWNnMTliRmstNktzUXBSdjNOSnZCYnBxa1lHM0R6Tk45b0lDSVpoREhVNVVQTnU2RmFZcHlLdTZnRFRvczh6UXk2alBRMl8yS0ZyVlpBbXM4S0plZ3NqOEoxajVHdTdEcEtJR1pla1Rf?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -774,131 +897,6 @@
   "cim": "Pressing Susan Rice on Democrats, Genocide, and if Trump Is a Traitor - Zeteo | Substack",
   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tQkFKd09PRmlTSnhPT1I4QlRfUjI4M2FPN19ZcFUtdGowSlJBdU9vVm5ScHQwMlNLR19BelJUblBIa0dmYWxuaWJfN2pVQUhRUTd3N0gzSXNDY2N3NXU3dWpB?oc=5",
   "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796407570,
-  "forras": "Bloomberg Politika",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump to Tout TSMC Plant Even as Nvidia Scandal Clouds AI Bet",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/trump-to-tout-tsmc-plant-even-as-nvidia-scandal-clouds-ai-bet",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796407560,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Anthropic Joins Nasdaq-100 on Dec. 21 as IPO Lockups Keep Most Employee Wealth on Paper - BigGo Finance",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40bGdKZXBzbF9DNWNRd2c4Q3dqWlpRdEpvcVN0a29nTmNMN2M2aWItV0FlQzkzbXNQa2VOUGU3M2tBYzJTeXVLMG0yaWlmbnJtamJ3YVhMaXFOdUF6ZFJXdlVLOEpLa3BtY0cwYWJTMVVNRlRBUmc?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796407502,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Is AMD Stock a Buy Right Now? - The Motley Fool",
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fanZTV3lVTEc3ZDd2cDJJeThSMWk4OVBXVmpJRXhaQXVkd3poaHNIUUpmSVVfdG1zWHd2Ui1XaHBTTUo3UUY1OGpucll3T242SlJ5eTkzd0tacElOVnVxME83NUdzenN4YlFxaE9GWlduZFFTQ2tUdDhHTQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796407500,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Tesla Updates Driver-Assistance Software in China, but Shares Fall 3% as FSD Approval Hopes Collide With Rising Competition - finance.biggo.com",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiM2xxUXRvNGgzNzlzQl9VYmNGcC1UdkFGT2RtampkSGtrcUF1bU9VajBxZzI5eFpaNmJ3ZlFqTlBnUW1IeWt0TGdyWUIxcjg0TXRINUpxX2NIZVNMM2cwU05ibzRna3k0ekE5NEJPRkNrVEs0MWc?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796407500,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump",
-   "Blue chip"
-  ],
-  "cim": "Trump accused Taiwan of 'stealing' US chip business — now he's breaking ground on Taiwanese giant TSMC's $265B bet - Yahoo Finance UK",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRFlPbFpiOVlDdldsQ2VBZzk1NDZ6dFlSUzhLUHVIOXhvVWpuWXVLeXlPeXVSSm9ubEM5REZ6cXIyWmt3VGZIWlhrYmp2Q3NNZlZ4SEd4aWI2ZFZDT0x4X0E3b2VTeF9menF1aWdwdkNZLUw1a0ZhdXVMUE9lWlhXTlk5TEFjRWNQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796407500,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Nvidia and Tesla Diverge: One Stock Cheaper, One Deal More Tangled - BigGo Finance",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlUnVtYnZHVmltd182M2pIaTVwWm1Nb1dNbkdwMmNxWVVTVHlfNk5Kend2dXQ3TS1JeFEwMHhDYTE0eXphWGxNSlI2eVJVSjZXTV9aR2gyOUctUGplMmlwRXM2cVVtZnIwZnd2N2pxS0VUa0lYcVE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796407425,
-  "forras": "Bloomberg",
-  "temak": [
-   "Kripto",
-   "Tőzsde"
-  ],
-  "cim": "Bitcoin Slides Below $50,000 on AI-Driven Encryption Fears",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796407380,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "JPMorgan Just Warned Wall Street Not to Confuse a Stock Market Bounce With a Recovery. 100 Years of History Suggests It Has a Point. - 24/7 Wall St.",
-  "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVnVzNFljUUNPdFVHTDYzcGlzemdkd2gyZ21qVnk2RklFOVRzejU5emJHRW1qVDdEcUlmR2JrVmVtbnRoSkxwa2paSURtai10Y1FaNjdHQnk3NmYtSTl3SHR3VkhhYmhPOHZiMXczUzhQLTZmdmhOdjNqN0d0TDdyNEhwZGxUOUFCWU9RdXlrcF9EYV8td1RDN1E4enlGWllpQklNaUVzZWRVNEUtRXFXODkyMHhYT3Z2MEVIUjhTX2JiV0hFcG9jd3o1ZjhIYkFsMEtwNUc0dkRXYkhQd0RPZHdpd3ZpVzRPWV9fNzMyeVQyT3puTllSWTJsMWtBYU1MZUkzUQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796407313,
-  "forras": "Investing.com",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Oracle, Avago among market cap stock movers on Friday",
-  "link": "https://www.investing.com/news/stock-market-news/oracle-avago-among-market-cap-stock-movers-on-friday-93CH-5067874",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796407229,
-  "forras": "Investing.com",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Toll Brothers, Oil-Dri Corp, and more set to report earnings Friday",
-  "link": "https://www.investing.com/news/stock-market-news/toll-brothers-oildri-corp-and-more-set-to-report-earnings-friday-93CH-5067872",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796407080,
-  "forras": "Portfolio.hu",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "A csőd szélére került, és most felfüggeszti járatait egy légitársaság",
-  "link": "https://www.portfolio.hu/global/20261204/a-csod-szelere-kerult-es-most-felfuggeszti-jaratait-egy-legitarsasag-881506",
-  "surgos": true,
   "eredeti": ""
  }
 ]
