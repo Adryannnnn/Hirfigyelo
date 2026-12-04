@@ -1,5 +1,28 @@
 [
  {
+  "ido": 1796365728,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Kospi, Nikkei See Sharp Fall as Nasdaq Futures Sink on AI Concerns - kaohoon international",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kY2ZOVTZkMDdVd0ZUU1hKVENVR0tleXkzOVdEcEcwck53c0VHZ2VTNVRJcHBZN3d2T2I4cjZ6elhHcExXdHRyYlBrSUgxSUdRUXlVTE1DbGs3SUhhNUJBYw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796365560,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Világgazdaság"
+  ],
+  "cim": "Tech Selloff Drags S&P 500 Futures Lower as Wall Street Awaits November Jobs Report, Weighs Huang Fallout - BigGo Finance",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aaWp6MkdLRkNCdHNhc08ySG9NN1lXeGRteWJuNTdpSTlpZU53dEQzVW5oUkZoaWZiSklmS2RBUU5VVkZGQXNSTWkyQUFNN3NpY3cxM1VnRE1YNXhfSWlzempDSTlCVjJKbFJYVkNaTjFaM1AweUE?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796364720,
   "forras": "Portfolio.hu",
   "temak": [
@@ -109,6 +132,29 @@
   ],
   "cim": "Bemondták az elemzők, melyik magyar részvényekben van most jó lehetőség",
   "link": "https://www.portfolio.hu/befektetes/20261204/bemondtak-az-elemzok-melyik-magyar-reszvenyekben-van-most-jo-lehetoseg-880970",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796363972,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump signs BAAJA into law, drawing praise and concern in Idaho - Idaho News 6",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUzJ1NEZZemhuYTlpV3ZuMTRUdHBucVYyRlR0YVJCdnFFV1UtRm1VdVZlUFo2LTZQelkxZ1RCTXVMVkF3dzJXR1dXbWpXaE1pVjNkblpETUlGRnpMcThsckZiNjVoU3ptUkg1cUtpNXV2NmpXT1hrZVU1bGNHeXp3VkhUMEp4aElvNjFBZkF2dXZSVWFMNlU2QlFBR2JlQ0d2VUZ5ZnVHOA?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796363958,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Watch Trump touts '80 Star Letter' as military leaders press Congress for funding - FNC - FOX One",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNzZnS1pvdEVBQTVOWmo1TXF5SmU1WjNkbFJNY2pZSF9IV3BpT2RGanpQbGFwUWVhcDEyMmpLWmJoUkFNa09OY2hnOXc2WDFyM3RXSWZfamlSVUdhVTRmVHF0Mk00d1lFVENUVXJrMGlac2kxVnhCcGlhSjFoUjQ0TGp2NmJ0MnJHVGJPU1VGeFhKRW9CbWNndHIyRGc2VEVrNG1uRzUwOHV3dGZVT1RSUjlBaHA0eUhzUWc?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -235,6 +281,18 @@
   ],
   "cim": "Nvidia shares slide to $150 as senators press Jensen Huang on chip exports - JournalArta",
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa2RGVFhpcS1DV3dDU0dQT0pFZnVQaHNVakFMZVVEQXZvMmotRktXeHRHX19HMWhhZXVhUzg3X3ZCNDBJTDdDZ3ByVU9nNDBiWHlwRVVsODNCM0tzbTcySWptVktDZGNqWG1PcUxBazlJUFEwWWxIamZOeGtMNW4xTW9XR3RfZ3dMSEZGNzdPOU40Z01nWmVlY2sxTmQ0VUNwbkFzTzVCejUtNkYxV3c2RjBn?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796361720,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Trump cozied with Huang as China reportedly used chips to help Iran target Americans - Yahoo",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ0JhOVpLQW9KS1BzSHZtNXlvSk1aMU5zdzB0U09UX3QzX0lDTVJpVjIwYm94eTZ0UHJueFRNaXZzU3hET2NwYmxUVU1ZSkczZnVtVFUtZ3Z6M3B0a05ZNTg1N25pZTJvRmpuUi1jNVI1UDJxdzJrWk9qSkhRQ3FQeEpTbWJIMmVBZzg5WA?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -844,61 +902,6 @@
   ],
   "cim": "Asian Stocks Fall as Investors Weigh Nvidia Testimony - WSJ",
   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNWNObzZJMTluRTBqM0hueUNScWRfaWxxY2VTeWhvWFNGcTJ6NEZEN25Qc2Vvd0x1S012QXBwM3liaENEWnd0VEhKal9NUGxjWlUwTHVuQUVtZWlRQ0E4OVB0Rk8wS2VFcFY1dUczOW9sMXNEY25oZHZLZXIySDNZV05jZUtzOE54eFpIWU16cmVaTl9fQ19ENWdCSENuUQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796354827,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "ASML Jan 2027 1600.000 call (ASML270108C01600000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yZ29oeWNybGZLVEVCX1hnc0xvWkJfZVYzRmpieDIwVERnelNSVHBYVjZjX2h6eUNXTzdKYTNybzJtTlh1NjdtRm9DcnIxRTE5Zi1TZzRvN0Z3STREbHZfdjdTZ1NyUQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796354452,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "ASML261224C01720000 Interactive Stock Chart | ASML Dec 2026 1720.000 call Stock - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Pd1NUbHRObzVWNjQtbC1HbThnYUQ4R1pyN3lpbjVqT1RfcmZyQmZnNS10LUFPbzkzblI0OVl1MWpYYmxWcGxHOGFDdExmNzhMVnhhakdYUk91M09yZlhkNnFB?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796354400,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "OpenAI Revenue Stalling? WSJ Report Revives AI Fears - Investor's Business Daily",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGk4bW1rZlZFcFJ0MmZsc2N0QnRxeS12RVFuTk45NEpOcW5wak1DckNPcExmLXRXX0ZRc1p6b2V6RnhOV2FLWF9Pd0lmZUVvVGd0UW1Sc2JvWk5nNnE3TGN3b2hpRS04UXlLRHdITklsMERJMk00TnFLaWdqMW1TVUloZGpFRXd0aWl2MU5JZUZicmE1UEdGQXJn?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796354280,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Humacyte, Inc. Announces Preliminary Court Approval of Stockholder Derivative Settlement - Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc2tQcG1wTURqY1kwZTRpV3Q3aWtfSi02MkthVUZJMHVwSi01RU1aUnlqbGxtQk1MaG1hMTk0T216QnBoaUxRVjU5bGtiQ3VkeEw3M2M4Qmg5LW54Zk1ZMURpQTN6SWZ1cUpYTmJNdUFjRGlGemRTQlN3UWZocWl2UXNheU50RGs0ZHp0SjVrRzhZWkJQNU9hZVJhVzAyS1dMT3pnWU92ZlpiZ1AwdnlONnZ0N0NZdw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796354280,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Service Properties Trust Rejects Blackwells Nomination Notice for 2027 Annual Meeting - Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQXZtNHp2YUdVXzVST21LdG5ZTUxFeUZDdW16eEMxa1JFVjMwaE9xQXJxYk5zYmlHY1pGaEh0aktXTXE5NTFWWTZQc1c2ci01Vl9IejJhbktKN2hmUThEdVVCN0k4NkZDV25wcFkwbm5OajlVXzdYc3RwX2lKWWlqNm9qNUpKQTg3UmxxY1NXdGdhRnlFYkdkSkstam90bjFOeGR6M0hfY0pGakxNVkFiQUctYw?oc=5",
   "surgos": false,
   "eredeti": ""
  }
