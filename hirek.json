@@ -11,6 +11,18 @@
   "eredeti": ""
  },
  {
+  "ido": 1796414323,
+  "forras": "Bloomberg",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-04/openai-tells-staff-to-target-revenue-before-ipo-video",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796413930,
   "forras": "Cointelegraph",
   "temak": [
@@ -887,18 +899,6 @@
   "cim": "A csőd szélére került, és most felfüggeszti járatait egy légitársaság",
   "link": "https://www.portfolio.hu/global/20261204/a-csod-szelere-kerult-es-most-felfuggeszti-jaratait-egy-legitarsasag-881506",
   "surgos": true,
-  "eredeti": ""
- },
- {
-  "ido": 1796406961,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Watch Donald Trump open expansion of Taiwan chip plant in Arizona - Sky News",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaEpCU0wxeDlESWNXR1lFZ05SR3VXX3drS19fRGlXQlhkbVlIOHZWVjRmcmQzbVlBSWpOMURER3JZV1IzNUZEZG0wM3VYcGNCU0Nkd0VaWlBjcFI1OHhoeVA1V2MzUGVLUEd3TjNtY3c4M2VlWFFKQ09wWXk1QnJQdFRRU0d2ZzlCeEdqdTF6bklTdkUzMGZKSDZxLVdiaUxSZGtr?oc=5",
-  "surgos": false,
   "eredeti": ""
  }
 ]
