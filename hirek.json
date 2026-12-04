@@ -1,5 +1,27 @@
 [
  {
+  "ido": 1796367600,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Forex"
+  ],
+  "cim": "Kemény munka vár a magyar rabokra, tízmilliárdokat termelnek a rácsok mögött",
+  "link": "https://www.portfolio.hu/gazdasag/20261204/kemeny-munka-var-a-magyar-rabokra-tizmilliardokat-termelnek-a-racsok-mogott-880768",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796367300,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Nikkei Falls More Than 1,500 Points Intraday as AI, Semiconductor Stocks Sold on Report OpenAI Revenue Missing Targets - finance.biggo.com",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04cVM5eW1Jc0NVZENhM1pjb21Sa1ZwOWFSNXMwRFJRRmczSEpwSW11OElDajQ5NEFmUE1KMGNwMGZPVVNDdjk3dEc1cXFEQm9YaWZ5N1B6b3V2Z25pUFBsTmNmWWJKNUo1ajR6UjlWVXZYOE44N3c?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796367164,
   "forras": "Bloomberg",
   "temak": [
@@ -8,6 +30,17 @@
   ],
   "cim": "FTSE 100 Live: UK Stocks to Dodge OpenAI-Driven Tech Selloff",
   "link": "https://www.bloomberg.com/news/live-blog/2026-12-04/ftse-100-live-pound-gilts-openai-nvidia-pmi-data-ab-foods-boe-what-s-moving-uk-markets-right-now-markets-today",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796367033,
+  "forras": "Bloomberg",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Swiss Re Plans $1 Billion Additional Share Buyback",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-04/swiss-re-plans-1-billion-additional-share-buyback",
   "surgos": false,
   "eredeti": ""
  },
@@ -42,6 +75,28 @@
   "cim": "Global stock markets plunged collectively, with Nasdaq futures falling 2.2%, South Korean stocks reversing course to drop 4%, and spot gold declining more than 2% during the trading session. - 富途牛牛",
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQemVGbTBYbV9tdkVQZnFTUGdBTldSZ3h1SC1vS0paZ3k2bDVTbThlRlVaaDhQUXZUTnlwQWtScy1ZaWRlX3FNVmh0QUlJcHUxcC1yUXhHZU1iSk1aRW9yNzE0cnNWMV9qLTl1NnNqcmZaa3R6UVR3U2FLUXlmdkstZnQtU2VHdmlPbWNkV1pQLVJ6aHFhN0Q3eGNKeHBOOGNVYU5RaG54Q3AwU09JTG16aFdYV1c?oc=5",
   "surgos": true,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796366792,
+  "forras": "Magyar cégek (Google News)",
+  "temak": [
+   "Forex"
+  ],
+  "cim": "Péntek reggeli túlélőcsomag: időjárás, hírek, árfolyamok, névnap (2026. december 4.) - Pénzcentrum",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRDMtQ3dtQUltMmNhOWhQaW9vSldUS1NXX2Z1bUxHMDN1VF9aMUdaOU5fdTdyZWRzanVURDA2S0s2MFg5X290LTZ2MkZRc1BKbkNmdThMMjQyeUM4c3YycWRkczhGODdIOEUtcEt5SXVNN0ltZXdXbUFkZnJXZkJERVhKUnlfNjRwMDlOTkFrbXNqMHFCblpTZHNUSFZIc3RzVVVJNXZNM3F4VV90SzltbW8xTl92MU5tZjZrbnV5OVctTFBENVVhZXVpcw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796366194,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Nvidia Stock Shrugs Off Jensen Huang Grilling. Why Investors Aren’t Selling - شبكة تواصل الإخبارية",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yQUdYYTJLYjY2SVR0XzdnUkFMV2o2V1hENWVYczNrOS1HaWticl8zYW9CSV9OWjYxcW1hUFZNRi0tN1JBUTFYWkhCN0w4eW8wV0Zv?oc=5",
+  "surgos": false,
   "eredeti": ""
  },
  {
@@ -246,6 +301,17 @@
   "cim": "Rubio Questions Putin's Commitment to Ukraine Peace Deal as Trump Push Faces Growing Doubts - Modern Diplomacy",
   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOay0xT2tCNVpPbXhPVVlRdG5zTFQzZWFSMmNMS0lUZk1sRlpwRW5wRGhPd3pXZHlyRFdXTVQzQndMYUJGSnlBcXltZ3dHZWtrSzdVTVhDMk5ZbXVIOGsxaXc2aThBbXg4OGRVVnY2TzRTSWRmNUN0eTVITW5hUzBMU0lsTVk2Vl9BdWFMeUZPdHhFWDQ1S1hSVFJ4QXVXdGJiS2V2MXk2ZW00ZXNlZkZJVkpDY0VTT1RNZ2RDR3VBQmdMQzE4aFhrNg?oc=5",
   "surgos": true,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796363301,
+  "forras": "Investing.com",
+  "temak": [
+   "Jegybank/kamat"
+  ],
+  "cim": "BOJ sees rising inflation risks, but no wage-price spiral, sources say",
+  "link": "https://www.investing.com/news/economy-news/boj-sees-rising-inflation-risks-but-no-wageprice-spiral-sources-say-5066200",
+  "surgos": false,
   "eredeti": ""
  },
  {
@@ -833,73 +899,6 @@
   ],
   "cim": "Pete Hegseth points to unprecedented military backing for Trump’s defense budget in appeal to Congress - primetimer.com",
   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQlVnSVY5SE9PV29OTkQwb3pEZFl4THlwdENyNFpicV9TTEFSMXRGNHdMTXRlenRVMGg2RTBEN1EzeUZPWXJyRWNERDVJQm10cU9IQnVXZWxaRUhUbWRsSmZZb2tMZHVlaVUwVktFMGFFT01OdWtST3hmTEVmd1gzRjQxcGhEb2Z0YnlrZnlxYTgyQjg3NWZjUEptTUJQZENLOXVsWVJkaWRPdmpOc2NYUVc2dWI0RjRBYWhoV0dSaHpJdl9mVGR4bzE5VmFueEhxTHN3eQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796356825,
-  "forras": "Investing.com",
-  "temak": [
-   "Jegybank/kamat"
-  ],
-  "cim": "India raises policy rate by a surprise 50 bps as inflation risks grow",
-  "link": "https://www.investing.com/news/economy-news/india-raises-policy-rate-by-a-surprise-50-bps-as-inflation-risks-grow-5066130",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796356801,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Trump's Gaza force offers Israel an opportunity worth testing - The Jerusalem Post",
-  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wX09ldFNFNlJrekRoMDFzVzBIZ1hvNUFTLVlmOFctUWsxMFVGaGtKMncwRFNnYnY4YTBqQXNRa1JQc0NrVnZ1T1A0VjlHM1BpTlJtaXo4QQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796356800,
-  "forras": "Bloomberg",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Tycoon Dangote Set for $1.24 Billion Payout After Refinery IPO",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/tycoon-dangote-set-for-1-24-billion-payout-after-refinery-ipo",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796356680,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump’s loyal supporters keep sending him more money after brutal midterms - Politico",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX0pnM2NNZUplWTcwMkpFeExldDl2bGRpcjJGS0ZtZ0xkSFRZeW16MEtsSWRhVmQ0Mk5lU3RiMVdzcjJNeDVCY19JSTFhMjVVc0p5eW1SM3Nvbld1VEhtZE16VHZlTG83WWJGLXlfUElWVk1zZEVjOUxadU5RTUZlZzVuNF92Z2N1QWc?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796356560,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Nvidia Shares Plunge More Than 30%, Reportedly Issues Two-Year Special Stock Awards in Urgent Bid to Retain Talent - BigGo Finance",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84dVNzZTZ2dDZnTXJmQUhJdk9NdTh3T0lqc2VQSzR6S3M3XzhLeF9vc0hsV05ib291ZnpGd2VkN3dodjRmYnlQbE1ZMm5NZXVkTzB2RnhzMlBjRjAtTVBoNjdQajdGY3ZQc2VfTHFSUHRkRVh3Wmc?oc=5",
-  "surgos": true,
-  "eredeti": ""
- },
- {
-  "ido": 1796356519,
-  "forras": "Bloomberg",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Softbank Group Shares Drop After OpenAI Report Sparks AI Worry",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/softbank-group-shares-drop-after-openai-report-sparks-ai-worry",
   "surgos": false,
   "eredeti": ""
  }
