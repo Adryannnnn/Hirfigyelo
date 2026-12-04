@@ -1,5 +1,50 @@
 [
  {
+  "ido": 1796367164,
+  "forras": "Bloomberg",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "FTSE 100 Live: UK Stocks to Dodge OpenAI-Driven Tech Selloff",
+  "link": "https://www.bloomberg.com/news/live-blog/2026-12-04/ftse-100-live-pound-gilts-openai-nvidia-pmi-data-ab-foods-boe-what-s-moving-uk-markets-right-now-markets-today",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796366985,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Oracle Stock $107.69: Down 4% Overnight on OpenAI Report - FinanceFeeds",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONmhkRXMtNHczTkRsbUFVWmhOc2QwNTVUenU5X3ZLRkZmM2VhSDcxVTcwdFZDT2dlMFc4RWxpWm1JRFd2d3lQMUs2VUN3LWdhX0thWWNSY0RzT3hBS0ppampsTExjS05DdGExNDh1VlBrWExrRldfb2R3bEdJUWdRTi1pQkREeGtDRmRZR0V1cUY1MGtpRU9HUTd0NDNZQjU4MHVKUTdoZFhWc2Z4b3JmeGp0WU10YWxZeHc?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796366946,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "MU Stock $761.10: Goldman Upgrade Meets the OpenAI Report - FinanceFeeds",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZDA5NU9INktfQW11V3N2TDA0Y3prZ0ZZVERnWmJXTl9IN1o1TElpWVFBRGhuWVRFWnFXcDZiNm1UQmNaYlEtZkJCNUFnb3oydTNENXlKTDE1cXRWVmNUdEoyeldXVjdNOU9FZFJWZmpkajVRbm8xaTBZeGtOY0hGYk03UkNYUG0wVlA0M0M4T0M1blV5NVZ0Ymd6a3BKa1NqUGc?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796366881,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Global stock markets plunged collectively, with Nasdaq futures falling 2.2%, South Korean stocks reversing course to drop 4%, and spot gold declining more than 2% during the trading session. - 富途牛牛",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQemVGbTBYbV9tdkVQZnFTUGdBTldSZ3h1SC1vS0paZ3k2bDVTbThlRlVaaDhQUXZUTnlwQWtScy1ZaWRlX3FNVmh0QUlJcHUxcC1yUXhHZU1iSk1aRW9yNzE0cnNWMV9qLTl1NnNqcmZaa3R6UVR3U2FLUXlmdkstZnQtU2VHdmlPbWNkV1pQLVJ6aHFhN0Q3eGNKeHBOOGNVYU5RaG54Q3AwU09JTG16aFdYV1c?oc=5",
+  "surgos": true,
+  "eredeti": ""
+ },
+ {
   "ido": 1796365728,
   "forras": "S&P 500 / Nasdaq (Google News)",
   "temak": [
@@ -19,6 +64,28 @@
   ],
   "cim": "Tech Selloff Drags S&P 500 Futures Lower as Wall Street Awaits November Jobs Report, Weighs Huang Fallout - BigGo Finance",
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aaWp6MkdLRkNCdHNhc08ySG9NN1lXeGRteWJuNTdpSTlpZU53dEQzVW5oUkZoaWZiSklmS2RBUU5VVkZGQXNSTWkyQUFNN3NpY3cxM1VnRE1YNXhfSWlzempDSTlCVjJKbFJYVkNaTjFaM1AweUE?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796364900,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Apple (AAPL) Stock Could Be 31% Overvalued Following Encryption Push - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWThrTmRmeXVjczJ0RlplemJVMUpzZUxMR0FLcnFjT28zbWNNRmd4SjFoWGtvYmZaUHdzamp6bmhsOUJQV2t2R2kzQlpycmt2SThuZmt6VnU1a2FKMlE5S0t1MHBhcDBQWG9nNmY4cTVhd0NNTFBCTEhjRThuZzM3N2RvbVBCOHVMdXlUcWVBd3gzMms1?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796364723,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump's Bizarre Museum Detour Goes Viral, Internet EXPLODES With Savage 'Brain Cells Gave Up' Roast - The Times of India",
+  "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNLXZieUllQTQzeFVJSTcwa3VzUER0bXUwaXA1OXhxNFV6SUE2ZE5TQ3l1bUpMZTBqYnlyT3lBRTl1OW1Dc1FpdUFSZEQ2NVk3YnlJbGJrMEJ6M21uQkVWQ1QzYTlwamhyVDREakNIVGY2Y3hTSGMxRWZoTWxiSWFodXZSa3NVSm5hbWhlZFJmQngyWk1VNGJYelMxT2FWREZMYXUxWTdNbHlHTzU1cGs1NE5iZy0tV2ZHSUd2UExaNUE5V1k3UkRpa2J2UHVkYXZFZ2VEZldiQl9Yb1lVU0c0VEZPNG5uMEFHRTgzQW5yTzgxaEE2WlJkQi1yZzdudmNPV3p3LU05MNIBjAJBVV95cUxNMGVjZExKbm4tUEVpVzg4Z2Z5LWpuc1FZMEFGU1gzckVyc0c3ZnZQNlFsTEVqOEppVS0xaTRpTU81bGtkUEZ2UnA0MWlGbTE3RmNNMl83UVFnLXdZd2dXQ3dfMHZydUJmSjg2WFVNWlZ5M2xHZFppc3BaRVFhSGh1QWFqZkVGLWlnLVl4UUppcVJBM3BBZmowZ3ZTb1BUYWc0aUhkYUk1LUZ4YXAwR1BHaG1xcTBEY2lQRXdaUmU5ZWkybVhvV1RxUVhUVFl0TlpUckhHNm5zS0JlZUV1R2p5MTVEVW9sVnMxOWtnbWR6WTI0bkxqeDlZZGxSNXhiLVhoUGV0UFRMLVI1VEQ2?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -225,6 +292,17 @@
   ],
   "cim": "Asian Shares Fall After US Stocks Zigzag, While Bitcoin Tumbles Past a 2-Year Low - U.S. News & World Report",
   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOamFyMDFUSUhXQWlYYXhLUFI4aVFDNFJSNEtweHYxQVNGYkpmR3gzbU9NMkw1M1ZvZlp4N05iTF8zZjdkN1A2emR3cUZxSUJ6cUJIeGtFUk5WeXdDeV9sQnpNNGZfcElLWk1mdU9DLTU1RVBVMFctTjJxUktiam12RFlmREhlSld2dk9QVWt2eXRiMXkwSlYwcVNycUJXSjdETl9Xam9EWE03dy1WRGRSZERJZU5oc2h6RmVud0JfMVZQX2NHS3NZSUhUdUswRjZTMkU0?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796362556,
+  "forras": "Investing.com",
+  "temak": [
+   "Jegybank/kamat"
+  ],
+  "cim": "Thailand CPI inflation cools in Nov but stays above c.bank target",
+  "link": "https://www.investing.com/news/economic-indicators/thailand-cpi-inflation-cools-in-nov-but-stays-above-cbank-target-5066252",
   "surgos": false,
   "eredeti": ""
  },
@@ -822,86 +900,6 @@
   ],
   "cim": "Softbank Group Shares Drop After OpenAI Report Sparks AI Worry",
   "link": "https://www.bloomberg.com/news/articles/2026-12-04/softbank-group-shares-drop-after-openai-report-sparks-ai-worry",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796356160,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump signs BAAJA energy permitting reform bill to speed construction - digitimes",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcF9WVWhPNUI3bWU5MEZwU2RKcmZ0czJ5ZF9laTBXUVpHczEyZ1I5aU9pMC1ZUm5CVHdfRTY2YS1ObDJtSWZ0d3pMblN4QkVGMDByVndPR2R6VTYxaDQ0YTdmbGZMUW1FNEJkbmw3Qm5TN0pvdVJpci14WXdzbzlmeFBKaS1tR0pTWFM4cXNpVzQ0MFpMalBSZTJn?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796355741,
-  "forras": "Investing.com",
-  "temak": [
-   "Jegybank/kamat"
-  ],
-  "cim": "India central bank surprises with outsized 50-basis-point hike as inflation risks grow",
-  "link": "https://www.investing.com/news/economy-news/india-central-bank-surprises-with-outsized-50basispoint-hike-as-inflation-risks-grow-5066118",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796355521,
-  "forras": "Bloomberg",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Copper Falls as Wider Market Selloff Ends Bright Start to Month",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/copper-falls-as-wider-market-selloff-ends-bright-start-to-month",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796355480,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Highway Holdings Limited Announces Special Meeting of Shareholders - Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMl9aanFKVjBPWTFwSjN5a0wyNy1UemlOa0NEbmZGV3B2SlNISXpjeTltWmRndTNCWnNWRVY3SVRTQm91ZlNrb3NFZjA3NnpuWGRieVNuNXVBY1Zua21vN1o5UU9uRzByR2Q4Qm1ET0tNNi1iX3llSkdQVHBkdDZsS0xya0haSkgtckRPeTVuT21oTDk0RWl4TGZQSQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796355480,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Lifeward Ltd. Adopts Exempt Compensation Policy Following Shareholder Vote - Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMzhkM2VmUUE4MHpxdHMwaDNTenEwb2NLd2xtYWlhdWJRc2ZHRjVtek55ZDJneXJ6WmlRZVlhRVV4cVhNNDZIUGN2SEJIS21kWExBU3JBbzREbDlqbzJTX0VXTVc5SDY2Y2NiR3F4R3dBZzVYXzVfVkg0QzVqdE5wU3VqQlkwaDdHeTExY1pEVmFBcXQzU3RLaGltdGpSOEZOdDR1SHd0UG8?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796355478,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump",
-   "Blue chip"
-  ],
-  "cim": "Fact Check: Did Jensen Huang reveal Trump administration pushed Nvidia to sell chips to China? - MEAWW News",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHBzSlU1WHRDOW1RRUpzTmY4VmdBNUxPdVVPNXl3bnVxSkVIRHZZdHREeVFqd1dYQ3JCN1M1OGI3UjVwZzg2akRqTjNCUXVQRzl5c3Uwa04yMEpObFpLT0pxcVZybXRVajBOcWdncDRZeEFaTmk5WXI4SDZ4Sm1JS3dOWjdPd0JDU1NoWkZtbkhwOE1YNFRsSUVLRE9tcF8tOEZrOWdYTWxXZnhjX2JXZTIxcmtwdw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796354880,
-  "forras": "Wall Street Journal",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "Asian Stocks Fall as Investors Weigh Nvidia Testimony - WSJ",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNWNObzZJMTluRTBqM0hueUNScWRfaWxxY2VTeWhvWFNGcTJ6NEZEN25Qc2Vvd0x1S012QXBwM3liaENEWnd0VEhKal9NUGxjWlUwTHVuQUVtZWlRQ0E4OVB0Rk8wS2VFcFY1dUczOW9sMXNEY25oZHZLZXIySDNZV05jZUtzOE54eFpIWU16cmVaTl9fQ19ENWdCSENuUQ?oc=5",
   "surgos": false,
   "eredeti": ""
  }
