@@ -1,5 +1,63 @@
 [
  {
+  "ido": 1796371440,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Jegybank/kamat"
+  ],
+  "cim": "Wekerle Plusz: lépett a kormány, csökkennek a közjegyzői díjak",
+  "link": "https://www.portfolio.hu/bank/20261204/wekerle-plusz-lepett-a-kormany-csokkennek-a-kozjegyzoi-dijak-881264",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796371425,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Világgazdaság"
+  ],
+  "cim": "Nasdaq futures slide 2.6% on OpenAI funding questions; nonfarm payrolls awaited - Investing.com Australia",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSzFCS3lnWWxEYjg1SUktd0IwVGFZY2pfcnRzV3ZSeVMyRFBfaDl5bWZGSnBMMUdtc2R0UmhuMTJMakxfV2Z6SmU3R0lQU0htcHluZzE0MktYeEtmTTktN1hGdi1VWTZQSEw2SDZUaDZCZTZRajhjVGhtRGU2ZWo1N3hwQ0o4VXZBMUlpTXkwWFpVTUhoejR0ZGpROEdNcmU0a28xX1Q2VTdNeTVPZl9nNXlEWmk3S2drVTZQZ2k2M1BmaWdnLTZPaw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796371200,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Forex",
+   "Világgazdaság"
+  ],
+  "cim": "Megjött a bejelentés: így változik a benzin és a dízel ára!",
+  "link": "https://www.portfolio.hu/uzlet/20261204/megjott-a-bejelentes-igy-valtozik-a-benzin-es-a-dizel-ara-881262",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796371080,
+  "forras": "Wall Street Journal",
+  "temak": [
+   "Kripto"
+  ],
+  "cim": "Bitcoin Falls on Mounting Encryption Security Concerns - WSJ",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmhpcjRTVHdwRlJyLVNLaHR6M0JaZlpMSUxCWVRuZUh3Slp3X1hXR1owbDRzRWtfUGNDQjk4Ty0yZEx6MkVCTUFFMG5IdnlPbFNxbHRkS0kwZFlEemYxQmR4d3JSQ3Z1WEFBQ1M4MXlJQUxOS0REM3ZNeWx6c3JydXlENzEtNVVYbm9tRGplRF9xV0VmMzkwN0RZWDlCam9sMHRSSA?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796370905,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "China moves American scholar to criminal detention as family appeals to Trump - TAG24 NEWS USA INC",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWS0yeVdYYzF3S0tSNllMblVCVmlyeFI2REpFbHdWamtpeHpzOVkzNHBoZUduUTBaRk83SFNrbmx3NHlkLTNKNV9wRUxFdVctSzlrU2k1YzBNZkFEWk5sY0hnUHFjbEEteENfemZfRU1UbmROREpoV1B0MGZwQ3k5bE1NQkcyeHE4bXVibnV4QzR6VVNaN0ppWnE4SVh1VEdtQkJiU2RvY3dRVExRSl9sTnVpVWhIVFhwNHR2WGpVeUxYZ2lLdlRN0gHMAUFVX3lxTE5qUUFKOWdZa1p2VkdLVGNiOUJxNFVBbnd4M0FqSHd3cTZqZXd1UDE3anUzU25tRFhZQUZtaXFndlpoaE9DWG5iUGRHWnVLNUt1MDZEdlV6dVFDWUpYTU82NUN1SW1FRFBISHN5SmhsUEx6cGE5Ym1nZ1dTZmZYMVZ0SmkwVTVONHJYU1NYQ0JPV25vN0xPc3F4THVDbFk5Y1lfM0d2SkZ6ZDFyMEIxS3hMem0wS25EbUVWV3R6RVJFZDEtb1lfNy0tajRJTg?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796370900,
   "forras": "Portfolio.hu",
   "temak": [
@@ -75,6 +133,29 @@
   ],
   "cim": "Huang’s Knowledge of Chip Diversion Concerning",
   "link": "https://www.bloomberg.com/news/videos/2026-12-04/huang-s-knowledge-of-chip-diversion-concerning-video",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796370297,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "Nasdaq futures slide on report OpenAI to miss internal revenue targets - CNBC",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdHQ0dHY0NjlrUlVUYUk0RDBuYUE5VmdoNHVVRWd3eGY5YWdYYUZTdXFFeE12YjVjcS16YmtzZUhnM3JsZ3hmWVNSMEk5LUJST21zY1pxTTlVam9oeEkyeFpGWV8xeU5TQm45T0kwdzlCUDBZb0tidGRlcVl4cVVfNFdMZ1h1ZEpsUU5PajNxRVh6OE02NElkYnYzRVB6QlhzWkV1THFQSkh4REV4dXBpdDJOdw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796370287,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "WSJ: OpenAI Misses Revenue Forecast by 20% - ForkLog",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pUTEwbW1KY09IZWNVZFVPM1JGYXozdDF4OV9vNjlFS3RERGtjMHFKNnRsSHo4SndzblFBNHk2aVBaLW1waU9EY19sT3QtdmZQcHB5Z2puUHo2TkFURmVxemNMVWE4aUhZSEd4YzZjY1JPUQ?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -829,84 +910,6 @@
   ],
   "cim": "Trump cozied with Huang as China reportedly used chips to help Iran target Americans - Yahoo",
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ0JhOVpLQW9KS1BzSHZtNXlvSk1aMU5zdzB0U09UX3QzX0lDTVJpVjIwYm94eTZ0UHJueFRNaXZzU3hET2NwYmxUVU1ZSkczZnVtVFUtZ3Z6M3B0a05ZNTg1N25pZTJvRmpuUi1jNVI1UDJxdzJrWk9qSkhRQ3FQeEpTbWJIMmVBZzg5WA?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796361718,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "SoftBank erases a 15% gain and falls after OpenAI revenue report - MLQ.ai",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLVpFVmR3Z3pIbUlhVTY3NmtqRXc4N2h0Y21vazg5NnlEQTltQlozc1BOYzQ3bG45VmxMaHZWTWZRMlc4SXZhbk9acFh1ZTN5TkxqYTcyRjh3bjd3VW5MbE5LM2xoQ3dPUU0xVURVbmRiV0hrTlZRcW9TR3ZMZWV2ckg2UVd1R25WUUYtOA?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796361480,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "BlueFlare, Inc. Receives Nasdaq Staff Delisting Determination - Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ1NDaHhLdEF2UUZiYkJoZFlsTkpEdXNSc3JDanJNT3VjRUtpVlRKeFRxczk4MVVGU0IxZldFcFhRcW5LY0dvUENCRzFBNFRibG1sd3BuLXI3ZEZ3OEdpZDRTUHNIOUJ2d3RYZVpiTWpBeVc0WHZ5NHd1UWtXNW0wN29qdmZiU0RucThkbzZ2Zlc2dXBvbnc?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796361480,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Templeton Dragon Fund, Inc. Amends and Restates By-Laws - Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX3IxbDYycHVhSm52ZW5UZmhneC1WTlV4Qk02Slh2dzZrX2VoWVhQVFlsY2l5cGVPMEJtRDY4QXUxQ0NBLTZtNmRMRFhnRG5YSDRIeVVLNWhudTR1bW1wV3FMYk81QUdTZTJYNlc0YVNPNDZCQUJwb3Z2cm9oOWY4LXQ3VGFoRlM2cFE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796361439,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Trump touts '80 Star Letter' as military leaders press Congress for funding - Fox News",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QN0xMSlVKQ1VsbHNaMkVhck13d3NvMndTc1RSbjBCWGJSdkZIaENrRmRZaWJDOE45QzRvV3pfYXBxd00zNnhxOWNGODd4U0xNRjNFZHl3?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796360914,
-  "forras": "Trump – beszéd (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines - WRAL",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPd0lyWEYtc1ZfcnREUVkxRmVyUmtKT1ZiWkxsSXdnWE0tNmJSSk5McE9ZWVpneHdXeWtaQloteHZTVG1IV2lnTnhiZkM4TlBEcmZRNERBOGx2WUplSjBqYlJoMnJoVkMxemJLX04tbTJzek5IRGdSbzBEbjg2QmxVTXQ4ei1ZeGQ3UWFYWlRvaUM3UWJDczhzbGhYSzM5SU0xNkluczdZYm1MLWE0b05IaU1meFhlOFJNaXo0LUdHbTlXYmczLXdXamZmUmF0V0k?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796360785,
-  "forras": "Investing.com",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Factbox-Wall Street gears up for 23/5 trading: What investors need to know",
-  "link": "https://www.investing.com/news/stock-market-news/factboxwall-street-gears-up-for-235-trading-what-investors-need-to-know-5066220",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796360776,
-  "forras": "Bloomberg",
-  "temak": [
-   "Jegybank/kamat"
-  ],
-  "cim": "Indian Bonds Drop as RBI Surprises With 50-Basis-Point Rate Hike",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/indian-bonds-drop-as-rbi-surprises-with-50-basis-point-rate-hike",
   "surgos": false,
   "eredeti": ""
  }
