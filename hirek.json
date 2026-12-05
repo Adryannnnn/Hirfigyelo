@@ -1,5 +1,28 @@
 [
  {
+  "ido": 1796461680,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Forex",
+   "Világgazdaság"
+  ],
+  "cim": "Itt a bejelentés: így változik ma a benzin és a gázolaj ára",
+  "link": "https://www.portfolio.hu/uzlet/20261205/itt-a-bejelentes-igy-valtozik-ma-a-benzin-es-a-gazolaj-ara-881592",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796461670,
+  "forras": "Wall Street Journal",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Treasury, Eurozone Bond Yields Rise - WSJ",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOby1pbWxYT3lPeVBsNGVsUFNBVFNxWURxZWxKOVduVEpPODdES1pDdkhxU1F4ZHdidlpEVnBfSC1pbk5TNTBDMnkzMTg3VTY0Q093S2JmYkpncFNhYURzbkZoWHdmdEhkcWktYi1HVFhkNVFUNEY3VEJiMm05SFRsLXNwRXdjQlhuV1lVaVlOWHRLTG5pdEpvOVQwWFhLQ0p1eVViakFIMm9xZlpx?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796460449,
   "forras": "Trump – beszéd (magyarul)",
   "temak": [
@@ -46,6 +69,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796458963,
+  "forras": "Bloomberg",
+  "temak": [
+   "Világgazdaság"
+  ],
+  "cim": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796458800,
   "forras": "Portfolio.hu",
   "temak": [
@@ -66,6 +100,17 @@
   "cim": "Nvidia Stock Plunges 7% After SEC Filing Delay Exposes Internal Control Failures: What Went Wrong? - Coinpedia",
   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTDhLTTBkc2VTcVVrdUpyQVJ1NEVhWF9zb0RMZ1dDcmIwV0FmbTI2djBiSDJJQkhnVEVzNmtSaEZyd3pUUGNiTmRMNGtSa2d3bjFpdmFnUWcwamw4UWhEYnd0N1lsQ0lGQjRaYTY5RzBCT2NHRXl6LWJqaDNaY0pPVlB6NVF1akNWcVhsVWZjVllvQlpnZ1Radk1OQm5XTEthRHM2dGtZVE84U0d6VWlMTC1nY21uZ2FxUjFra25jOXZ5aUpqSjNRd1ljdk1hMWlqRmhUWHhfc9IB1wFBVV95cUxNTDhLTTBkc2VTcVVrdUpyQVJ1NEVhWF9zb0RMZ1dDcmIwV0FmbTI2djBiSDJJQkhnVEVzNmtSaEZyd3pUUGNiTmRMNGtSa2d3bjFpdmFnUWcwamw4UWhEYnd0N1lsQ0lGQjRaYTY5RzBCT2NHRXl6LWJqaDNaY0pPVlB6NVF1akNWcVhsVWZjVllvQlpnZ1Radk1OQm5XTEthRHM2dGtZVE84U0d6VWlMTC1nY21uZ2FxUjFra25jOXZ5aUpqSjNRd1ljdk1hMWlqRmhUWHhfcw?oc=5",
   "surgos": true,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796457666,
+  "forras": "Investing.com",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Visa officer Paul D. Fabara sells $2.9M in company stock",
+  "link": "https://www.investing.com/news/insider-trading-news/visa-officer-paul-d-fabara-sells-29m-in-company-stock-93CH-5068733",
+  "surgos": false,
   "eredeti": ""
  },
  {
@@ -123,6 +168,17 @@
   ],
   "cim": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
   "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796456754,
+  "forras": "Investing.com",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Visa president Rajat Taneja sells $8.18M in company stock",
+  "link": "https://www.investing.com/news/insider-trading-news/visa-president-rajat-taneja-sells-818m-in-company-stock-93CH-5068720",
   "surgos": false,
   "eredeti": ""
  },
@@ -350,6 +406,18 @@
   "eredeti": ""
  },
  {
+  "ido": 1796452620,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "TSMC, Trump report inconsistent investment figures in Arizona fab - Taiwan News",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13dTg4NjhCb1hPMkE3ZGc5Tmhhc3cwQnE5TDFFYzIyNzJQMDVkVjhDTUJsOUR4WVJLTEp4YVpWUXpIdEhLc3FtY0VZY2RfUFlfV2ZOeEFFV3U?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796452502,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -368,6 +436,19 @@
   ],
   "cim": "US: Trump appoints UN ambassador Mike Waltz as press secretary - DW.com",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWjkwWlJzSEI4S2l3V25HRHpJbXFkZVcyYmRua2JJekVFV3F6ZlZYMlRWNVJrdFdaUXcyZXV4dGxMS2tvZk96TGpaSkFKWVRsa0k1eWlfeUtkZWNRX0VXaU5YaFFSVGU1T2dDemlIQV9uUlk2akVIUW02UUllVG5NcjNQeUl6cHRYb3NPa0piWjZGazA0OU90YU1n0gGaAUFVX3lxTE5CUEJPVTZJeXRLWkhQZHhVWU52R1BCY01QcTJJLWdjdGNxbjg2Z21DRl9oSUNZZEJGbHVFSTltZ0tRUTRMVTdtMDh6YjdVajVlSkM4SllNaTVzb2xWYjFDRE9iV3JEWDVRQldmdlA4MnNzS2lqbHJlMFZKTEliRTB6ckc1MnNEMThhZzM5cHF5SDdRUWdWVDN6YWc?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796451999,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump",
+   "Blue chip"
+  ],
+  "cim": "Huang told the House Trump first wanted 50% of Nvidia's China chip sales - MLQ.ai",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZmVmOU1OdVhyTFpLS213UXNYZkRlb2ZBT3JTS1pLaS1WZUYtQ1UyNnBwNnRiZkdPQmUwNlhEMENlNnhrN19CNWtfeGFaZEZvalZwR01RZUprNk5UM0psSWtoRHZENHk1SkFCeVc0TGlQaFZnTVNhc0pGVEtDY2RNUTBRUlVEcnhDb3d3bUFOdDQ2c0lKU3c?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -701,6 +782,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796446381,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "ASML Dec 2026 1312.500 call (ASML261211C01312500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DYXQtbUh2TUdrVDQ1MS1QdW9GSV9LZE0zNUc5ZmhTZU4yS1lxUFB1S1o4cUdIdmlzVW5JZlBzQXpHaUZJZkRZOXZvRFFQcS1Ia3Fya0FYa3daOURWZkh2OVJia2pSdw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796446305,
   "forras": "Trump – döntések (Google News)",
   "temak": [
@@ -809,97 +901,6 @@
   ],
   "cim": "Nvidia CEO Grilled Over China Ties and Trump Links - اسلام تايمز",
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSTNzVnlxMENGOVBySmg2N1Mxa21KdnczWGEwRnlxZHJRa2REbDUtQWw2ZU5zNW1FSmV0ZzJ5a3p1VEJEUVBJOWgyNHRnR0tLUlV4cFlWRDUzcFM2S1hFemZvbWpfUFNPU0pCMWcwZkl1UUFUNmdyeWstTUY4QlUzREJCSXBhZllLQlpkU2xJZnIzdjVnNWJyNg?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796445682,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "ASML Jul 2027 680.000 put (ASML270716P00680000) stock price, news, quote and history - Yahoo Finance UK",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1TW9ZUnRsRzU2NUZZa05RNHBOWDJMeGFqbENCVmdzc285MExWRmNzVXFsV3pZM3A5clNvRWlIY28tbjdzX19sYzIwajN4akNFd2FzR1RWUUxfVUM0RkZrWDVtdmxxUQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796445675,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump issues posthumous pardon to jazz legend Billie Holiday over 1947 drug conviction - Malay Mail",
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObmtXd2JiRjQtZzQ0T3BIOEJCYS1kZzE0R0dTTUY0S3Nab2ZvZ1FxdG02RWhNUDZ0aGhfT3NXbHBmdnV3QVpjOXY3LUVRQ1NQT1BIN2tDZWwxR2tiTlQ1OXNpRTR2akFuT3BkRDRLdXMyR0ZIUndId2xveEtheU9UMUZENU9PLVZXMGg0QTlFOEJNcEI5ekwzVGpJa2Zpa2NRTmJ6RnJDLW43cXNsazIyVDZTN0s3Wk5MZFFDTDFnMDhhS3NyX1dfQ0dhMDZPbmcwSk15NTVuRGV2RDjSAeABQVVfeXFMTUFlMnRtNmZYMHZqckYyTU1BWjVia2pzN1dCaENpRWpDSU9vcDM4dmZmNmkwMF9KS3FoOWpwZ0hKUF9zaWI0S1VNZjJxbE9zX1Z4cUJwREhUcXdNNFc0eEc1Z0JCaDlPUnRNb05aYng0X3NfTjIwTmJ5a3N3ZXZ6OWxsV0NQdTFBNVJ1TmxxNkVkLVNWSElkSHdSYjRkOWxlU1E0eDJpaDFqbFY1cEVMbUt6R1pQRUZNT0VESTB2VjZPTGR2TjVwVjdnU0ZYZjNDOEpGZVBlY1FwSzEyRkw1eTU?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796445563,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "ASML Dec 2026 1550.000 put (ASML261204P01550000) interactive stock chart - Yahoo Finance UK",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xNkF0N2dZLTZGRWk1NldIQmdkUjZER1VveXNfb21KN0JnWTJ3Y011WFlWR19IeWplcFRWSTJpWDJRaVFqR0FtUk9lWVRuenFVQklsaklWTE5LaHVCczE3SjJWTXRhYzRBWUs4Y0t3?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796445466,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump appoints Michael Waltz as White House press secretary - Reuters",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPampjQmRXWk5ScnphblpmNGgzNURzRm1aR09MZVRmUTQtakFBNFRXblRROTdjZjUwdktjNFlBSG9zRXdfTkR0dkVhaE5MNkV2ellwQU5kOTAxbTlUd01WUVJRNEpLSU5CNlMwV19mQkI2VUhNY0ZWUXRsWnBZd0dfUlE1aGQxeGF2QUFmU000RWViWXh2ZlVldXVoYnlBbDNKV0NN?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796445461,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "ASML Dec 2026 1115.000 call (ASML261211C01115000) interactive stock chart - Yahoo Finance UK",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wUm9QcUE2YzZCN0F4UXlVaXNxRFkwd1hCWWhXRWIzeXpxQmRZMTE3M3B6NlJNSXNoTGczSW1Vd1l6ZHlnTy14ZWxXYk9IVTgzQjFpRzd4OHFaVWZxd3BtQnpkaGQ2VDVDejV0anJ3?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796445460,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump",
-   "Világgazdaság"
-  ],
-  "cim": "Trump repeats claim tariff threat stopped India-Pakistan conflict - The New Indian Express",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM3Y3MTNTNmNqTGFoT3ZiMHpqZlNzeDZSRDZUQi05b1d4b05JYTlnTE5oY002Smw1NXZ6QW5ZRHJaSXljcDd2WWFUYkRDZHRkUFMzem9waWpHTmkzTk85aWhId3E3TURxVExtYjd1bzh3aGJDZUk0Wm5Vbm5pNkcyb05BTUFMU3dIQ1ozLTliMzhUQ3pHamt1ejhzUG5FT2dfUndicGtNR3BTeThwSHd3eVZjdTZVN0HSAcQBQVVfeXFMTUVUcWUzQTNfT3prbHh5czZrOTFSWWFIQnUxVnJvc2s0a0JYVDFFSkxGS2dGMU9Sa2FvYTJUVDJFcWtqR2VwWWppejNaUnhUUFBZQXVXT0JQU0xSSUVsYkdlMjhoY2lIeHlxVkNodXFOdlhpYmM1Zmw2NmJOVUZKRWNvTW5JeEJfYlIwb3ppTlFENWlRN0VMc0hlYnJsVDZzMVBvWENUZ3ZKSnZuOHQtc2xxVXFzMGJIVlgxeGVTUU5tZmZHNg?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796445457,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Trump pushes for approval of US$1.5 trillion defence budget to counter China, other nations - South China Morning Post",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOHEyM2pDVXd3ZGIyb0NHenNhWDVpWVVmZllUQmZwN3ZxUXR4aElYQzlaSE0tWmswN3laWFBPTmhDWS1iS1RET1ZuVHFfbEFOTEZtU3dHRTM4dHY3SlA4LVd3RGNCVHA1b0ZQTTN6MjFzQzNTMDNoN2JBRVFiZGkyU0tIck9WN0pmVmlheEhfQ2I0OE1OUXV6SUQyOGZzT2N1TS1OQWZTVnh2UGxfOE1fakdYQ1RxS1ZpVVRSQlFCU1dSSEF3aHJ1dml1Umc?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796445457,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Trump pushes for approval of US$1.5 trillion defence budget to counter China - South China Morning Post",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOHEyM2pDVXd3ZGIyb0NHenNhWDVpWVVmZllUQmZwN3ZxUXR4aElYQzlaSE0tWmswN3laWFBPTmhDWS1iS1RET1ZuVHFfbEFOTEZtU3dHRTM4dHY3SlA4LVd3RGNCVHA1b0ZQTTN6MjFzQzNTMDNoN2JBRVFiZGkyU0tIck9WN0pmVmlheEhfQ2I0OE1OUXV6SUQyOGZzT2N1TS1OQWZTVnh2UGxfOE1fakdYQ1RxS1ZpVVRSQlFCU1dSSEF3aHJ1dml1UmfSAcwBQVVfeXFMTmhMNld2X0paa1FKWS13TElsN0tGZkFCQjM3TUhZLXdGSUJzTEdmWXB0VF8xeXg0bFhYSGV2LThyLUJDMGNQa2xCWGR3QWIwR2QxcDI2c0JzdnJRMG10QV9TXzZZOExBX2c0V3RkZmxqZVl3bVBpeW0tcUMxcWgyaGJEdmVYRUdrUTlydmhrQXdWVnJCaXZWWHlPYVdLM2FZNHFIbHZJSjRuc3JGLVRwS19ST1F2eHpoOWtIWS1SVGl6SThyc0JYSU1NR1VJ?oc=5",
   "surgos": false,
   "eredeti": ""
  }
