@@ -1,5 +1,28 @@
 [
  {
+  "ido": 1796460000,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Donald Trump bejelentette a Fehér Ház új szóvivőjét",
+  "link": "https://www.portfolio.hu/global/20261205/donald-trump-bejelentette-a-feher-haz-uj-szovivojet-881588",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796459880,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Trump",
+   "Kripto"
+  ],
+  "cim": "Margin callt kapott Trump kedvenc közösségi oldala a kriptopiaci összeomlás miatt",
+  "link": "https://www.portfolio.hu/uzlet/20261205/margin-callt-kapott-trump-kedvenc-kozossegi-oldala-a-kriptopiaci-osszeomlas-miatt-881586",
+  "surgos": true,
+  "eredeti": ""
+ },
+ {
   "ido": 1796458800,
   "forras": "Portfolio.hu",
   "temak": [
@@ -348,6 +371,30 @@
   "eredeti": ""
  },
  {
+  "ido": 1796451521,
+  "forras": "Trump – beszéd (Google News)",
+  "temak": [
+   "Trump",
+   "Kripto"
+  ],
+  "cim": "Trump Media-Linked Wallet Moves More Than 1,000 Bitcoin - The Defiant",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMldoWl9oSmhuSnRqQlQ4bmRCRkdtNElHRVlEcHIwc1VGXzBZNFU5c2J6aXE5ZUl3X3FsdzJCOG9uNHpXSlJHUFEzNm9DVGh4bVBMV3JWeEVxeF84dGxqd3hxcGc1akdQM1dPNmtqMDd4ZDRLZW82TEZKaVU0ODBwSy0zdFM4ZEdKSkp4NFYxNlc0SHZJVXg5LV91c1JtMzlUYTRuMVFOQ3M?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796451370,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Trump names UN envoy Mike Waltz as next White House press secretary - The Times of Israel",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObW5Rak50QXh6M2E4dWFfYS1kSDJZQ254SzljeXlQVlNxYjI4UzhaRVJTUW9IcTNOZDVLX2dNRTdtc2lOTG9JdFNJTVgxUUROd0d2b3lNYVB5S1VoU1RGM2ZxM0pLaFJwTlE5dFdXR2VFa3I3Qm1VTzZyM2RNdzRuY3dTY3NnQkhaRjIyMzVfWHZHNHl2dWctRlhZZ25GWElDMEV1aNIBpAFBVV95cUxObW5Rak50QXh6M2E4dWFfYS1kSDJZQ254SzljeXlQVlNxYjI4UzhaRVJTUW9IcTNOZDVLX2dNRTdtc2lOTG9JdFNJTVgxUUROd0d2b3lNYVB5S1VoU1RGM2ZxM0pLaFJwTlE5dFdXR2VFa3I3Qm1VTzZyM2RNdzRuY3dTY3NnQkhaRjIyMzVfWHZHNHl2dWctRlhZZ25GWElDMEV1aA?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796451365,
   "forras": "Trump – háború (Google News)",
   "temak": [
@@ -394,6 +441,17 @@
   "cim": "Nvidia stock plunge triggers NASDAQ fall amid AI sector concerns - Crypto Briefing",
   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdXBXck1NTmJObnJVRUVuUnNUSWZGc3l2TjhhZGdwamx6MEdxUUR4WUVFUFRObVlpa1hZcmpEbWliVjd3Wi1rMzlFN0NBdk85TFVYbDRtQU5sd2FJam5qUXo3b0VFWFRiUzY0MjhKMmYyZkZEbC1zUHVjdU1raDJQUFRiR3VIX19jaUJUeG9HQi1yVFVVTkFN?oc=5",
   "surgos": true,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796450407,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "ASML Dec 2026 1425.000 call (ASML261211C01425000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54a1Bna09iOWtnb1RRd1lhMzJ4NjRyeWRDT0pIbkgzbXdIQms1S29sX2J0enUzblI3U3FfbmMxZnFJVG4zMHo4UmRNN2F3N1NaM0tON1JDeXgxTzYxbUJKandhUGdndw?oc=5",
+  "surgos": false,
   "eredeti": ""
  },
  {
@@ -841,64 +899,6 @@
   ],
   "cim": "Trump picks UN Ambassador Mike Waltz as press secretary - WBAL-TV",
   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMWkZMZ0dDQmZ1TEVSVGd2N0xCRXpjQWJ6N0x1VkVnbUlTS1NBNTF6d3ZhOTN3ZTFPNzY1eDFCbWU0bVRQWHVqR1llSzk4ZFV1amtKdEhYR3A2VkoxS2xzTUdHU2lyVTVDN3J1T0ZQV1ZPOWZIOXpsQkRfUEM?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796445300,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary - WXII",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2VzRWR2I1MWtrR2tpNHRBTzRBQlR4YmU2X0kzRGQ0SkE3MVhOTkJycjBWaG1ON0x6cE1EV3NZbm9QQ0NBb2h5LU90d1RGVHc2MEU0SExoS2J4Q3V6NEZkQTlOemJoSG0yalg2eUVOd214STdiM3BrTFotekg?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796445187,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump names US Ambassador to the UN, Mike Waltz, as next White House press secretary - The Jerusalem Post",
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NRm92LTI1V29jZ3pvbGQ5ZFp4b3plaEx1TjZZTC1qaHk0OU1OejR4aTQ0Z19vbHZuYlFtcnNSQnBFeXcxYS1RSHdIaFhoOUxJRjBxLUNlZVdPV3JpRVJ2TllMUXU?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796445101,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Trump Announces $1.5 Trillion Defense Budget, Blasts Iran, and Claims U.S. Industrial Revival at Reagan Forum - Forth.News",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5akFmd3ozdW9KcDJxQUVFWDYwYU9RZWp1YlNTUEV6RnZ3Q0FfaFZnMkNxMURROUMxX0JjV3RVOUJOMGZMRkhpUUJWSjhmRmExRXh3b3l4VFNDMW4wUmo0bnBR?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796445048,
-  "forras": "Investing.com",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump appoints UN ambassador Mike Waltz as White House press secretary",
-  "link": "https://www.investing.com/news/economy-news/trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary-5068610",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796444820,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump",
-   "Blue chip"
-  ],
-  "cim": "Huang Says Trump Asked for 50% of Nvidia China Chip Sales - The Information",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWWxMNGx6ZUpoU1RJVjFGbVBQWFY3dVY1N2o4ME9oLWlQVUhQTlNfeWxkd2lYbGs0dkIxTkZSUHpRYlg2T2JIOFhrWTlDUnFObUFKYXZreEpENjFBVlZpbXpYSDRTUzBQYUJJZkxiNkQ3emxXVlgxZUc0MnNCRmpPRFZYZXY0UF9ZUzVrQzNBR2pvdWFl?oc=5",
   "surgos": false,
   "eredeti": ""
  }
