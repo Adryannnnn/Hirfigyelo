@@ -1,5 +1,39 @@
 [
  {
+  "ido": 1796448178,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "'I Was Wrong': Gene Munster Surprised by Nvidia's Stock Rout After Huang's Hearing, Warns OpenAI Revenue - Benzinga",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSGxWbG9HZjhiaHpibXlhb3g4Y2RqdGg4SUxGV3NFdE9jcTQ0a2ZWZ291cUNvREhoYUhCT0cxVGVEQWRQOG00UzJtRWdTTEVaeDFaR1d6Z0RCdW8tUkdOVWh1VXhpUUhLb0FQaDB3Ti1PcWlCSWRtYUZiMWNwR2p4RnRxbUJhNFhxaGMzcTQyZm4?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796448016,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump Announces New Press Secretary in Late Night Post - The Daily Beast",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYjk4VTN1STdUWDZlLWN5cUsyVTh5NjFOeDNKVUZnVWZVd0x2NWJQVWJxRGhldzBrWjdJTjFsbEdycFJwV21RdHpBNkhrQzhlNUF2Um1Kbk9hR3RsNHNxTFA1QXNDTXItbU9pR3ZRVm1yXzBoY2RfOTJ4bHo1WDdwTXFVVWNnb2xWRG5GRg?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796447822,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Trump's F-16 Remark Sparks Questions; Iranian Strike Or Mechanical Failure? - The Times of India",
+  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPY3ZfUkhyMkJEeU04MldMSGdjQlNRZjY0QnNIT1VnZkEyRXFpS1N2TGRkbXd0NjQ0bnFfak9peVhGWXJkXzV5VVZ2MU1zZ1JtWjZSeC1DZVNZdGFaLV8tM2txWHJ1RVNpd2JiM1pRUl90SmFLejBTRlg5UWtQUjRzakVVVnFEaDVxYzk5azI5QlluMnRENGtRRGxhaVNnZVlvcFJUWFRfX1pUQWhkQnRWYlppVmozRlM5YXlheDBRRGh0bkhobWFzWmVSQ05ZQlJTR21qZGtZVHRYaUlSNWltUy0zNnk2YmRN0gHuAUFVX3lxTE9VWDhfR1dTLXctT0J0WUJfOHRkMndxSnMtUVQyeFRFMDBWY25ZdEdTZFdNcndzWVdYRlVZVkpRN1dsNXVmdUQ2bC1tcTV2dTJnNGM0QWFRTGZRbVVvRlBVTUVfRFA2d1RBajA1STAyeE1BMnh0bjdXeFRxeWdzNUJJbm1xZEZGMlMyamZIeFhHYkx0MmdXTVJHU0xKa0V2aEQwV0VJVEJPaUdENjlxbjZlVnVKcVBMX1lLWXRXQUpkRGpoYmg1SkNkQVJiTjd4ZzFBQ2E0X01oOHE2SUxMRldMZkpZSWxIRUNWRTFNM1E?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796447080,
   "forras": "CNN",
   "temak": [
@@ -163,8 +197,42 @@
    "Trump – háború",
    "Trump"
   ],
+  "cim": "Trump pushes for approval of US$1.5 trillion defence budget to counter China, other nations - South China Morning Post",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOHEyM2pDVXd3ZGIyb0NHenNhWDVpWVVmZllUQmZwN3ZxUXR4aElYQzlaSE0tWmswN3laWFBPTmhDWS1iS1RET1ZuVHFfbEFOTEZtU3dHRTM4dHY3SlA4LVd3RGNCVHA1b0ZQTTN6MjFzQzNTMDNoN2JBRVFiZGkyU0tIck9WN0pmVmlheEhfQ2I0OE1OUXV6SUQyOGZzT2N1TS1OQWZTVnh2UGxfOE1fakdYQ1RxS1ZpVVRSQlFCU1dSSEF3aHJ1dml1Umc?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796445457,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
   "cim": "Trump pushes for approval of US$1.5 trillion defence budget to counter China - South China Morning Post",
   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOHEyM2pDVXd3ZGIyb0NHenNhWDVpWVVmZllUQmZwN3ZxUXR4aElYQzlaSE0tWmswN3laWFBPTmhDWS1iS1RET1ZuVHFfbEFOTEZtU3dHRTM4dHY3SlA4LVd3RGNCVHA1b0ZQTTN6MjFzQzNTMDNoN2JBRVFiZGkyU0tIck9WN0pmVmlheEhfQ2I0OE1OUXV6SUQyOGZzT2N1TS1OQWZTVnh2UGxfOE1fakdYQ1RxS1ZpVVRSQlFCU1dSSEF3aHJ1dml1UmfSAcwBQVVfeXFMTmhMNld2X0paa1FKWS13TElsN0tGZkFCQjM3TUhZLXdGSUJzTEdmWXB0VF8xeXg0bFhYSGV2LThyLUJDMGNQa2xCWGR3QWIwR2QxcDI2c0JzdnJRMG10QV9TXzZZOExBX2c0V3RkZmxqZVl3bVBpeW0tcUMxcWgyaGJEdmVYRUdrUTlydmhrQXdWVnJCaXZWWHlPYVdLM2FZNHFIbHZJSjRuc3JGLVRwS19ST1F2eHpoOWtIWS1SVGl6SThyc0JYSU1NR1VJ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796445300,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump picks Mike Waltz, who inadvertently added journalist to Signal chat, as press secretary - KTVF Fairbanks",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRWZDWkQ5LXp1S0NYaDlUbzlTbGp5NGM4ai1oWkhEWHJfVUxkd1FhV1cwUElmTkJtNVJTbHN1cnVBclpCMkh5bGZmaFh6Vmw5WTYzUk5lejg2cHRNN19TdjFuYU9UeHByYW1UMGlKeHBobXhqWEVsVzBheUtQak5zS2dXXzJsSXowSWM5cy0xYU9RTDJCdzU0cXdWbnIwZ3ptNk16TEtaWGlaalREczB1VThSdGZyRlRiQm1TbjRnVW13YzYyM0ZjRkd0ZDA?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796445300,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump picks UN Ambassador Mike Waltz as press secretary - KOCO",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnQ1l0V3RGQ2MyOExEVWUzNGE0RHlKeHZUNWRBRXkzSU1GdEhOc1J5cUlwRWthUzAtckFyRUxmNDI5d3JSblFIbzByWHBOVTJLN1VPTUxEWklWZzFMV3lJcFJXNWY1MFJXdnhvQnBpY2h3WUFxallqcTVB?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -319,6 +387,18 @@
   "eredeti": ""
  },
  {
+  "ido": 1796443442,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Blue chip"
+  ],
+  "cim": "BROADCOM CDR (CAD HEDGED) (AVGO.TO) Q1 FY2026 earnings call transcript - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUU9qTFUzVG9nNGlUT0JKSzNMWjlxSElDYmFTSGpQUlFtT3RIZmdzcWtoeHllM1RoNDlFNUFVczlXOExuMmxFUXRtME1tMVpQYXk1ZDAyWUhlSUREX2pWakZVT3ZxQ242bk4wdHdsS0JoSXFBRkNPU0l3a1pKZmlVeTdvTzZPcFhiNlJabjZvMmhYZjVC?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796443320,
   "forras": "Trump – döntések (Google News)",
   "temak": [
@@ -348,6 +428,17 @@
   ],
   "cim": "See Trump speak at National Defense Forum at Reagan Library - Ventura County Star",
   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcVZnQlVhU1M2Qk1YSXdPU0EtUTlaRzBYbVdQNEd1R1hrYnc0eTZndnBCeFI2U2FRMUwwcE9RU2RobFRWOWkzUy1SQk0yeS1KVlZvQ3I1NkdiSXgzNE1fV2hLMzBiaEFxT21fSC0zRjFvQjNuQmNSRG1tclp6RWxPWmJ5SkdONWd4RmNKc0dFNVVfVW91VDk0Z09xU2x2MFN6WEpvRlhkWUEyRmc1Q0FRaHNFVXh0eU5PdEZfcVVOaFdWdVhQSEdod1ota0JIZw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796443062,
+  "forras": "BBC World",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+  "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
   "surgos": false,
   "eredeti": ""
  },
@@ -405,6 +496,17 @@
   ],
   "cim": "E-mini Nasdaq-100 futures fall 2.5% as AI concerns weigh on tech. - CME Group",
   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZVQyblZqMm5FOGR4VXEzZzZVRlRYMVVtZXlMUDV3TDFwYmpCbUl6NERObUNrSEZXVEl2V1NvRXh3dXpJYXU1VEdDV0tLd3NFYmxGemRQSTJqd0o3OGhTcDdsMEJ0bkVzSFlWVFZXWktEbVVhd0ViMWRHTERId2N6TVpfS21RaExTTENEbGdlc3hDWGFJaVZxUllTajFGVGhvY25pMHBtUHBNaEJTaWx4SQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796442246,
+  "forras": "BBC World",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+  "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
   "surgos": false,
   "eredeti": ""
  },
@@ -792,114 +894,14 @@
   "eredeti": ""
  },
  {
-  "ido": 1796437848,
+  "ido": 1796437905,
   "forras": "Blue chip 2 (Google News)",
   "temak": [
    "Blue chip"
   ],
-  "cim": "ASML Dec 2026 970.000 call (ASML261211C00970000) interactive stock chart - Yahoo Finance UK",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PSktscWRETk1zanpFOGc2WnNWdjM1aHdBTlk3YWgyQU1YUDlLSHVPMWRrMkRQX2lQOXZPRmZCZU5PMm5FdFBuenhsdFJFbERoRHVyVWhTR3RMVTN0Q01UTVZJNEU1cU1iMG50Zy1n?oc=5",
+  "cim": "JPMorgan Trust I - JPMorgan SmartRetirement Blend Income Fund (JICBX) stock price, news, quote and history - Yahoo Finance UK",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CUEdnSTJMdlJPM1FxazBCOHlIeU5MY3BXM1ZpMlEtb1F3WFdnSTFnWnBXMzV5QVFlWC1fZXI5N1ZSbFQ2Yk8yUTFxbzdmeXdTbGRz?oc=5",
   "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796437717,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Billie Holiday awarded posthumous pardon from Trump over 1947 drug possession charge - TheGrio",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yWXRoVTIxaEFwc2VNR2QzaVZabVZVS3djYkxsRFpZLVpvbzBmQ3JLbHFIVmlXUTgyMkhXbkZpNGxsa2x4TTIzSEYzdlJtSDN2aWdfRkt5NlptdjAxUkhpRWcwZFFYblRxa0x0NU9qeU03SFZMLUo1dEV4U2lrNjg?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796437680,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Viant Technology Inc. Announces Workforce Reduction Plan - Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWGdCN0JyOXJRZjdHM29XcVJpaU9ueWNvUWVMdkx5WTZOV2oyZFM4LWFlQzhxQm90MEJqQU5VcFQ5bHNSYkNncTRZMDEwbl9SNzQtcGFfODdVSkFjd3lfNld0emhsVjBGV29sYUhlWWlZcEh6ZGpLRmxudU1lRUVhN1BxV3ppRDZQM0Q1NWhYcVk?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796437680,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "IGC Pharma, Inc. Issues Promissory Notes of $534,340 and $346,910 - Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSmIyd3d3TC1od3VjNURQMWRCV0dfUmUwa0ZSS3Y2NzJrRHNmMV9IUktxc3ZfMHQ2RzFQcDFtX09ma1BEcVpHM050bEdnZDAxYVE0Q3duTGlackg2ckpFUXdKMDNXZkhlVGh1bXVDalc4OFhoMzN3aFR2UzRNSDMxelVMZUlGUVVaWFRyTUtVUVpVUQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796437380,
-  "forras": "Wall Street Journal",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump Renames California Forest After John Wayne - WSJ",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVW5CQnpQYmNOdkg1cXkyV2dmSTMwaUxUNnE3bGx5eWUwOFlPY2hXTmF2VUJNWnJlMHlQUXhqOEJEcmVTbDZsYjIxQ0RlX3hlT050dFphOEpmLVBlemthR0x0emJlSnR2NUtRZ2hZMzNXN0RibHFGWi04WVBUa0lmdWRxVkNET1YxZ2R4YWV3?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796437183,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump touts US industrial revival at defense forum - Reuters",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWEIzRTRocUxaUHFXM3V2ZFhlV3RmQk1vbF9MQ29tUE1SM2k0a2ZkaUZTNE13V3cxTlN3clNVck8weWlVcl9MallnanVHQ3IzamQ0XzhBVTYyUEdxYkt3MzVpcFFXX2MtdGI2ZU9LUVJYTF9DaUc4TEczOWExdUp2RG1MUlNyRER5YVd2N1VmUlNPeXNKUXRr?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796437135,
-  "forras": "Trump – beszéd (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump Highlights National Defense Priorities at Reagan Forum - The Daily Signal",
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KNGZvSFlqVmgxbjY1SEluTjhSZ3o5aXNacUtqRTVWUWgwSVN2Tkt0MjJObjJjZU90VWZfVHZuaEF5aURSNU9sdzNFdVYwYllwZG5tUmdBUDlRRjg3RGNsbDVZYV9VSm5hSkxDN3BZN0hvc0pycjQ1Mg?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796437080,
-  "forras": "S&P 500 / Nasdaq (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "ALSET INC. Filing Form 8-K/A - Nasdaq",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5veEgwZDVVWnljN0Zha25uVVJoWFZJWU1zSkJwLVVCZVdGZGw3bnhZYV9vNFFGQkdJaTU5b2h0cFNpbGtMTElRY0NTa0k4OTBoZ3lJaDNGRThKa3pNTktQVXd0LVZHd2x3?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796436916,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump",
-   "Tőzsde"
-  ],
-  "cim": "US F-16 jet crashes near Strait of Hormuz, Trump says pilot ‘in good shape’ - Al Jazeera",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU3RZVzZ0VTJhWjg5NldEV2xDaFYwd1Noa2duLU5zc1c4SEw5eTZkUUlEWGloRlJpbGwxVjNULUxHcjg2Q1I2UmVMN1ZwUUR2X1ZEbFhIcF9qSFp3LVpVdHlfOTdmTXFGNEZvZFlqV3ZQTFc1NDRQN2lEbG5yYzBoZTR5Sk1DSG1fajVwcXQ3b0ZackxJV3k4QnYzZGhXZ1FUakJYVmU5cEExaEM2LUw4RW50Y9IBuAFBVV95cUxNM2gxdF9GQ2R6c29yVVBFWFJDTHM2STFfVWIwRGN5amREVTFMaDB4OWZ4bmpfWS1PYmpiaWhXVE1QYWdBc2w4UWpoRkVKQmxpaUVEaVRJQjRwNUxTakhENU1WZmswRXhZSUdGNHE3dDR4cGtrNDRLOGctLVhxV29VRjBXa3hjaWQ5RkZ5T3JHRUhOcWIzcDRWcFFPVUUzVGx4M0prUEJWNlRVcUl5cTE1Sk1nY2N0VjRq?oc=5",
-  "surgos": true,
-  "eredeti": ""
- },
- {
-  "ido": 1796436743,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump signs executive order to rename summit, forest after John Wayne - NBC Los Angeles",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUURfRk5sZFVuYWJIWWpGQ3k0dmI2dG12WlFzamxVTXIxMXBMaVdoRWRDY3FlMlVSN0lHVFVGUFJJMkZrMF9JMzZQYVFFZkF4VDlwYzF4TjlXNEZqd0VPakQ0LXZCZHd4TG41YmxLc184T0R6WFpZRTd3a1A3ek9hX2tFd0x5WExzblQ3YnZ4akdCZlpDT1l3b2xYVGgxX3M0dWk4azh6Mnh3eXVQaGI3X1BST194clhOM1ZqYWZCZUJmUdIBygFBVV95cUxQNW1keERhR1hibU5kSFRpUVlkdC1EemM0a01aS3VWcHlIZXdQVzBYSE83VVdrMXg5Um5Zb1lrZHNHbUc3UHU0SG1wWTlMNGNMWjkyTGpvdUpQRFlaOXB2RWFreTdnZ1NTVEtCbG5vcldsNmxWdjVGZEtUejhPR1IzV2dGVWx6LXpJaV9wVDl0VTB0cVk1SFdVREo5b2loTmo5TlV4bUlWNEFlTFdlVnlsQi1CUGJPM1V6cGpoVUFkVjRzaDgzbVplUFdB?oc=5",
-  "surgos": true,
   "eredeti": ""
  }
 ]
