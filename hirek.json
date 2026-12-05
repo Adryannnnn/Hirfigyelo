@@ -1,5 +1,29 @@
 [
  {
+  "ido": 1796474127,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Kripto",
+   "Blue chip"
+  ],
+  "cim": "Meta, Alphabet, and Oracle are selling stock now, and shareholders get diluted - Crypto Briefing",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00Yi1vOWxYMG81VW4wMl9XaWplX2Zwdk5oU19kSTlHUEVHd2gzZV9tTHdtYVo1UUpBUXFnek5UQlpuVzgxdy1UXzR4Mi0zUDBOcGY0bXRFVGdMa28xX1A0aVU5N2x3S2o0N25aSnJSRHBWZVNzNVFqNQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796473800,
+  "forras": "MarketWatch",
+  "temak": [
+   "Tőzsde",
+   "Jegybank/kamat"
+  ],
+  "cim": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+  "link": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796473665,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -53,6 +77,18 @@
   "cim": "Kioxia Files for a U.S. Listing as Micron Stock Sits 42% Below Its High - 24/7 Wall St.",
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRWF1QUlCT09hRnpQWGdfTXdDaUlybUJmeTdCWVZmdVJNN01nNHRkOWREVDVMQkhTT0NfS3RMQjJWc3V4eS1VMXBHZWVDR1Z0ZVBjREc3Q09DblBuZklPSTFueEk2TmczeGRGUk1PM3lWdFdScXdRVWhNVnhrMEhfRnNuZ0hHVWRrS2s0MXFEaGFxUUJnT01qMXg3Y1Y2LWNhY194MFNlSWpyT2lGZkhyMUZkOA?oc=5",
   "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796472008,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Melania Trump Claims Sole Role in Ukraine Ceasefire Talks - cwibc.co.id",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1idloyNC1QLUhCMlk5X3k1R3NIeEg3NGJqWVlUU2pteGxocmhjMWw2bU16S1d3ZExCZWEtdWZpMF9jdlM1YXZjSC0yLVI2b2lQM2p1ZWx0SFVrc1ZxMnk3Zi1pTmxfVjhXa0E?oc=5",
+  "surgos": true,
   "eredeti": ""
  },
  {
@@ -226,6 +262,17 @@
   ],
   "cim": "US Taiwan policy will be watched closely during Trump's China visit - ABC News - Breaking News, Latest News and Videos",
   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdDhSS1hDWERtcmJTeHZKNXY2MGpZUUdjeWZ6Y05wb0hISXFjM2J2dzR3Ykt4b2tTVVFwczN2MzF6dk5pLTlnVkZZVjB0NFdvM1BBM3E1U0c1eUFCZmg2YU9VczR2TE1FbDNQZlJaX0U4ckx4QzMybjZRU2lQTGRNdTFMRmVlbThRVmtucExfLUJMZEkyVm5XbzA1MHNCSFAz0gGmAUFVX3lxTE9RdXNzT01UczhmQV9Ua0NJUTVqaXQ2V2RHUDN4bmQ3S1B1cDduV2J1NkV0ZFlJSzhTRWlHM1RMaUEyWTdRUnh2clBIekY2bFFnRjB4YUhKek10MS1BaGtPd0dleW1qZzBTTkJwRHNnTncyR2wxNHJyWVJxM3dwVnNQMEFQWEhka0xXVGVUbnFyd0VxdFJYRF9MdDc1MlViYjZqaHM5eXc?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796468980,
+  "forras": "Trump – beszéd (magyarul)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Az a Michael Waltz lesz Trump szóvivője, akinek a káprázatos Signalgate-et köszönhetjük - 444",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeEJTZWVER05jbEJnYmkwTjNuTWlqRmt6TTh2OHJXa1I2QzBQM3JsNU5iSFYxRnUxcXRrdHV1S3g1VWZrVHdIUFpBdUVhVHEtbGk1cGZ4d0RNWEtKVnVmZ0h4RWNPLXVBeDVQYWZhd0JNVDk2bTNXZGxFeUEyaHFEdTYyUU1CUEtEQmhOZU8yT3ZmT3B2SkNtbVY3WlFRS0puNnBVNThrMVZhWFN3T0g5QWRB?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -858,52 +905,6 @@
   ],
   "cim": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
   "link": "https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796458800,
-  "forras": "Portfolio.hu",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "Még messze nincs vége az Nvidia vesszőfutásának, újabb meghallgatás vár Jensen Huangra",
-  "link": "https://www.portfolio.hu/uzlet/20261205/meg-messze-nincs-vege-az-nvidia-vesszofutasanak-ujabb-meghallgatas-var-jensen-huangra-881582",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796458426,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "Patrick Moorhead Says Meta's Q2 Earnings Miss Was 'Mostly Self-Inflicted' — META Stock Heads For 11th Straight Decline - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNQ3ptbnNLQWE5UWg5MDJ2dl9LQ1RYTzN3VDF6YTlMN0dvT3pjNGlEMmpSdkZ4a09pRFR6bVk1X0NrX19Xa0R2em5lcTN1UFBHbldtRmtHSWFveEFFZ0N5NzdGTDA1blVHOHpHU281RkdVaUpLRGNEMWtRSFZKZWRjUlFfNmNGazdwZmZiaC1CVHFZRE1oQi1BOFUwYUtkSllXcmtHQUlJQWpvcDNLdUJmOWJtTjFCYjFGcVp1STh4cWZ6RFlMcjlUYmNZMFVCeXg0Z2pFOURmMDJGMUp3WnB3NnBEY1EyZkpPdW9nRjBBcmY5ZnkxTWpfRTVTS0JkOHVNSmYtag?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796457934,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Nvidia Stock Plunges 7% After SEC Filing Delay Exposes Internal Control Failures: What Went Wrong? - Coinpedia",
-  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTDhLTTBkc2VTcVVrdUpyQVJ1NEVhWF9zb0RMZ1dDcmIwV0FmbTI2djBiSDJJQkhnVEVzNmtSaEZyd3pUUGNiTmRMNGtSa2d3bjFpdmFnUWcwamw4UWhEYnd0N1lsQ0lGQjRaYTY5RzBCT2NHRXl6LWJqaDNaY0pPVlB6NVF1akNWcVhsVWZjVllvQlpnZ1Radk1OQm5XTEthRHM2dGtZVE84U0d6VWlMTC1nY21uZ2FxUjFra25jOXZ5aUpqSjNRd1ljdk1hMWlqRmhUWHhfc9IB1wFBVV95cUxNTDhLTTBkc2VTcVVrdUpyQVJ1NEVhWF9zb0RMZ1dDcmIwV0FmbTI2djBiSDJJQkhnVEVzNmtSaEZyd3pUUGNiTmRMNGtSa2d3bjFpdmFnUWcwamw4UWhEYnd0N1lsQ0lGQjRaYTY5RzBCT2NHRXl6LWJqaDNaY0pPVlB6NVF1akNWcVhsVWZjVllvQlpnZ1Radk1OQm5XTEthRHM2dGtZVE84U0d6VWlMTC1nY21uZ2FxUjFra25jOXZ5aUpqSjNRd1ljdk1hMWlqRmhUWHhfcw?oc=5",
-  "surgos": true,
-  "eredeti": ""
- },
- {
-  "ido": 1796457666,
-  "forras": "Investing.com",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Visa officer Paul D. Fabara sells $2.9M in company stock",
-  "link": "https://www.investing.com/news/insider-trading-news/visa-officer-paul-d-fabara-sells-29m-in-company-stock-93CH-5068733",
   "surgos": false,
   "eredeti": ""
  }
