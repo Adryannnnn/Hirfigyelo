@@ -1,5 +1,28 @@
 [
  {
+  "ido": 1796455200,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "NVIDIA Corporation Stock 12‑Month Price Target Cut to $238.32, Implies 72% Upside - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOM1MxTGpfOXZNYzJMZE41N05JT3c0V0x4WDB2cUJtWTF5b1Y2RElldVVISi1hRUNoQUYtRzZtbTVzVVRzcjZJNU5pRlhvek85a24tbGFyQ0labVJ5ZUEyZVlDM0J4UWdKS3VJZF9QZmZ4bGZUcHFCeVBnOEtvbFN1Z1MwQl9WWDBWRWlXakc3U3NkSGdJMGFjRGNPX3UyMTh4OEFxREVpS1F2OFpVSFBDdnFJVG9oZ3V4Y0FERGZYcmFId1pFNk43bHNMTjlJanA0OC1Uc0JsNA?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796454600,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Trump says pilot rescued after F-16 lost near Iran - Al Arabiya English",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc05BRWV3Yk44THFDcjExWHp2eTUzU0hSRlQyVThQSExXazl2OGRNOURIX3lxQTZqczNVZFBJNWlrdk12MXc0SF9wdlpRNzhYbmtNc09iNTZialk5ZWZoLWh1VXdlZ0xaSGotUDR0cUVaUVpCN0xTaG9VODFlNVNpaGxIaS10QThnNGhVLWpOeXRqVDFEN2NEMUxpaDJpb3FNRjdjSFJ0blpzS2PSAbABQVVfeXFMTTVEZWpGS2Z3eEZkSEJxZ0J1RUdMZ0dma3ZibjVudHByb0xzVndyTEVKcWZUVkNQRms4eGRTMHM5Rmh1TzNYVEx0TTY0TTZRdHdFazhURVp5MEk1X0VldEZvdEpydVFlSjRIazBDMmpvU25qN2tDRFZ0SnNxcGF0dV9iUkNDYmtHWFBQN3RfQk94V0Q4bGkwa1RvbzlOMUUzVkYwcVc4dWlOaGVQaTZyWUU?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796454450,
   "forras": "Trump – háború (Google News)",
   "temak": [
@@ -313,6 +336,17 @@
   ],
   "cim": "Treasury Yields Extend Fall After U.S. Data Flurry - WSJ",
   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWGhuNzRQQ2Z2ZWMwOFZPOTk4UXFxNWg4R09KdWVyVXItRnRQMnFJYkxvM3Flb1ktS2pJMFFqZXJodXM1ZXhpZ2hiOUoxTmRXMzZXVEtqZUF2emgyb0dfZm9xbVktNGJrSkZCTjdvZkVmQVItODZmZXdkX3lydHV2SUY4NzFWY3V6RnBlREg1RFhXa0hLaGt4MGRRbmhpQVpm?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796446394,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "ASML Dec 2026 1690.000 put (ASML261211P01690000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zenNuQzNNaFN3TEl0M3RuMGNUM3NrT1ZpVEg3Q09McU0xX0t3RDc1Y3RLOWtQMmlRNk1QM1o1V1gyeXBzZS1sNFBMeU50ZHZIYjA1MTJ6NnZYWG5BZGNMT1RQUXVHQQ?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -761,6 +795,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796442798,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "ASML Dec 2026 935.000 put (ASML261211P00935000) stock price, news, quote and history - Yahoo Finance UK",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yQnlfY3J3SFRQSlZxNkhmSFlsWEJ0V0hxY2FnNUxlMUVRYS05eDYtOWR5YmR6cUVZaXBDbGZEek1zaFEzOVZ0VUU3TkZON3NCY3VyTXRjN1doX2UyenpkQTlWY2NrQQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796442606,
   "forras": "Trump – döntések (Google News)",
   "temak": [
@@ -858,52 +903,6 @@
   ],
   "cim": "Renewed Israeli strikes on Iran would ‘make sense,’ Trump tells NewsNation - NewsNation",
   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVW1LcERjZW1tMGpkbTJDMWFTblh2T25UVWVVRHgyRUdsLUNhQTFWMG5Lc1hzM3I3WEJ0VzdMTEFhVzNReGtKWDZvRVZYdGF2NWhja01iRUN6aUFiVTk2QkhSU3puSzY3Wk4tdGRhY3VBQ1JOVU5Ea0pyWmNxalNrb25n?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796441693,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "NVIDIA and OpenAI Setbacks Send New York Stock Market Plunging - 조선일보",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNnE3cjhGTUF4bVNlMk5nN3V5ZTZaRXVQUXFOSVM4Z3YyZlRYaU5rY2NpTHMwMjNrX25oMUpDNEpsaXJQUHRWTzluS1p3OTFHNDktaVJ4emtablI2Y29Pc1FwV180OVJSQUw3UGpLekJtcWtNUFdSejZrb0FHVzB4Rm4zRkx4WnExeWNwRmtn?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796441580,
-  "forras": "Trump – beszéd (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "President Trump renames San Bernardino National Forest after John Wayne - Los Angeles Times",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONVZES3VwRlUyeTk5dG80cUFyVGdJMWtBdkVfVHZSUVpzTzNsWEhuWWVjZk1PZ2RFbkcxYWxZaWpjd2ZBYUt5cFFWR0RKUTBnYlg2SlEzWUI3bWdoYzRnTWpZeTRVRmRMLXJEaUNORFJlbmV2TUF2czVCUWpfQVlBdGM5eFVxUFRFY182TEFkTDJVUWtmME1pVXJLSWxWNzB5Y1NEczRVbUJma1NkM3QyLS1LMnJsS09BZHZaanZVLVk?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796441323,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump announces renaming California national forest after John Wayne - FOX 11 Los Angeles",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xUi0zdVdJbG9veWpjenpGZU9MWjJNSFJDYkhGYWJXLTlrT21rWVVWSzVsbFZneDdERzZPVE9wSGVJVFpNVGN6YmlzbHhBZjgyRjRGZUlWY3N0d09rM2NGZkRNVnhBZk12T0VIOFJHLUVyeXM5cEp1RUlFN1pDVUE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796440952,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Watch President Trump: From a military standpoint, the US has won the war in Iran - FNC - FOX One",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcWlWdUtTMzduVkFPY3dWdTNJSnl2MFI5Q1RNRWFEb0xkRG9MTjQzTU00ZXE2dFE4aGNRc3R3a283Zmo4Ulh6cGxfLUlnendTdEl3Q3Y4OE1JQUcwak12XzFxSGdHZEtKWnk4dEVVXzhtTWZoMldoUHZfVlBYRWRvc2h6UXFBOHA2Sm9xR0NzOWR4UzlDblVqZ2xFRGRBUkVRX00xTTJWbjAxVHlIV2ZFZ1FCbnYtWGlqeUE?oc=5",
   "surgos": false,
   "eredeti": ""
  }
