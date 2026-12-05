@@ -1,5 +1,51 @@
 [
  {
+  "ido": 1796511302,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today - The Motley Fool",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQakVUMEJFeXRnWlVsNFNXWmlQZDJhbDQ3WE5ZNzR2Z19HazBYRS0xTV9sZ19Ec0NfYkNuYVVYbWlEc0pWVEJIN29nTjdESVRVeUlEUFdjQmIyOWFqYUhBdzRsQ2lFTzFyRnIzRW9XTTdBMi1EVWtKaFd3b0VNeGhWS0t3WENtbDBmd1RGc3NDcUFaS0JDak1zeUlzYXh2QWs1SVFHbzhlMVFXV1hwNlFnYkhjVXBRRlpoUTRTQ2owZmFxamVGNGk3TVAxVQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796511069,
+  "forras": "Wall Street Journal",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "How Pascal Desroches Helped Reshape AT&T and Regain Its Credibility on Wall Street - WSJ",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTFUyZndGMzA4cHcxQk95TkhQZmVyRDlDOG85VTFvMV9VYUxHbktwemRaY3dYalY0d1MzcmJSOXhYa0tncXk3ZDN5WU8tZ0FEWS1GcWRnMTlhbjcxYURwVXVuR2xKMHdOQkRIc3JfS1NQUnFnMlVLY3cxVHhIVGZCWGpuclJBaUU5NDQ1MVFYVFJ3LU54c2k0SUxQMmt1aWgxM3lWMmFBc3VCRDFSbkJZQWx5a3V3VEUzYVcySjVMTWg?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796510716,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "OpenAI misses its target as revenue stalls at $50 billion - Pasquale Pillitteri",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVhKVnVuZWI1ckJRS3RhMG13R2FNeDBVdnI2WjVUczAwQmZVd0p3c3hyLWJwODVQdUpJTWRBVWlYUVg2cTRCejc2bFJnZlIyRWRUNE9xVHA1R085X0VRb25rQmJpSHUzeXVieFA1dEViUTJJVmRKaFdZRXRZYkZLOTJlVzIzLXBpemlkQjc1MWs4LW5O?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796510100,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Jegybank/kamat",
+   "Blue chip"
+  ],
+  "cim": "AI Rally Faces Test Ahead of Fed's Final Rate Decision as Broadcom Earnings, CPI Loom as Make-or-Break Moments - BigGo Finance",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4OTE0MXAweU9wOU1UR0JFcXg1c3JZVnJKRXVrNWE4cTMzazVMTWhDelI0UHZuVUFBLUYzM2pTWlNha0tQcHM4dEVfSVloWEdIdHd4RHhXYWdpVU1LbUpkWTljMjNpWWdiWDcyZlVjSVAwaE5Uamc?oc=5",
+  "surgos": true,
+  "eredeti": ""
+ },
+ {
   "ido": 1796510041,
   "forras": "Blue chip 2 (Google News)",
   "temak": [
@@ -7,6 +53,28 @@
   ],
   "cim": "Perps roundup: Nvidia delays filing as Oracle, Solana fall to three-year lows - Kalshi News",
   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53MjF5bEd6ZVhlWVBENmpXNTZxbWQ1VjFmZlFsMHROcnNHUVowcFVsRVJydTl4NHByUTFCSWtmZG92WGdlbHRaMmo4SXdveFhQQkF3dUY3Q1ZuYnhZU3VmWWlvVjdJVkg1cTVnSTlldXE?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796508960,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Forex"
+  ],
+  "cim": "Elon Musk Told Tesla Shareholders 'Money Is So Necessary Today' but Said 10 Years From Now, Currency in the Conventional Sense 'Most Likely Will Not' Be Relevant - 24/7 Wall St.",
+  "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPVk10NUlxb1Mtdmo2R1ZHS3dlWUptWFh2MmFaN0I5bk9JZW9HNjNSN3VhYkJGQ0RFeWdmYnlsX0N4MFI3M3FBcmJDeTVjUFRCWVJKbm45ZXBBalFfTWpMRGhuWG5DTXozVlpoTWxtNmpVbVlGamRyaG55YmRRenJkVlVQOXFTVUNuZUdaam14VF9mdVhBLW9pclR3UFZDaS00M2pWZHk2LVdhdFV0V1B6U05zdGlDZ0h2ZXVmUG53N0NXRkxWcmhiOGdzZVdXaU1OUmdpc2VtNlJkNUtzcWVWRTJudEwwbFpqN1Z4S1ZwUE1yMVR0TGFpNUd5aU5TeHMzZThDRi1hYk91SDZrUHZLcWZFNGFNRVdjRmp2Q29TWWxVeG1YZk9J?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796508953,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "TSMC pledges another $100 billion for Arizona as Trump touts a historic U.S. chipmaking investment - Latin Times",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96ZkxzUzlQZXJyYXZsd3ozdlZKZzUzUjE0UnNuREhMZngxYnVTMG5kbHRnSXFmX3E3UlF4QVBZU25iQlZ0U01UR0h6d2VZUDF4Y2o0dlJlZ000elhQXzFWTVJkQzExOHpRdFNBYWlBRC0yYUtOdERuallnckdLQQ?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -170,6 +238,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796504397,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Nvidia two-year stock grants retain employees - Startup Fortune",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSTFhRl9ENWNKY1BSaU9yTkpMM0pab2s0MEhvTmlpelhyQXdUbFEyRi1ycm05Z0x3emdOREhfbjdqU3VRWUE2TW1uaHlhTi1EX3BXODhiV2hKTmpkUjA3SGNsSmlHTEJ2S0FodEYxQzZtVHhOQmU4X2VISHFFUUFHZ3ZaWQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796503560,
   "forras": "Trump – beszéd (Google News)",
   "temak": [
@@ -247,6 +326,17 @@
   ],
   "cim": "Intel Is Up 45% in a Year. Doubling Its Server Chip Capacity Is “Still Not Enough.” Time to Buy? - Yahoo Finance",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORVBTUWZjV29Scm1wMVk2dTlqbVpWOWRFbnFONjlGbHpyaGlodDk5aTk5YVVDaHZsdUVjQ1RkOXF5ek41RktCSVlOU296RjJhUmpPcjB5Mm5yX0tBeGh4YTh6cHB1Um85bXhPNmFIa2pUbVN2aUVXZUNlWjRfM1dMUVItdFZKd1B6M0lTVUhTNnBHNjFkSktQUC13?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796501671,
+  "forras": "Negyedéves jelentések (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Elroy Air, Inc. Income Statement – NASDAQ:ELRYW - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN3pUY1hHRk54Z2VXUk5pdzVNc1NVRmJMWW9tWVBCQlZwWThramRzbURCcmVKdjJkYklKUDRlZDdLdy0tUzlkdVZEaG9wT2xOUUQ3WHo5NWI3YWhKNFBDY1V3YXQ2UFhzNFVITE9JbmU4cHdNLWNpRURkdjBwMGF0UHRVMA?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -783,6 +873,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796493483,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump beats Chang to reach third UK final in a row - BBC",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82Y2F5c1VwdDhBbTZmTlVoeHhFVmJJYlZjbWo4T0RnVVYxb3VScjVuS0ZucmRJU0tURFBBVW1GZlRtOVFET3NHYzdJM2ItNkFRLXhYWWd6Z0xoLXZhUm5ENTRlU1Z3b0E?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796493229,
   "forras": "Trump – döntések (Google News)",
   "temak": [
@@ -801,107 +902,6 @@
   ],
   "cim": "Váratlan bejelentést tett Trump: hamarosan újra tárgyalóasztalhoz ülhet a világ legsötétebb diktatúrájának vezetőjével",
   "link": "https://www.portfolio.hu/global/20261205/varatlan-bejelentest-tett-trump-hamarosan-ujra-targyaloasztalhoz-ulhet-a-vilag-legsotetebb-diktaturajanak-vezetojevel-881636",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796491980,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Katie Zacharia reacts to Trump naming Mike Waltz press sec while critics dredge up Signalgate - The Independent",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObGhHWVhGc0JfdHUyUGFkcUg0NzAxQjhONjZKWElnYUhIbEJaNFRpUTJPZ3FsTEtqSEdob2tZcmUwMS13WFFuNVpDd1J1Q2lOMXVmS09DaWlLSmVOSzdmSjE0SjV0ZmpHbGJDekdFeS01cnRGcnlENzlxcTFsNXU4TWlZU3B0enE2R2xteWNmLUlDYnFFSnBfWEZldnpBczMwM3h3M3dLZ0pPWTEtUUJLcmRjRVRUcUVDRk9oQktuN0k?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796491609,
-  "forras": "Trump (magyarul)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "CNN: Trump vétóval készül a demokrata többségre - KárpátHír",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNHhOVkdCNnRCaU9HV1NJRUhYVGE3WXFsSzBUbGpvRmwwem1pMGthbVNSd0ZtSm5YaGwzRmstWjM5NkhyOE9YcTYxNmlJUUNSVXlUQmNxZDBMaHZSSE83TnFXeDdTTjBydElwUGZFZ0VsSkgwZE9pMVNEVXZPR2J0UTJvN0FVOFE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796491546,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Why did Nvidia cofounder Curtis Priem sell his shares? He gave most away and was out by 2006 - Nacionale",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQay1MTXk5WEcyRHBvTEFuLU1jRDJEMWhocXMteHR4TXEzeXhwT215aGtYMk0wQVVsREhQUkZWTWxHZ2stbzRwbG00OGx6OG5QbTNFUWc4bEtxVVE1RDd6WWZVN1RzcU5CMnVzdy1FRl9FSVByWWppWmtmZldpWm5kNDlQUjF2SnZyTWlzN0s0SGR6NjdfY0p3NnV0LTl0TGV6NUNRa19MR29OaVJD?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796491364,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Világgazdaság"
-  ],
-  "cim": "REALITY COMMENTARY: Tariffs – Just Bad Policy and Bad Politics - EnergyNow.com",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRHBGbVRSSXhtcjNqNUZmMWdUaTFrOUpYbjNmU3E2dEhlbm9mcEl6YkV4dTI1czM2bXlfRGdLSndjYmxUR1A3YXVub3NhLWNZQVE4UkU4SjVVR3VaV2dQM1FRVW9aRGtrWkdoaWp3SG4zNnB6Ty1vX2VCZGwwVjd3UTBTb3NJdGJkWldWVjMxcnZJT2kw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796491320,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Netflix Stock’s P/E Is 17. Its 13-Year Median Is 55. Time to Buy the Dip? - 24/7 Wall St.",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNXzdha2tqYnNGX1pwczVhSEdvSmdhTnFRR2NtSE5hYmxSa2pLR3FZVGE3cm5DYUwzUko0amVnY3NEeFdKemhKQlJfUUJtcUR3M3pMM3RMQnRvVkxDel9hWjNnUlFiV1N2Mnk5ekQwVkhybklZZjdiOXBSZnlwX0dQcWZaUWJXdWpSQVp3bnBWRjFIVWVXWjd0T2NTaWVFd3BuV0tCTHRBQVNrOU5wUFQyYkxtSQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796491226,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Walmart Is Up 12% in 2026 and Reshaping India Ahead of PhonePe’s $15 Billion IPO - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObnRZUThaOE9PbTk1a1pzX29td2pxMy0xWGt5TWFIdnB1YWh4Yi1TWjJyS2w1VEVjOGRma2NOZ2J5V1kzdUF2LWtPa1FXdUJzcVkyWU1Ub0lFZkZXc2s4RVZkVmo3b0ljbHNmMDVUb3oxcFRRUmVJb1JwX29WREgxLWY4VkZ4ZW00dmI4NlgwTGZlZjFqQzdXWWtyQXo?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796491211,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump",
-   "Világgazdaság"
-  ],
-  "cim": "Trump invokes Reagan as he defends Iran war, tariffs amid political setbacks - KRTV",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ09pa1dabVA3MFhLeXBkTXEtQVIyVG9BaVRLS3FjZWFrZ2YycFRUQ2ZxbnRLYXB2SVRxUUV5YmpvM3N0WUpKS3MxcVdtbnBwTG9uYlR3VlpLaDlRbENuNEJ4SmlOdHcxbTkyaVUyYVV5NndRbm9uRk1YMzN1LUdiQ2JEdjBrOG55TXA5MjRUTlBJMHFSYjFwcU1ZNFc3TzJrbUFwN3ZHUVBJWDY4UmM3bXhMMGY1S1Q2WS1n?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796491116,
-  "forras": "Trump – beszéd (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump says 65 billion barrels of Venezuelan oil belong to the US - MLQ.ai",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcU1kbzhtTkE4SXVpR1RyN2hfcHNKSlQxTmstYUJMa0hVa2dUT3ctWkdtUWpzblhDYXlzU3NiU0lwQWxidW4wVk95V3lRb0NwSU5yTEJydktKTmNNU0hOQ0c0THNOOUV0RFRNbnJwTmgwYVpPdDVaMjRJRGxyX2c2blE1TWxnbDUtWWdfZjdR?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796490902,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Broadcom vs. Marvell Technology: Which Is the Better Custom ASIC Stock to Own for the Next 5 Years? - The Motley Fool",
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaFVHbmx2YjNVVmc3LTRxTDRrOHA1dGphWVRjU1VrcGtQZUROQ283TUhQamRja2loUXFaUGJJck9xOGVPSFVoOExIdXhoR3I2M283d1hzWE9QbVdYRXZYVlNvWFZRNTFxNkdBa1BhM0x5MXZCaFlORDk4UmwzQmFwYk96TU5feC1RTXNjVkRNRmdwZTViYUxrVk1hay1yMUZYbWxocmhXQUdzdXh2aDYtbHFLRFVZeVBuVUxGaEJ1Z2p3MmZBcUFqSEZBajh3QUlkbHVHRDJR?oc=5",
   "surgos": false,
   "eredeti": ""
  }
