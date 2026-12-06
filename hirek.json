@@ -1,5 +1,39 @@
 [
  {
+  "ido": 1796573162,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Warren Buffett's Rule on Key-Person Risk and What It Says About Nvidia Stock - The Motley Fool",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOGxKbE1VazN3bTlpTDF0Rm9nbXZrNjRyRGthOHYydHVQZ0dXRF9Jc0JqVDNnVVluTEhhWHN4eDgzdHVnSF9TUk1yYWpjR3oxdGxJU1VnUzZLT3RPQzJ3TWNFelVTMTk0cUVuRkltRWJycmlPeFpaMmZYM2I1QVM0a2JUcm5RLUJyd3JyYkZ3Y3Q2UHMzMkxuTWMxQk9FT3FlUFlUbXRMZ2U4SWVZTmN1dmtidmJaNDlvT0E?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796572800,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Michael Mazza On Taiwan: Taiwan’s freedom under Trump - Taipei Times",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YUlRSczJidUtjTDlUTGd2dFVNdWtZZWFNY1ViTWZnc080RXJ4clpUSHl3SG1iOXBvYWhnbFlOWGRxRnUyQVVGOWJRa0ZBNjRpcTRBZXVxRGhiUk9YNTI4MUJicDVmTDYwRm9mWVNKZkdObXVwYXkwZ3JvOVVRQzQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796572596,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "NVIDIA’s Vera Rubin Rollout Puts Margins in Focus for Jim Cramer’s Stock Pick - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMFIyNnRKTVg3RlhRM0lacGRSX1hDbkZjYktPbFFOOXdlSzJkZnVMek9NeEZZSHFiU284MDQwSFMzTURLa2p0a0FNZ2p2ZERsbkdlZDZaTWw5dmYwbUxCTDkwMEhRdDZNSXBvWVhjYkRVbnZzSjRGU1VMbFhtSVRTeEJMQ0d4enI3TVlMdjBoLV9aTzlQdExCUTJBdw?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796572473,
   "forras": "Trump – háború (Google News)",
   "temak": [
@@ -41,6 +75,19 @@
   ],
   "cim": "Wall Street Moves to 23-Hour Trading",
   "link": "https://www.bloomberg.com/news/videos/2026-12-06/wall-street-moves-to-23-hour-trading-video",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796571792,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump",
+   "Világgazdaság"
+  ],
+  "cim": "Zelenskyy urges Trump to abandon 'soft steps' towards Putin, calls for tougher sanctions and more weapons - Firstpost",
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQjUzbk5PQV84ZGRCeGoxTlFBcTdtNUZ0amdMSkFHQ2REWkpXdVkyLS1lVFdpYUhpUUxMaXF5VFFfb1lYdDRYZkdOS1YtZEp3ajFCWGF1NjRyR3ZuTjhtaE5aQ1kzVnZ0VmM4Ny1CdWpjdzU2bkRYZTAySkltYkt3M3ByMXRCZ0JwQnd3TTFTc0hqbWd0RzZXUXlYZ1NhajhpNUo0MFBYaTU3aUVlTk9GZEVzM3c3clkyQ3NTMEdrcFAyMm5SU1FXcGI3dVFwMVVfUDhZYS1vdmpQVC1tbV80TVp30gHnAUFVX3lxTE1JZGlBWUlUeGJoZ3Q5eUV2SHNtVzhqUFJOc2lYOURIWnMyTTVnakhnMHFsNmlXaGdRZXdwWkdwRWd2dUlaTmFsazlGTjJpS3NZbXh1VnN4eDliZGNkTTVkcS14WVV5SDhBSkFFNGhnN09TS0lJTW1maE1FS2Y4NTZGVFl2ZkxLRWxqZGlzNG9rVkhvUGh1d3lMTzlKSlduR245VG5ZcjBwX1NaenZLQ1ZhUDh5bnBROVBtQVpSTDl5WFZRT3R2am5GNGdxRlkwclhTYnV5VjQzVXhXSU1lbklVY3Y3eU9Maw?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -855,51 +902,6 @@
   ],
   "cim": "Dow Jones 50,760: Futures Reopen Into Fed Hike Week - FinanceFeeds",
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTm81Q1VoSFk3UUVxQ3M4VENKNVUyUDU0WjVSY3RudEl5UVpYZFlXZjZMMzdDcGt6Z3JfVTBYYWVuSjlLcUhXZ0J2bUZxOTNFZjlydnpfc19NZ29QNUh2N21ST1dWSlByQVhGVXQ0VXlXZ3NxeVh3OUZkZVEwMHR5YnlndUJTMFQ5dUQ0X3R2YTFwSVo4TkFKLXNHZDNRTzhYOUZWeU9ZWQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796562554,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Broadcom (AVGO) Stock May Be 37% Undervalued As AI Demand Wobbles - Simply Wall St",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWTVDSGIwd05SbVgxSXdISmNoY3lCOWdMTkc5RUVXUUlMdlVNZW1JOUVVZXBTRmlSNzYzamdJSS1SYlVlX0JqZ0taN1VLUVdFZ256LUVYZmVhLVRjTTRqcUw3WlUwb3F3QU5JbnUtQlB3RlJ5blduM2JWdHRtQi03Q2xRSlJpTnRhSlI5cVVWbmQzTU1qYzBlMmlIcTdVWHhtOHVnbE1sellocmlHT1ZfUXJRTzNxMzB1Y1NKUlJtTGF2SmpFM3JTYjBRcjlLUdIB0wFBVV95cUxNcTdUWjRweW5yWm5OVFZ5Rk5iRGs5cV9EZU5zYklLajRLMF9SbGNnSFM5WWxsNF9LMnFoUnBFNEtQblBhYnBITk96UWZuellqTjV5cE1IcW9sTzhIdmtYZmkwZUUwQkFQamVQSnR2M3NDMmhuWkM3OUpQZUNfOHBJUFptZ3BDYWx1d2xYUXhBbkU0Y1RwLXAzTDc1UHVFbDUxT3IzX0ZBRjh0akRZYzJNRlJNYWs2cUhKN3VVbzctQUE2M1cwTXVGdUJxOWg5U0hhR3Nj?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796562420,
-  "forras": "Trump – beszéd (magyarul)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Zelenszkijt ismét nem hívta meg Trump a „béketárgyalásra” - Privátbankár.hu",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOEx6N0tMUHF6WlBzZTJkd0lseVMwWDBVOVh0MG5lTFdZSEZQX05DV0RZM3BnekRVQURQdW54WHVKTGl0SnI2NTEyZEV6SVFtUmZ4V0JYSzAwbVhLRlZoc19qNlZPbGFmNEZ3MHg2aC1pNEVjMmp6UGQxNG0yS2I3RzlkTlNYQkNOT0RNUU8yWjlCbGxrQW56SUpGUTlsTm1mb2oxMg?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796562300,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Goldman Sachs Backs Nvidia's Business but Warns Its Stock May Lag AI Peers - BigGo Finance",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pejVHXzRDT2ZnRzBWMWhvY0kzY2xmT0h4WUQzbFJYY2lZamU3M3NRaHRmd0RXWTdrUkloUWVMZVpGaDlBSGFsN1RHRmRteFV0UTV6NEZGOWZyNFZLSll2OGk3ckxtRjRPYVFpT3hBMHNMX3IwbXc?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796562006,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Meta's iPhone Challenge, Nvidia's Stock Rout and AI's Growing Headaches: This Week in Tech - Benzinga",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVUtwV1A3RVhNOWZwZU9kTnhIaHJxZkpWMnViV0o3TzhBc18zUVRVRjh6RzVxSGIyUTVCTVRNYnVnUm4yTTBuU2h1bDRZc29UclRZUzJvZ21fbjVIeEI2YVdWeVNfMm9FRE5ZM0tYMmpXbEZBV0JTY1FHUVVxWVRyRHBiRzJiQQ?oc=5",
   "surgos": false,
   "eredeti": ""
  }
