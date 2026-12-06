@@ -1,5 +1,50 @@
 [
  {
+  "ido": 1796562750,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Dow Jones 50,760: Futures Reopen Into Fed Hike Week - FinanceFeeds",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTm81Q1VoSFk3UUVxQ3M4VENKNVUyUDU0WjVSY3RudEl5UVpYZFlXZjZMMzdDcGt6Z3JfVTBYYWVuSjlLcUhXZ0J2bUZxOTNFZjlydnpfc19NZ29QNUh2N21ST1dWSlByQVhGVXQ0VXlXZ3NxeVh3OUZkZVEwMHR5YnlndUJTMFQ5dUQ0X3R2YTFwSVo4TkFKLXNHZDNRTzhYOUZWeU9ZWQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796562300,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Goldman Sachs Backs Nvidia's Business but Warns Its Stock May Lag AI Peers - BigGo Finance",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pejVHXzRDT2ZnRzBWMWhvY0kzY2xmT0h4WUQzbFJYY2lZamU3M3NRaHRmd0RXWTdrUkloUWVMZVpGaDlBSGFsN1RHRmRteFV0UTV6NEZGOWZyNFZLSll2OGk3ckxtRjRPYVFpT3hBMHNMX3IwbXc?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796562006,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Meta's iPhone Challenge, Nvidia's Stock Rout and AI's Growing Headaches: This Week in Tech - Benzinga",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVUtwV1A3RVhNOWZwZU9kTnhIaHJxZkpWMnViV0o3TzhBc18zUVRVRjh6RzVxSGIyUTVCTVRNYnVnUm4yTTBuU2h1bDRZc29UclRZUzJvZ21fbjVIeEI2YVdWeVNfMm9FRE5ZM0tYMmpXbEZBV0JTY1FHUVVxWVRyRHBiRzJiQQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796562000,
+  "forras": "MarketWatch",
+  "temak": [
+   "Tőzsde",
+   "Jegybank/kamat"
+  ],
+  "cim": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+  "link": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796560802,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -143,6 +188,17 @@
   ],
   "cim": "After Midterms Loss, Trump Hands Stephen Miller the Reins of Unitary Power - WhoWhatWhy",
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMFgxUXRneWw2NDdyaXhPVzlEQ1NqZU95Z01iU2JNZzYtWFk4Zmx2MjVtTm10LVd4RHQ2c3VSRl9ZbEFyYnRvQVA3b0RUaVh1azV3WFkyTUJJc195SUo3QjdnQTE5X2dQQjY5VE9QUWtZUUNyV2Jpa3JINEtUSV9VeWtUQTd3QWtqSU1tNE5aRmZqZkN2NDktd241QnRhU1J4SWh1Wk1peVA?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796558408,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Apple News: Meta Rivalry, AI Shopping Push and Michael Burry's Bearish Bets - Apple (NASDAQ:AAPL) - Benzinga",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVUh4MFc5ZURiak5zeTQ0SGhNV3dCOXg2eWJWWHhfNDIzaFB5cUtESU1LdEdjTHlEaExmOTVRdndrWktXaC1wWXNkc0VsQnpnMGtQU1dYbDdVUHVjTTAxcEhPMTFrOEZTYjZxcjdPS09KbWktcFZEODJwYmlpc2xCNnJFa0xjQ0JERzgyN2g0MnVCWGRZUXdkV1hZOE82YjlTT3NHZXotbklKRHM?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -843,63 +899,6 @@
   ],
   "cim": "Zelensky stated that Trump did not invite him to the G20 summit in Miami - Судово-юридична газета",
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdVZWaC1xaGFxUi1fN0Mwb3RNSWdiOFFPY09NOFlyS2tRSFdUd1cyQlVlYkN1S1IwNlpYWE42Yld0YUxKZWxSLTdBM01YbDZzSmtFaU52X2gzbVk4XzdDR2hwUGtxQjlnaFdJNWE4bGJKQUNrOVh5c1Y3djVKSnVJRXhvZkJRWWJBeDFLSjU4NFhEY0VHZktvQ05PaXhZWV9VcWotNTNLTXBuZw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796547300,
-  "forras": "Portfolio.hu",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "Warren Buffett gondolkodása a saját szavaival",
-  "link": "https://www.portfolio.hu/gazdasag/20261206/warren-buffett-gondolkodasa-a-sajat-szavaival-880998",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796547213,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "North Korea Hails \"New Heyday\" With China; Trump Says He Will Meet Kim - Seoul Economic Daily",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY2VNTlNhREFnVWt2d3JSX0EwMVFTaEdrdHp4eV9nbUdPTDN4QUdFeFFCVFVWLW1rQnRQYm9VWU1NWEFFUnhjalNuZEIxN0JnSDlfa0lkeE40SS1ZbUVROHZxZUJzM1Z0Zzk3dXl3TVFaRy1hQTdqTjFnUFRjMlpwOVo3QXZhNlhETnJzclNPb0xLVE9YNGNPY3BfMFo0MEpkbUVR?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796546889,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Judge rejects Trump administration's transgender case against Maine - Inside The Games",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT3J6UWdQQlh5dkZHR3FMS3ZmRW9QYnVMQ2ZiZ1BqcHR5Y1lMRl9YMXhZcUJHVEVMTmp3ekR3QzJkSEpteXNNYnlkZExoOTdVcnFWRHdLMmxPd1RGVTB3bTNGaWVlY2hsd2R1ZEIwZG1wamtxZUxKRlB5dGg1aGRSU3BZUkxLa0lONGhjZ1NqV1dxQVNjQUdXcnp1bGtib3E4VG1Wa0g0TDlrdw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796546793,
-  "forras": "Wall Street Journal",
-  "temak": [
-   "Tőzsde"
-  ],
-  "cim": "Nasdaq Rises as Markets Continue to Stabilize - WSJ",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX2M0eTNiWjc2eFRlLUdBeXlVQzVkOWxucU5CY3Q2a204V0h1ZlhpdFZERVFqdEVOSEpSeElKQ0hYNFQ3NUZXdkt0MUZzYmlRUF9QZUpwV0RlcG1xM09tZ3BJQXV4X2wtazB3WWxBZ3ctWU93Ul9aYnV2bHhGUlVSLXZiMGFSdmVlZERBZUI0YXpPWUZod1dyUU54WVktTlN1Sm9PQnVQVDdsQjY1VkE?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796546372,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Not Good: Nvidia Delays Its 10-Q and Rushes Out Two-Year Stock Grants to Keep Staff - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd1BGa1IwWHdlSzFOTFhDdVA1ZkVYbWw4c25UTHRaYTdMZFdoWFlyb19NZ2NNMVk1cFVCX1dxVHRINTNKTS1fckEyemJHLUVZd1ZqamZURjBubzdOWkhxS25GMWVMS21WbWlpQURrNE04bDlOYVJtcUFiTURmNXp0OFROWXY2eXVvajZ1S2JPcHdNaW1h?oc=5",
   "surgos": false,
   "eredeti": ""
  }
