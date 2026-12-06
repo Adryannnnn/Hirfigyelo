@@ -1,5 +1,27 @@
 [
  {
+  "ido": 1796574960,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump signs energy permitting law as Wisconsin group opposes transmission line - Channel 3000",
+  "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQUUwWmRQazZka2FISTRRcmJKaURKeW5Ja2M3RXN0Mm03WVRMcG16bW9tOXYtdFN1Qzk3a0x5elJzelJHS3pFM1otd1d3bHd3eHNYSHI3WnE0S3JNenVEZjdEQXZxRXNCNmhzNktDVkJBY3ppYWlRekFDUzMzUDdoWVNqdkxzMmpvbmZmdFV6QkxfNVFqeDJwYkZnSEYxSEVlSG5pT0VDT0tBdHc2YkRHUU0tRW1TcUxSdUNmQXRWeGx0cmxqUjlHOW5ra1Iyd25SU0huR2FRTjEzb2lhemZacndROWpSRGpSYjBCV3VyLTQ0WjA?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796574607,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump Signs Energy Permitting Reform: What It Means For US Power - Benzinga",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeVhOV3ZPYldUb3R4NkcxalF5X2ozS21URVJ3cU14Umx3aVViY3l1bjRTSURCNVZIak92NnBVSm4tMWpNRlBrRWtzZ2VzY2l3RFJTNkhJdHdIelJRVk5PaWwzMnhnTDBnRHR4RThyTnFiclE2YVdWaDB2NVpyaWZ3c3JjeEhEYjM2eUdPcnJTUFV1UVZOT0JxWkxjQ1hpYnBlMFJxQV9wWkFxV1lQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796574360,
   "forras": "Wall Street Journal",
   "temak": [
@@ -135,6 +157,17 @@
   ],
   "cim": "Wall Street Moves to 23-Hour Trading",
   "link": "https://www.bloomberg.com/news/videos/2026-12-06/wall-street-moves-to-23-hour-trading-video",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796571892,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump took out Khamenei - will he help Iranians finish the job? - opinion - The Jerusalem Post",
+  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zXzd4UkJfTFMxc3FEem1NTl83dlkxOEN0T3RZZmJ6dDN1Qm1zZDVTdlY0NjZ3WVplZFlRdmNoM0RRMTVWd1lySDRRaC1ZcmgxUkVlSmoybw?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -872,40 +905,6 @@
   ],
   "cim": "Broadcom Tests AI Trade, SailPoint Priced For Biggest Swing - Broadcom (NASDAQ:AVGO) - Benzinga",
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWXVlTzVXeHdjaURWdk1lMFJrY2EzT09PRmROdlFnVFBGbFpkUFFybVNITmRYTUlpdUdWMWVsdEF3NDlSemlIa3hUNGhIaGEtY3A3d2dVbnJkaXZxMllidVI1ZFZicTlOR2x6bUxwLTJJbUY2SlpVTm9Gc2JTaVJJTF9fN2lESFVfaHdtcXFrSkZWdnpoRlNoSnpyZC1TcnBoU1YyZ0xhZEphZUVROXY0aDVON2JEY3oyX0h2OUxmZ0c4ZHM?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796563801,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Broadcom Pairs Fast AI Growth With a Dividend That Keeps Growing - The Motley Fool",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjdzejVpbzZ0cmRnQkc2WGRINDBiT3I5dVYwakVSUU5KMUVsQTA3ZWlSbHJkSnFLYnRXMlB3OEdIVWlQVl9POHVfMHJESEotMl9IcjFnM19vMXZTRm8yYXVzLVJ4U24wcjZKM0ZHb0lRbnFHRnR5V29tZlZZZDBJaHg2QnNobHkwdElRb1ZGQUplTl94MVZhWjRzYmRpZVg3WjRCUVRTZkdXd0k?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796563800,
-  "forras": "Trump – döntések (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "President Trump grants a pardon to Billie Holiday - Attack of the Fanboy",
-  "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMmpTZEQ5SXkzTDhsWEtiWmN5U0lNR3VfOVNBc0tMZWZQeFU1X0pIMjJ2SU5OdDQ4bURMWWhQNWtCVDlFMmxhV0FyS0hQLXQzc05sVWx6X2diS2pWX2xUM3NHVUgtQjVVWWs0RXVfS1YyNnZNaW9vUXBSM21mYlRzR2didHB3eFotd181Y0lnNENneTZvLTB4VzFHU3JGMXZrYTdUamJRNS1kZU1zX3NmSHZLYjkzeWhyWkNPNDVQNjJUT1hJbldCYl8wUUNPOTRQQWJEbnlGWTRtNWJUQ0JsaXpLNmZubTFaR1hZT18tZXlJcVZ5b0o3UA?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796563800,
-  "forras": "Bloomberg",
-  "temak": [
-   "Jegybank/kamat"
-  ],
-  "cim": "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-06/emerging-market-investors-are-getting-less-afraid-of-the-dollar",
   "surgos": false,
   "eredeti": ""
  }
