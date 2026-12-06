@@ -1,5 +1,28 @@
 [
  {
+  "ido": 1796566440,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Célkeresztbe kerültek Trump milliárdos üzletei – Januárban jöhet a kemény fellépés",
+  "link": "https://www.portfolio.hu/global/20261206/celkeresztbe-kerultek-trump-milliardos-uzletei-januarban-johet-a-kemeny-fellepes-881718",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796566215,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "\"Who is the boss, Trump or Putin?\": Zelenskyy questions US over Russia's G20 invite,... - Moneycontrol.com",
+  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbXZPS3BTd3M5M3lPLUx5Ri1pNUV0WXRRcGtzY3o3OENMTFhnbW9mVW5CSE9ONzBkQUg5b29sLXNXRE1WZ01YRE02amtvQmVCR1FlMEhSOURlQ3c5RHRURk9HVEl1NUY5bjl4U1JSLXVaX05BXzBPTHB1VHVRdUYyczlCbU15bG5heGRSZGxkWnhoQ3BOS0FUMmY1UTh4TzFiUDNKaDJ4OGJfUW5CekhUeVQzS2JIV2c2WFp3WHFBU2hLMFpqNjFVTXFJZmh2Sms1UmZXTEM5aExvNWpGWkpvdkcxNm02aTA5M09R0gHwAUFVX3lxTE83R0tBaFBSWWw4c3pxZjcyTjhVX080bUZuZFRrOE4xTWM3VFJsWnd4N21SWFFSc2RvNXM3eWlxclVBQTh4dHVJcWtwTWRNcXFTQnh0am01cnZTTjE5b25FNW1TUU9tLWtkZk1DajlGM1dZRXN2eVNkal8tSjRYR3RWZ0xiZlpEQzM2RGltTzlPcGNwTTM1S3FoUGlCNDVKX1dMck9veE9Dc0dYaHR3TkF0Yk55U01Db0JsN1VMNTg1UTVaOTFkMGQ5Vl8xeGt2SWR3OTNRWVY5UVZuY2NjQ3FFV1ZUcC0yN3dLUWNDaUhZVA?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796566022,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -508,6 +531,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796557666,
+  "forras": "S&P 500 / Nasdaq (Google News)",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "SpaceX Set To Soar Above IPO Price. Other Space Stocks Mixed. - Investor's Business Daily",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWlNMN0ZyYTNEUl9SUWNEVzdyVXgydTlVSTViN0xqcnFPdV9lQzhfY2lZdjlpVXhialU0V3BCYVZuRDVGLUFZd0ZUOFpwaUNtQ2ZmYjQ3bHNjd0hTdjBudDZPQk1uSmthQXhaQTE0Ujd0eG52bEx5VEcxMEp3ZGNpYjZuSGZQOWFmSXhENUh1TENaaDg?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796557506,
   "forras": "Blue chip (Google News)",
   "temak": [
@@ -651,6 +685,17 @@
   ],
   "cim": "BÉT – Csökkenő forgalomban emelkedett a BUX a héten - AzÜzlet",
   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wQ3hqbnpMME9FdUNKY0dsMTRaTF9aQnNzMXpaNExVZDJaeTZ6UUxUTTdibU1JMV9oN2J3Rmtuc3ZYRE5uUnhua1YtX0pXS1BUSVN1VGNGQUNKcmFfZENwdVdvTnEzbEloSTY3VEJqSkFyTm5ncTZQNFVBOA?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796555554,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "ASML Dec 2026 1200.000 call (ASML261224C01200000) stock price, news, quote and history - Yahoo Finance UK",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4X0VFV2dUNDV5N2J6Yk84dHA1OExva0pCVjVGaW9GWEQzWTVhV2FxTlBvQVQ4aWIxVTRNbDJjcTkzNzJfeHVBajZpNHItUHJ2OFAyWjNQVWlWTlBXdjNVdzVUUkFldw?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -853,51 +898,6 @@
   ],
   "cim": "World Economic Forum Selects Christine Lagarde as Next Chair - WSJ",
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdHh3M3dOUWxVY0pHZnRwaHFmQUNUVTF1dVptcl9ieXhBQ0tYdVh4eTBTS0hBSTJCN0xMbE9IWWxkUWxXRlZlWGxxdVUzOG1NR1JwdTMwWGg0Uzd2Vzg1Vno4STNOR0JZWUE1R3JCd2hPa2hmaV9KaGtocXNiOEV6b1RCR2tORmNKQ3U2anB2aTluMzF5X2tKV1JybmFVSTlXVU5iRw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796552520,
-  "forras": "Trump – beszéd (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "\"Give it the Pulitzer\": Isaiah Martin jokes viral Donald Trump image with his back turned inside \"Nation in Crisis\" exhibit in Reagan’s library \"may be photo of the year\" - primetimer.com",
-  "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPem82Y1Zta2JPbzFiVnl0Ym5XUnVEb0Jjcmk4c1NPZVNldC01cUJRblBlLURueDRlYlRmMnFTMnNHd0QtSmdZakZfRnVHd2xaR2Jvd2QtazB3R0p4S1JJS2ZlYWdwTnZyNmxDeUFBNTR5Y0JiQWZPcVItVmNwLWZuSTR3M05pZWhIYkliUHBmOTZwekJWdGo0a3Z3NzlEWlZEaE02M0hWZ0h5V0hmTlVFWlc2Wkx3enZzc204dTM2TGE3Ynczb1Z1YWNVemwxaUdLNm10TGZyWjVkbTh5MmY3QzkyczFjaFFaVGlKelB1MU5MRWhiRFhSNWhWWEdFUnNXVTBETVl4NExaX09BWWdmSUZFU3lrZXlqM1VBa0tpUTM?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796552237,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "ASML Dec 2026 1000.000 put (ASML261211P01000000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tWlZCS09NRlVXYnROMXRGb0pnX3FUVURXTDQwd2I1NE5uem5vTTF0b0pRZUFHamtUYVRQQ2FPQnludmRqcjZVaXQ2RHNhMGVkWDN4YnkxUDJ0cTlEbFFOTWhZYmNMQkRtbVVkck9B?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796551743,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Bending Spoons (BSP) Stock Looks Fairly Priced As Berkshire Builds Its Stake - Simply Wall St",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNS1RNQTJIN3JPdW56SWNtNldpTmZWcG5sZGtSN0E0X3BaTlA0XzVjUWQ3Y0JCSGcwUXZnQTVnNDFzcjhyaUpXUTZPWG1KWFlxOTJ1OFJrT3daQlhQVWNqYy02VVRRWC1SbS1aZ1BMeUpxeDAzazVjYnEzVllFT2JISnZhSXNGM09oeEIwcC05UXdkNUdWcEtfUU1TaENBMERWSjNzZE40b1ZjX2lrZ1ljUEFuVllJb3IzTWVmRkt5Z05obEpkdUJiTXd3ME7SAdIBQVVfeXFMUFBsUFd6aFczM3lsVlZNSzlqRHJmM3piOE1rQ2pBR3kzSVNmM0o4U1E4UzJaMzlKUzIzU2hOa183YjV6VGtfMlhhdnJJdHBVQzI2ZWVjT0VjN0VnNGlDZDIzV0pyYWpBdEU2LU5hOEhHVFRNWVpLVzJDdkhJbUwxcmk2WDhwclFpOGlPV0NJVTJWMzM2dWRlZ1dma1FCdzRzeE9vdG9zUU53VjE2bG9kbXlhX0d3WFZ2d0tia1U5UE1PNjE5b3hiWHFWUFpMenNsRi13?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796551517,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Zelensky Urges Trump to Change Tactics on Putin and Force Peace Talks - Kyiv Post",
-  "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2MXVmOE8tTnQ2U29uX0RzODZVMEFDcEtiSTVKU1lQeF9BS19VczZUMWJNRWtaYXVHSUtpdndfZnoydWxJT01QSXV6OA?oc=5",
   "surgos": false,
   "eredeti": ""
  }
