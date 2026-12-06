@@ -1,5 +1,40 @@
 [
  {
+  "ido": 1796549400,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Forex"
+  ],
+  "cim": "Érik a Tisza-kormány első igazi meglepetése",
+  "link": "https://www.portfolio.hu/gazdasag/20261206/erik-a-tisza-kormany-elso-igazi-meglepetese-881212",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796549162,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump",
+   "Tőzsde",
+   "Világgazdaság"
+  ],
+  "cim": "Statistically, President Donald Trump's Tariffs Are Failing the U.S. Economy and Stock Market - AOL.com",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNVdZR1M1WW1ib1o5MmpMbFE0N3JUQmJsMGJGYXFBU28zUFRVMFY0RHhjUExfdXBhZkhpSTJkRUt5SDQ2WWsyQ2Z5cjRvOC1JajlRSHI5a3JnZWhmMmthTEVfTzJ1TGtibjVOanBGdnlfZDhteWFrMGtwN0hlbEdZSnJXRjdKWl9Md29lTnk4VzVoV2s?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796548800,
+  "forras": "Trump – döntések (Google News)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Trump’s Super Intelligence Rebrand Causes Confusion Among Federal Agencies - Newsweek",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ2J4NUo1Skxkb1dVRzBIdHpKWjhwbUJvT01iX001VHY0VDAtZi0yNGJYQm1aenNJTjJFeEZrVGVHOEhuTlVrS1BxM3VFT0NucnZaMUFYbFhaaGRSRkozTnFGY25IZVZDYmpURnpqMTZGamdzT2t2cWlTaHlQZUc3ZkEyR2FZRm1PSDZPUTZMRHlnVWNHaW9yeS02QWd2dmk0TkVEeUVsd01KQUU?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796548636,
   "forras": "Blue chip 2 (Google News)",
   "temak": [
@@ -511,6 +546,19 @@
   "eredeti": ""
  },
  {
+  "ido": 1796537576,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Tőzsde",
+   "Jegybank/kamat",
+   "Blue chip"
+  ],
+  "cim": "The Week Ahead: Fed Decision Followed by November CPI, Broadcom Earnings, Micron Buyback and SpaceX Lockup in Focus - TradingKey",
+  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWVNLaTg3M1dleUprbDdNVU9QRDFHSW5MVnJnR2ZPYmF6cUFWMlBZcXlaOHZXdnZJMW5OX2k4ZFluTjNJME5zU2hzUHNRVElRR2VnZ2tpQXIxakFYMFUydVNUaWhzSzdTbm50ZmdxWk0zYVdOZFZCSUNiWFRSZUR2LUI5TkQ3cHF3NndmYWlxV2Jjd3JwSjhaWWN6YlllZ3FsaWJLMXhEajNwN0NUSmtyQUxnNkNiQzNjbmYydXJCekJGZGhUQkxINVhCdi1rMERkaEZNN1B4V0FsNGRWMy1Ld1BOUmtqLUk?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796537379,
   "forras": "Wall Street Journal",
   "temak": [
@@ -862,51 +910,6 @@
   ],
   "cim": "NVIDIA Delays Quarterly Report for First Time in 20 Years - 조선일보",
   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX0trbi13U3lCcUwxY1dhWGc3a0pnLUJMT2Z0Zk5MRUtwaFNHUDBBRV8zaHg5dFJxc21HTUdVMXhJTVMwMU82aWVKZlZGTkJCa3k0YjVNdmZUX2I2RmpHdXV2ZktpajQ3NG5qdTVTbXY4NVY5cXl5eU90YnVfX0J0R19JaXI2ZEI3?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796531647,
-  "forras": "Investing.com",
-  "temak": [
-   "Kripto"
-  ],
-  "cim": "Bitcoin hovers near $44k as security overhaul and mounting losses grip market",
-  "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-hovers-near-44k-as-security-overhaul-and-mounting-losses-grip-market-5069451",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796531596,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Trump backs Nvidia CEO Jensen Huang despite bruising congressional hearing - Business Standard",
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRy1hdXZ4Vng5NXZ5MGlaTzN2ZmJiQXBzZFEwZXpuWVk5cG5GSXNjUGNKN3BBaUM1LWx5cXJLWTFxMktmRjNfVGYzV2VpX05KQk9IT2pqMDc0cWxEYVNqaGQ5UUEyWDJyS0tBZlk1cGVkQzR6cWdEU3VmRlE0UDNodnM1am1vVEhfSGVzclF2dDhZOGh0S3BLWkdOWG53Z294T3NBVHBrRm1oZDhXQV9ua2hhREt6UjNfRFFFS2lZUHpqWFlCdGtsRzdZWTJTNmt1YkR0MkR30gHbAUFVX3lxTFBkaUVVdHhpb2N0VTNVN2htS2dpRFhQWGNlVUx5UXJaUldnQ2pOcjVqTWtOYlJHekFocWxVbEFfdGVBc0dwVjlfZFUwYmY5T3N3RVhxeXh4ME1GU2VBdXBJRURkVnpyWmFubHNEc1NaZ0ZuekJvM1Z2ZTNST1lIU0xoNW0zZWNWTnZ4RkV6dFR3T2ExNHlaQ09yRlpyckxfckxPUlRWM2FwM01EaVRtN0xjS3c4dWVTSjNtYnZJdTUyT096Q1hxbnpJT3RGOEV4YmF2Nk5FWUN0V3d0aw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796531482,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Democrats seek curbs on Trump’s Iran war powers - Magzter",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcnFLb0NOY21mWHp5XzI0cnVzZUt0LWFrLXBtNmVmTmxIMWZ6aGcxb20zVzg2LXduVHN6UDFfbW1ZMGtvRU11c2RUOFpCbDE1UHBYbE9SVXFyWE1wWDFLdTBLTXhtN0RqM1o2dWlVYXA0OXBGNlY3cGxnMWxqQmtraVN4bjF3SjJJdGJMd1JPcWdyTmhFbEN4eFZRckNTQ21jb01Udmp6TG54SXZSS3I3SDF3?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796531476,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "CIA chief explains why Trump sent him to Moscow - Operativ Məlumat Mərkəzi",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVE9pWVoyWHdiZDZIYmhuRE1NZWJBT0hQdXdtSkJPenc4MnhVVXJJbXM3Z0MyN2RMbXRWUXJuRUw0Y1ZrM1ZjVUVELTdsWF8yM1RRalNYOENoc1FwYS1MN3RtcUlXaWVRamk5WDFOYXhBbDBWdjRiOU5PMW1sa2l0dmZyc2NBVzhuMzUw?oc=5",
   "surgos": false,
   "eredeti": ""
  }
