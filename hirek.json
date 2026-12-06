@@ -1,5 +1,16 @@
 [
  {
+  "ido": 1796541554,
+  "forras": "Wall Street Journal",
+  "temak": [
+   "Tőzsde"
+  ],
+  "cim": "Treasury Yields Remain Elevated as Labor Data Comes In - WSJ",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONlR0ZldnSGhSUGlpN2hhQy1nUnZ2aXFfTFVGS01KRmVVSXhsdm9Ec2tKLTh2S1JRYzVldkVpTnBNUGgwSThyWXk2N3hUdnNoY1JGWndpaDVMaU1iNFNBMjU2Q2pONVI4aW5zTUpYTU5DMXlOaGNtbnpqdllhMUMzNzNRMm5WVWlYRDZUUHlB?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796540976,
   "forras": "Trump – döntések (Google News)",
   "temak": [
@@ -202,6 +213,17 @@
   ],
   "cim": "Protesters, Supporters Clash Ahead of Trump Speech - Wisevoter",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaVFLNkdIcTdWQTNNeGltSTl5d1FVY0RNR1lYb1lXUHRXUEJGUUowbzVHMXNrMUY4UnlTVTlTa0k2LXNLWWhLM3kyNlBDS0JOUlhQYkQ3WGZwNzIyRkk1ZTZJaW5SQ3p5LWdZbFZjM1VjRmdRUUJPZEV5THpjMl80LS1HSUxSdjhRNllIT2I4SjZwQWpxU0x1RXFkNGZHeThMNUFUOEpR?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796534255,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Nvidia shares slide 8% after Jensen Huang’s grilling by Congress - The Observer",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNVR1d0ZMYXBXeXpnTURadkdETlMzZHcxQjVoZml6VU1ycG5ESVF0a0Qta01UZWd4YlFqQzNUMUJaU0owUmVWZmZMQThCSkRHWE5jQTVFclUtRHVmNTJXU2JReGhKYmJKRmRIaW44MzhjSHRDZE9Sc18xdHh3dEJCN1BvQW1PTEczc1BiYThfcTNuc2Mtd3IxR3Rfa0lza1BZX0lIWVJuRmU1ajg?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -880,28 +902,6 @@
   ],
   "cim": "ASML Jan 2027 1225.000 put (ASML270108P01225000) stock price, news, quote and history - Yahoo Finance Australia",
   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TS2ZybE5iS1F2QldaWnpyNFl0T3J5WGQ1cVlaVUpjSjdzdjBHY2tZVmxMUFlEbFRMclhSOWY1bHVWUFQtRGw2VmlsYVcxa3ZmU1AxckF4bkRhSXBHdm5zTTY1am4xUQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796517000,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "ASML Dec 2026 1250.000 call (ASML261224C01250000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YM1ZDNVFrY2JEQ3FuaFJlQXN2enhkckhNMWl0ejlYbVREanR6TXFoZ2NMYUZDdjVNNkZyeUxxVE11ZlBtRGF3MXVYMjNvaDFKSHVibGJOY0dTcmN1eVZwV2g1cmVUQQ?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796516674,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "ASML Jan 2027 1560.000 call (ASML270108C01560000) stock price, news, quote and history - Yahoo Finance Australia",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yYlc2UDRra3J2V2RubmFRUmRpNy1WT0pHM2dtaEpKMXpqU19ZcTJ0WTNuQnFHc1BvcXB5OUlVS2V1TmJuUFY4UUd4UEE4UnU1NExrWm5XMXZkb2M1REZKY2pFLVIxQQ?oc=5",
   "surgos": false,
   "eredeti": ""
  }
