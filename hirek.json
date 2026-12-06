@@ -1,5 +1,51 @@
 [
  {
+  "ido": 1796560080,
+  "forras": "Portfolio.hu",
+  "temak": [
+   "Kripto"
+  ],
+  "cim": "Megszólalt a neves pénzember: elkezdődött a nagy összeomlás – Megdöbbentő lépésre szánta el magát a guru",
+  "link": "https://www.portfolio.hu/befektetes/20261206/megszolalt-a-neves-penzember-elkezdodott-a-nagy-osszeomlas-megdobbento-lepesre-szanta-el-magat-a-guru-881708",
+  "surgos": true,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796559997,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Kripto",
+   "Blue chip"
+  ],
+  "cim": "George Soros boosts Intel stake by 2,730% as fund leans into AI chip stocks - Crypto Briefing",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nTVFtb3AwRkg1WGNleVRDRjROZW1JSEF0QVVkUElaOGlmbzcyN2R5YmJhV1JIbHRMcFBLMkJvSTR2RENNbW95dm1PY1Bwb1hldkFRU3FGLXVOREhQbzlMSnZlcVdvWWV5UU1TVmJfYzk?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796559300,
+  "forras": "Trump – háború (Google News)",
+  "temak": [
+   "Trump – háború",
+   "Trump"
+  ],
+  "cim": "Democrats see new leverage to restrict Trump’s war in Iran - niagara-gazette.com",
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNM2o3c0wwZnlNV1Z2V3FESkJ4bWJ1eHVuMDZ3dk8wQk1VOENzdVJ1Zndibk13VktaVW85dWFlVkNCcUh3NmUtclVSTjJmdkUwSWx6ZkpIUVUwMGp2WGFrUElhZTNrS2hNRnpJUm5pVnJFdnJCMFVIOGVxMWRldDRrbXFWUWU4d0swcGFDUDZ2S0pNTDREUnlVdjVQV3R5bmZWLWNaRVcxV1ZFRU9KcmgyNUxsUXBGbVZNMHd2cENSbkt3aTJBVDFZbmhUSzl1MkdjU1JHeEZDdHlLQjNGN1E?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796559300,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "In 2026, Jeff Bezos ‘gifted’ $629 million in Amazon stock, donations went in three rounds; only some of t - The Times of India",
+  "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNeVRaV0NyWjZPS2Rpb1RMMXpUS0xBcXJYUXNNNnJCc0FNWHcwVkRBR0tsa2N5Q3N6OXNtWk1JdHZOV0ZoUnhNYzQ5QnpYWWJOeE5YaHV0NmVxM1RxNkpsNWNvYzlOVGxWRzFFMzZEMnEyVlViVmZBLWNxWGhBWlJ4UDJ0TkdLYnBGTHNCWnlCU2VVLXFjOVhLSTROOVNEN2RZeVY1N21MM1JfRkZXamFzT0NsTmV0d01oWk45eUpLYVUySjZZcWFpcEREY1dLa2cyMU5odTVySjRydldfX29NX2tRM2VLeEFvLUVPekZRZTlvN1pNUG1QclNoeGJwUVdFMFhHQ2RiMEJpRTlocm82SGUxbDJob1ZQTXdvU0pQRXNZb19PMDFr0gGsAkFVX3lxTE51S3hqSWZxc0JGajQ2X2Rudjk2LU5iLVZBd1JEYTlwUlNXUFN3T0Z3bzNqSnRUX2ZpeDBsODFrWmM3OHZCUkV2YTNsLWdFd2VKVExFTDd1YTRmSEdJU3JYX2xieHp2TWlBTHhyYU9ONXA5enZyTzFya3VJWWJTZ1VmbmYwZ1UwaVRZeGdVSUQ2cXhVeUZrckt6Z2NlN3dJNFlvRHlZLWVLSTVhTVpuU1J3VmNERlp0cVo1ekxTTjJaSFd6TXYyUUVuQzVUelV3UWdlNTNRVVpCLUhOUWhpY1Q3T3VaeDAteV9nRWx5OGVCNDVEaHBWYXRoanNRaEJhREtDVTltLWs1TnVKQ1Y3UUxEbER4V3FXVlZURUdLOTh2cUNMVHpUSEZsNVRJWQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796559263,
   "forras": "Wall Street Journal",
   "temak": [
@@ -7,6 +53,17 @@
   ],
   "cim": "Oil Settles Mixed as Traders Assess OPEC+ Decision, Supply Outlook - WSJ",
   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTDkwTDlhRmxQbU5fV3VxeFlnR0NlTEQwWlVLQ204UWNYTFlMQmY3NFB6dmJCLXZ4NFZmVjFFaTB0cFZyaWJWUVRxdUwxaHJtQWM0TmQyUDRuS1duS1FvR0lpbjJscmJtNXNhbUhfTDBwcmRRRFJ6TU1UMXJseHlSWFBqZ0RrNXhGOWlaNFFPQnQtVkt4eG5MalBlV0FiX01lSlB3eE5XUllTbHNkYUdFLQ?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
+  "ido": 1796558546,
+  "forras": "Trump – beszéd (magyarul)",
+  "temak": [
+   "Trump"
+  ],
+  "cim": "Egy amerikai reptér törölte a nevéből John Wayne-t, Trump bosszúból a színész után nevezte át a közeli erdőt és hegycsúcsot is - | hvg.hu",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNHQyLUZKSWZrNzdZcXlqandXd05RN0ZCcTZzdWFMajhqN3lPaEpYdUFVX1dRMk9BSUlaRUVoZXNTalBvUXNEa3VDSVR6czM5d05fNjN5MXlwNUQ4U3BoZklaU0Y3OERqOXlmODhRdHRRSXl3bzNCSXNhaV9QdVpuWUtqdU5oSTgzZTNBQg?oc=5",
   "surgos": false,
   "eredeti": ""
  },
@@ -415,6 +472,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796551043,
+  "forras": "Blue chip 2 (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "ASML Dec 2026 1140.000 put (ASML261211P01140000) interactive stock chart - Yahoo Finance Australia",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sSWwwU2NFa2VfQUdvLXZ4cDBoWVgtQXpTd250YTZfZENGSFpPc2RpMXViQTBDVEpwT3FhM0xsNHpNbHlmWmxFZG9fc3lwTmQ0NVJuMFdnN0hMdFNoaVktUHh1d2cwVXNfbXFsNFF3?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796550653,
   "forras": "Bloomberg",
   "temak": [
@@ -679,6 +747,17 @@
   "eredeti": ""
  },
  {
+  "ido": 1796546372,
+  "forras": "Blue chip (Google News)",
+  "temak": [
+   "Blue chip"
+  ],
+  "cim": "Not Good: Nvidia Delays Its 10-Q and Rushes Out Two-Year Stock Grants to Keep Staff - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd1BGa1IwWHdlSzFOTFhDdVA1ZkVYbWw4c25UTHRaYTdMZFdoWFlyb19NZ2NNMVk1cFVCX1dxVHRINTNKTS1fckEyemJHLUVZd1ZqamZURjBubzdOWkhxS25GMWVMS21WbWlpQURrNE04bDlOYVJtcUFiTURmNXp0OFROWXY2eXVvajZ1S2JPcHdNaW1h?oc=5",
+  "surgos": false,
+  "eredeti": ""
+ },
+ {
   "ido": 1796546100,
   "forras": "Trump – háború (Google News)",
   "temak": [
@@ -822,86 +901,6 @@
   ],
   "cim": "President Donald Trump granted a posthumous pardon for singer Billie Holiday. Trump pardoned Holiday's federal drug conviction she received nearly 80 years ago. Holiday was convicted of narcotics possession in 1947 in Pennsylvania, leading the singer to - Instagram",
   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xakxOMk1FY0RUWFFjZTFyU2RFaXl3V2s1QXBVOHhMZ1FOM3A3NFZlSXduVDBPRkEyLXREM1pVOE82WGVpMGhzT0d5aHZGWVNsdmc?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796543394,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Amazon Stock ($254.52), $13B Bond & Blue Origin Launch Deal - theoptimist.news",
-  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5iZ0w1SWRkWkxwMVNIRTNQR29uS2wyUVREMF9jRUdYdUxEVHJDc3hHdVBsUk1KN0xwRWR5MlNDekQ2cTNMTDYzQlZlS2x4bGdvRnRRdlJlMA?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796543100,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "Investor accuses Oracle leaders of inflating shares with AI data-center claims - Superpower Daily",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaVlXelVnejRFQjVhVFNLUHk3YXdBaF9fbDZUbmE1eEhZSDh0TVU0bXhTQnZXTEdWWlRCeF85TVl5MjFRRHRfdmNLQmM1NW9NRTdrM2xNRFZMQ2pzQ0JlUUxEdzlMUy1NQ0JCU0VuNFpFNHBlNmthTnNqVXBrMHNnX1VqYXJmLWUxdFBEV290OUhRTjNmcUtfSjF2cVN0QUwyMDFCTlF6VzFXdHBnWlJPT013?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796542860,
-  "forras": "Portfolio.hu",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Fegyverkezik Amerika: felfoghatatlan összeg került az asztalra - Ez kell a háborúk megnyeréséhez",
-  "link": "https://www.portfolio.hu/global/20261206/fegyverkezik-amerika-felfoghatatlan-osszeg-kerult-az-asztalra-ez-kell-a-haboruk-megnyeresehez-881686",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796542855,
-  "forras": "Blue chip 2 (Google News)",
-  "temak": [
-   "Blue chip"
-  ],
-  "cim": "ASML Dec 2026 1545.000 put (ASML261211P01545000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VLVBXeFJYRmJLdzNVTndTNldCT3JzRTJwUzJjZFJzRDY0aDVqVFBpR3dyLTFxaS1JN0Vzc2pJUXdaSFc2dmxuSkRmXzRlWlhfWUZZdXZtVVNVcG1ibnoyZmNhVnhYZw?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796542440,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump"
-  ],
-  "cim": "Mike Waltz vows to be a ‘fighter’ for Trump as next White House press secretary - New York Post",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObm9WeUJoeEctelZEQ2hsWF96TXdud1FyU2Q2RGtvc21FUF9zc2NqLS1nLVZxYTN3NUwzUHdBNWt4WVAyekxLLUlFUFYyZlF6YThISkR0Nm0xNW5lWWV2VXFhZVdGQldlVURYOWZzUWZnb2c3eWhDY29udFR3M3o4TlNhZkFabFh0ZU8tajZCUU9xcUp0eGxLb3BCbEYxTThwWGtRYXpDSHZicmdHbmkyUV9UWENIb1U?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796542394,
-  "forras": "Trump – háború (Google News)",
-  "temak": [
-   "Trump – háború",
-   "Trump"
-  ],
-  "cim": "Israel targets Hamas' fifth military chief since October 7 as Trump's Gaza peace push continues - Moneycontrol.com",
-  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYjlUVHZHMVhFdjhEVThDVy0xYkMwdzFTUWd5eFNyNC1ISzZHWE1qN3VsUGZnRXRxMHRBZ0hXcTRSRjlvWEFnNnZHeGFNNVVldGk1TThVcFN6c2V2RDc0YWNjWjc3cUxvZUZ4QWRFSHVsaVlDa1ZaemhacWVUM0FrNC1fMHZSVWNMVXVCQnpmLU9ZVTlxNFZZMWR0el9vcFZ4VHNYdFBNSnliMmFvQUhwRHQwNVQ1aXh2ZmF5QVZfQ3dtVHRxUnVlR0Q5MEVENGI3NFdPTU9fNms0WmMtaDB4bFBvVE0zQdIB6wFBVV95cUxQWmVuVWZ0QXZWNmc1aUdjWUtla0JMMkpEU1RtTVpHY0tNb2JOdlJEUUlzN3pIS0o0ZEpnTE1iVDhvbHl2dk02RmE0cjJScnJlMmctUXNfSXo1X1VhdjgzNDF3UVdJQTNFc0xUUVdoSTJNVVFLdklrSG8xcTg3emcxT1g0WE5Rbm92ZmRWaklQZFE2TGhLU2hiaXNDdk4yMzktSE5BRlBneXJWMWlTcnZQeFl0OUpaZHJPSlNzNXNxNVdFS3RvaS02NTlXNU9lQ1F0OGNJQUFkTm9oM2tDenNWWTNtRjBWZ0x5RWo4?oc=5",
-  "surgos": false,
-  "eredeti": ""
- },
- {
-  "ido": 1796542202,
-  "forras": "Blue chip (Google News)",
-  "temak": [
-   "Tőzsde",
-   "Blue chip"
-  ],
-  "cim": "Why Is Nobody Talking About the Hidden Risk in a SpaceX and Tesla Merger? - The Motley Fool",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdU9FNXoxTnFzZ0gtcF9ZeXlDSkVPV0tuV1EtdFVseFc3ajNQd2tVNDJRemc4LW9HQXBpNWhJYWZ6b0RPeFptVC1WalF1eDVlNHdYTFQtVUh1SWY3eFcydDd5VnhLMTV3SFhOMjRKX2RGcWlGRnl2LURyMFNkSTJ6anlpa1NLTlhaTGNwdEFMMHlIUnprSmtTQURsZlZjUDBBSVFMUThCTnhzRW14WGd3a2M4bDU3QQ?oc=5",
   "surgos": false,
   "eredeti": ""
  }
